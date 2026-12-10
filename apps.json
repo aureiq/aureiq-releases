@@ -1,0 +1,17 @@
+[
+  {
+    "id": "aureiq-apps-hub",
+    "name": "Aureiq Apps",
+    "packageName": "com.aureiq.apps",
+    "version": "1.0.0",
+    "size": "3.08 MB",
+    "category": "Aureiq Official",
+    "connectivity": "hybrid",
+    "tryLive": false,
+    "description": "Official Aureiq distribution hub for offline-first music tools, beat visualizers, and student apps.",
+    "whatsNew": "Initial official release with hexagonal icons, offline storefront, and Admin Studio.",
+    "icon": "",
+    "media": [],
+    "apkUrl": "https://github.com/aureiq/aureiq-releases/releases/download/v1.0.0/AureiqApps-v1.0.0.apk"
+  }
+]
