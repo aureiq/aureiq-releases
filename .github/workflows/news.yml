@@ -1,1 +1,32 @@
+name: Vexora Pulse Hourly News
 
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+jobs:
+  build-news:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: Run your fetcher
+        run: python fetcher.py
+
+      - name: Save news.json and images back to repo
+        run: |
+          git config user.name "vexora-pulse-bot"
+          git config user.email "bot@vexorapulse.app"
+          git add data/news.json images/
+          git commit -m "Hourly Vexora Pulse update" || echo "No changes"
+          git push
