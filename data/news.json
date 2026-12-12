@@ -1,0 +1,722 @@
+{
+  "app": "Vexora Pulse",
+  "updated_at": "2026-12-12T06:14:44.697302+00:00",
+  "count": 35,
+  "stories": [
+    {
+      "id": "035f3afae74f",
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package. The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action. Too many countries still lack...",
+      "bullets": [
+        "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
+        "The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action."
+      ],
+      "numbers": [
+        "19"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/035f3afae74f.jpg"
+    },
+    {
+      "id": "832f7b55c7c0",
+      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+      "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey. The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding. The survey was published ahead of...",
+      "bullets": [
+        "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
+        "The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding."
+      ],
+      "numbers": [
+        "19",
+        "93%",
+        "130"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/832f7b55c7c0.jpg"
+    },
+    {
+      "id": "7b5c74634c14",
+      "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
+      "summary": "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
+      "bullets": [
+        "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
+        "Verified report tracked directly from official coverage on Global partnership to make available 120 million afford."
+      ],
+      "numbers": [
+        "120 million",
+        "19",
+        "$50 million"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/7b5c74634c14.jpg"
+    },
+    {
+      "id": "eb172d94a3ec",
+      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+      "summary": "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected. At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic.",
+      "bullets": [
+        "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected.",
+        "At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic."
+      ],
+      "numbers": [
+        "19"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/eb172d94a3ec.jpg"
+    },
+    {
+      "id": "860d21cf8ac1",
+      "title": "WHO’s three messages for UNGA75",
+      "summary": "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
+      "bullets": [
+        "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
+        "Verified report tracked directly from official coverage on WHO’s three messages for UNGA75."
+      ],
+      "numbers": [
+        "75"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/15-09-2020-who-s-three-messages-for-unga75",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "f2b5554b8b5f",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon's Brood Explanation: [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "12",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/f2b5554b8b5f.jpg"
+    },
+    {
+      "id": "bab3d56f9102",
+      "title": "Historical Wind Tunnel Gallery",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [&#8230;]",
+      "bullets": [
+        "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
+        "These are historical photographs of wind tunnels currently used by NASA."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/bab3d56f9102.jpg"
+    },
+    {
+      "id": "8bdf95d57cf6",
+      "title": "Basic Object Motion",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&#160;translates, or changes&#160;location, from one point to another. And an object&#160;rotates, or changes its&#160;attitude. In general, the motion of any object involves [&#8230;]",
+      "bullets": [
+        "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.",
+        "Objects move within this domain in two ways."
+      ],
+      "numbers": [
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/8bdf95d57cf6.jpg"
+    },
+    {
+      "id": "4e7f8d37f40b",
+      "title": "Motion of Free Falling Object",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as the&#160;weight&#160;of the object. An object that is moving only because of the action of gravity is said to be&#160;free falling&#160;and its motion is described by Newton’s&#160;second law&#160;of [&#8230;]",
+      "bullets": [
+        "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as the&#160;weight&#160;of the object.",
+        "An object that is moving only because of the action of gravity is said to be&#160;free falling&#160;and its motion is described by Newton’s&#160;second law&#160;of [&#8230;]"
+      ],
+      "numbers": [
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/4e7f8d37f40b.jpg"
+    },
+    {
+      "id": "c6455c046e5a",
+      "title": "Free Fall without Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#160;g: \\[\\LARGE...",
+      "bullets": [
+        "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object.",
+        "The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#160;g: \\[\\LARGE..."
+      ],
+      "numbers": [
+        "160"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/c6455c046e5a.jpg"
+    },
+    {
+      "id": "2cca757c443f",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "bullets": [
+        "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+        "Verified report tracked directly from official coverage on Ukraine and Russia signal support for Trump-backed Chri."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/2cca757c443f.jpg"
+    },
+    {
+      "id": "f33219bd49aa",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "bullets": [
+        "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+        "Verified report tracked directly from official coverage on Zelensky condemns 'insane' Russian strike on bus as att."
+      ],
+      "numbers": [
+        "29",
+        "25"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/f33219bd49aa.jpg"
+    },
+    {
+      "id": "e35256bc2302",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "bullets": [
+        "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+        "Verified report tracked directly from official coverage on One person killed in 'targeted attack on Muslim communi."
+      ],
+      "numbers": [
+        "19"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/e35256bc2302.jpg"
+    },
+    {
+      "id": "50580bb1d75f",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "bullets": [
+        "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+        "Verified report tracked directly from official coverage on Senate passes funding bill to avert US government shutd."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/50580bb1d75f.jpg"
+    },
+    {
+      "id": "f9b8c5a205c9",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "bullets": [
+        "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+        "Verified report tracked directly from official coverage on Harry, Meghan and ex-PMs' passports appear to have been."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/f9b8c5a205c9.jpg"
+    },
+    {
+      "id": "51f1074754cd",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "bullets": [
+        "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+        "Verified report tracked directly from official coverage on Eritreans flee to the mountains as military call-up int."
+      ],
+      "numbers": [
+        "70"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/51f1074754cd.jpg"
+    },
+    {
+      "id": "6b3503a0a430",
+      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+      "summary": "Royals and world leaders are among those affected by the breach, which affected six countries.",
+      "bullets": [
+        "Royals and world leaders are among those affected by the breach, which affected six countries.",
+        "Verified report tracked directly from official coverage on Nigeria says AI has blocked millions of cyber-attacks a."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/6b3503a0a430.jpg"
+    },
+    {
+      "id": "b38782419d0d",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "bullets": [
+        "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+        "Verified report tracked directly from official coverage on Eritrea threatens UK with 'reciprocal measures' over vi."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/b38782419d0d.jpg"
+    },
+    {
+      "id": "132332a582ec",
+      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+      "summary": "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
+      "bullets": [
+        "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
+        "Verified report tracked directly from official coverage on Angola's ruling party picks interior minister to succee."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/132332a582ec.jpg"
+    },
+    {
+      "id": "984c566a3897",
+      "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
+      "summary": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
+      "bullets": [
+        "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
+        "Verified report tracked directly from official coverage on South African teen bypasses airport travel checks to bo."
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/984c566a3897.jpg"
+    },
+    {
+      "id": "c262334e810d",
+      "title": "Muslim leaders respond to Milwaukee shooting",
+      "summary": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
+      "bullets": [
+        "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
+        "Verified report tracked directly from official coverage on Muslim leaders respond to Milwaukee shooting."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/c262334e810d.jpg"
+    },
+    {
+      "id": "010a893681ed",
+      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+      "summary": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+      "bullets": [
+        "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+        "Verified report tracked directly from official coverage on Why Israel’s closure of UNRWA schools continues despite."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/010a893681ed.jpg"
+    },
+    {
+      "id": "fbae135333bc",
+      "title": "US agents search Shen Yun headquarters in New York",
+      "summary": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
+      "bullets": [
+        "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
+        "Verified report tracked directly from official coverage on US agents search Shen Yun headquarters in New York."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/fbae135333bc.jpg"
+    },
+    {
+      "id": "543dc4d85b6e",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
+      "bullets": [
+        "US President Donald Trump says Russia has agreed to two holiday ceasefires.",
+        "Ukraine has backed the proposals."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/543dc4d85b6e.jpg"
+    },
+    {
+      "id": "fda8e2bc4474",
+      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+      "summary": "Kaiden Fitterer, 19, killed a 21-year-old who was reportedly a volunteer at the Islamic Dawah Center.",
+      "bullets": [
+        "Kaiden Fitterer, 19, killed a 21-year-old who was reportedly a volunteer at the Islamic Dawah Center.",
+        "Verified report tracked directly from official coverage on Milwaukee mosque attack: What we know about the victims."
+      ],
+      "numbers": [
+        "19",
+        "21"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/fda8e2bc4474.jpg"
+    },
+    {
+      "id": "e23e11b4cf98",
+      "title": "Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleged Threats Against Makinde",
+      "summary": "The state government said it petitioned the police following the circulation of a video on social media in which Igboho allegedly made threats against the governor.",
+      "bullets": [
+        "The state government said it petitioned the police following the circulation of a video on social media in which Igboho allegedly made threats against the governor.",
+        "Verified report tracked directly from official coverage on Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleg."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/11/oyo-govt-seeks-police-probe-of-sunday-igboho-over-alleged-threats-against-makinde/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/e23e11b4cf98.jpg"
+    },
+    {
+      "id": "eec33cd7f838",
+      "title": "Plateau Attacks: Tinubu Orders Immediate Rebuilding Of Destroyed Homes, Relief For Victims",
+      "summary": "Vice President Kashim Shettima disclosed this on Friday during an assessment and condolence visit to the area on the President’s instruction.",
+      "bullets": [
+        "Vice President Kashim Shettima disclosed this on Friday during an assessment and condolence visit to the area on the President’s instruction.",
+        "Verified report tracked directly from official coverage on Plateau Attacks: Tinubu Orders Immediate Rebuilding Of ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/11/plateau-attacks-tinubu-orders-immediate-rebuilding-of-destroyed-homes-relief-for-victims/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/eec33cd7f838.jpg"
+    },
+    {
+      "id": "e602175d8554",
+      "title": "Zamfara Governor Lawal Says ₦76.14bn Spent On 98 Projects In Two LGAs",
+      "summary": "The governor added that his administration was also constructing a prototype local government secretariat complex and rehabilitating schools.",
+      "bullets": [
+        "The governor added that his administration was also constructing a prototype local government secretariat complex and rehabilitating schools.",
+        "Verified report tracked directly from official coverage on Zamfara Governor Lawal Says ₦76.14bn Spent On 98 Projec."
+      ],
+      "numbers": [
+        "₦76.14",
+        "98"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/11/zamfara-governor-lawal-says-%e2%82%a676-14bn-spent-on-98-projects-in-two-lgas/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/e602175d8554.jpg"
+    },
+    {
+      "id": "6e7e83f8dec6",
+      "title": "EKSIEC Begins Distribution Of Election Materials, Assures Residents Of Credible Ekiti LG Poll",
+      "summary": "EKSIEC chairman disclosed that election officials had received the necessary training to ensure the effective conduct of the poll.",
+      "bullets": [
+        "EKSIEC chairman disclosed that election officials had received the necessary training to ensure the effective conduct of the poll.",
+        "Verified report tracked directly from official coverage on EKSIEC Begins Distribution Of Election Materials, Assur."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/11/eksiec-begins-distribution-of-election-materials-assures-residents-of-credible-ekiti-lg-poll/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/6e7e83f8dec6.jpg"
+    },
+    {
+      "id": "14d5cc5c896b",
+      "title": "2027: Obi, Atiku Are Working For Tinubu, Says APC’s Morka",
+      "summary": "The APC spokesman also expressed confidence that Tinubu would win the election, saying he did not see a path to victory for the opposition candidates.",
+      "bullets": [
+        "The APC spokesman also expressed confidence that Tinubu would win the election, saying he did not see a path to victory for the opposition candidates.",
+        "Verified report tracked directly from official coverage on 2027: Obi, Atiku Are Working For Tinubu, Says APC’s Mor."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/11/2027-obi-atiku-are-working-for-tinubu-says-apcs-morka/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/14d5cc5c896b.jpg"
+    },
+    {
+      "id": "393cc59420d4",
+      "title": "‘Watch over the children and me,’ Francis Duru’s widow bids actor farewell",
+      "summary": "Francis Duru's widow, Adokiye, called the late Nollywood actor her king and hero at his burial in Imo State, asking him to watch over the family. Read More: https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/",
+      "bullets": [
+        "Francis Duru's widow, Adokiye, called the late Nollywood actor her king and hero at his burial in Imo State, asking him to watch over the family.",
+        "Read More: https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/393cc59420d4.jpg"
+    },
+    {
+      "id": "251ecce309d8",
+      "title": "Jigawa targets 9MW power supply to end 15-year blackout in three LGs",
+      "summary": "NamaJigawa State Governor, Umar Namadi, has promised to end years of darkness in Guri, Kiri-Kasamma and Birniwa, as Jigawa State partners the Rural Electrification Agency to provide three megawatts of electricity to each of the three local government areas. Read More: https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/",
+      "bullets": [
+        "NamaJigawa State Governor, Umar Namadi, has promised to end years of darkness in Guri, Kiri-Kasamma and Birniwa, as Jigawa State partners the Rural Electrification Agency to provide three megawatts of electricity to each of the three local government areas.",
+        "Read More: https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/"
+      ],
+      "numbers": [
+        "15"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/251ecce309d8.jpg"
+    },
+    {
+      "id": "bac83cae2d71",
+      "title": "Nollywood actor Francis Duru buried in Imo",
+      "summary": "Nollywood actor Francis Duru has been buried in Okai, Eziama, Isiala Mbano LGA, Imo State, after dying in October following a brief illness. Read More: https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/",
+      "bullets": [
+        "Nollywood actor Francis Duru has been buried in Okai, Eziama, Isiala Mbano LGA, Imo State, after dying in October following a brief illness.",
+        "Read More: https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/bac83cae2d71.jpg"
+    },
+    {
+      "id": "8efa26f25eab",
+      "title": "‘Daddy is coming home,’ Joshua tells newborn daughter after Fury win",
+      "summary": "Anthony Joshua sent an emotional message to his newborn daughter after beating Tyson Fury on a majority decision in Cardiff to become a three-time champion Read More: https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/",
+      "bullets": [
+        "Anthony Joshua sent an emotional message to his newborn daughter after beating Tyson Fury on a majority decision in Cardiff to become a three-time champion Read More: https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/",
+        "Verified report tracked directly from official coverage on ‘Daddy is coming home,’ Joshua tells newborn daughter a."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/8efa26f25eab.jpg"
+    },
+    {
+      "id": "272ca8e85d87",
+      "title": "Drake loses $900,000 bet as Joshua defeats Fury",
+      "summary": "Canadian rapper, Aubrey Graham, popularly known as Drake, has reportedly lost a $900,000 wager after backing Tyson Fury to defeat Anthony Joshua in their heavyweight showdown. Read More: https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/",
+      "bullets": [
+        "Canadian rapper, Aubrey Graham, popularly known as Drake, has reportedly lost a $900,000 wager after backing Tyson Fury to defeat Anthony Joshua in their heavyweight showdown.",
+        "Read More: https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/"
+      ],
+      "numbers": [
+        "$900,000",
+        "900000"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "image": "images/272ca8e85d87.jpg"
+    }
+  ]
+}
