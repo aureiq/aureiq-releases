@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-12T06:14:44.697302+00:00",
-  "count": 35,
+  "updated_at": "2026-12-12T21:12:52.894554+00:00",
+  "count": 40,
   "stories": [
     {
       "id": "035f3afae74f",
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -132,7 +132,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/f2b5554b8b5f.jpg"
     },
     {
@@ -153,7 +153,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/bab3d56f9102.jpg"
     },
     {
@@ -175,7 +175,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/8bdf95d57cf6.jpg"
     },
     {
@@ -197,7 +197,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/4e7f8d37f40b.jpg"
     },
     {
@@ -218,108 +218,166 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/c6455c046e5a.jpg"
     },
     {
-      "id": "2cca757c443f",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "id": "dd5a174da2f8",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
       "bullets": [
-        "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-        "Verified report tracked directly from official coverage on Ukraine and Russia signal support for Trump-backed Chri."
+        "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+        "Verified report tracked directly from official coverage on Blast at Serbia explosives factory kills 11 and injures."
       ],
-      "numbers": [],
+      "numbers": [
+        "11",
+        "1,700"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/2cca757c443f.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/dd5a174da2f8.jpg"
     },
     {
-      "id": "f33219bd49aa",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "id": "508614113393",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
       "bullets": [
-        "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-        "Verified report tracked directly from official coverage on Zelensky condemns 'insane' Russian strike on bus as att."
-      ],
-      "numbers": [
-        "29",
-        "25"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/f33219bd49aa.jpg"
-    },
-    {
-      "id": "e35256bc2302",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "bullets": [
-        "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-        "Verified report tracked directly from official coverage on One person killed in 'targeted attack on Muslim communi."
-      ],
-      "numbers": [
-        "19"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/e35256bc2302.jpg"
-    },
-    {
-      "id": "50580bb1d75f",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "bullets": [
-        "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-        "Verified report tracked directly from official coverage on Senate passes funding bill to avert US government shutd."
+        "A number of people are dead and hundreds injured, local officials say.",
+        "Verified report tracked directly from official coverage on 'It's a catastrophe': Moment blast rips through Serbia ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/508614113393.jpg"
+    },
+    {
+      "id": "f7dae2c3ae85",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "bullets": [
+        "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+        "Verified report tracked directly from official coverage on Serbia explosion survivors describe waking to screams a."
+      ],
+      "numbers": [
+        "10",
+        "15"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/50580bb1d75f.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/f7dae2c3ae85.jpg"
     },
     {
-      "id": "f9b8c5a205c9",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "id": "73ffdbd5d5dd",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "bullets": [
-        "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-        "Verified report tracked directly from official coverage on Harry, Meghan and ex-PMs' passports appear to have been."
+        "Bart De Wever quits after months of failed negotiations over the country's budget.",
+        "Verified report tracked directly from official coverage on Belgium's prime minister resigns after failed budget ne."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/73ffdbd5d5dd.jpg"
+    },
+    {
+      "id": "cfd132a15ea9",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "bullets": [
+        "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+        "Verified report tracked directly from official coverage on Gaza doctors save baby delivered from mother killed in ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/cfd132a15ea9.jpg"
+    },
+    {
+      "id": "a9ae40a16e7c",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "bullets": [
+        "Peter Obi races for president with a fractured movement and a country under economic strain.",
+        "Verified report tracked directly from official coverage on Can Nigeria's 'Obidient' movement turn their online ene."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/f9b8c5a205c9.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/a9ae40a16e7c.jpg"
+    },
+    {
+      "id": "b38782419d0d",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "bullets": [
+        "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+        "Verified report tracked directly from official coverage on Eritrea threatens UK with 'reciprocal measures' over vi."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/b38782419d0d.jpg"
+    },
+    {
+      "id": "6b3503a0a430",
+      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+      "summary": "Royals and world leaders are among those affected by the breach, which affected six countries.",
+      "bullets": [
+        "Royals and world leaders are among those affected by the breach, which affected six countries.",
+        "Verified report tracked directly from official coverage on Nigeria says AI has blocked millions of cyber-attacks a."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/6b3503a0a430.jpg"
     },
     {
       "id": "51f1074754cd",
@@ -339,384 +397,355 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
       "image": "images/51f1074754cd.jpg"
     },
     {
-      "id": "6b3503a0a430",
-      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
-      "summary": "Royals and world leaders are among those affected by the breach, which affected six countries.",
+      "id": "a92e513a3f05",
+      "title": "England drawn with Morocco for 2027 Women's World Cup",
+      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
       "bullets": [
-        "Royals and world leaders are among those affected by the breach, which affected six countries.",
-        "Verified report tracked directly from official coverage on Nigeria says AI has blocked millions of cyber-attacks a."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/6b3503a0a430.jpg"
-    },
-    {
-      "id": "b38782419d0d",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "bullets": [
-        "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-        "Verified report tracked directly from official coverage on Eritrea threatens UK with 'reciprocal measures' over vi."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/b38782419d0d.jpg"
-    },
-    {
-      "id": "132332a582ec",
-      "title": "Angola's ruling party picks interior minister to succeed Lourenço",
-      "summary": "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
-      "bullets": [
-        "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
-        "Verified report tracked directly from official coverage on Angola's ruling party picks interior minister to succee."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/132332a582ec.jpg"
-    },
-    {
-      "id": "984c566a3897",
-      "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
-      "summary": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
-      "bullets": [
-        "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
-        "Verified report tracked directly from official coverage on South African teen bypasses airport travel checks to bo."
-      ],
-      "numbers": [
-        "2025"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/984c566a3897.jpg"
-    },
-    {
-      "id": "c262334e810d",
-      "title": "Muslim leaders respond to Milwaukee shooting",
-      "summary": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
-      "bullets": [
-        "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
-        "Verified report tracked directly from official coverage on Muslim leaders respond to Milwaukee shooting."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/c262334e810d.jpg"
-    },
-    {
-      "id": "010a893681ed",
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "summary": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-      "bullets": [
-        "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-        "Verified report tracked directly from official coverage on Why Israel’s closure of UNRWA schools continues despite."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/010a893681ed.jpg"
-    },
-    {
-      "id": "fbae135333bc",
-      "title": "US agents search Shen Yun headquarters in New York",
-      "summary": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-      "bullets": [
-        "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-        "Verified report tracked directly from official coverage on US agents search Shen Yun headquarters in New York."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/fbae135333bc.jpg"
-    },
-    {
-      "id": "543dc4d85b6e",
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
-      "bullets": [
-        "US President Donald Trump says Russia has agreed to two holiday ceasefires.",
-        "Ukraine has backed the proposals."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/543dc4d85b6e.jpg"
-    },
-    {
-      "id": "fda8e2bc4474",
-      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-      "summary": "Kaiden Fitterer, 19, killed a 21-year-old who was reportedly a volunteer at the Islamic Dawah Center.",
-      "bullets": [
-        "Kaiden Fitterer, 19, killed a 21-year-old who was reportedly a volunteer at the Islamic Dawah Center.",
-        "Verified report tracked directly from official coverage on Milwaukee mosque attack: What we know about the victims."
-      ],
-      "numbers": [
-        "19",
-        "21"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/fda8e2bc4474.jpg"
-    },
-    {
-      "id": "e23e11b4cf98",
-      "title": "Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleged Threats Against Makinde",
-      "summary": "The state government said it petitioned the police following the circulation of a video on social media in which Igboho allegedly made threats against the governor.",
-      "bullets": [
-        "The state government said it petitioned the police following the circulation of a video on social media in which Igboho allegedly made threats against the governor.",
-        "Verified report tracked directly from official coverage on Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleg."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/11/oyo-govt-seeks-police-probe-of-sunday-igboho-over-alleged-threats-against-makinde/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/e23e11b4cf98.jpg"
-    },
-    {
-      "id": "eec33cd7f838",
-      "title": "Plateau Attacks: Tinubu Orders Immediate Rebuilding Of Destroyed Homes, Relief For Victims",
-      "summary": "Vice President Kashim Shettima disclosed this on Friday during an assessment and condolence visit to the area on the President’s instruction.",
-      "bullets": [
-        "Vice President Kashim Shettima disclosed this on Friday during an assessment and condolence visit to the area on the President’s instruction.",
-        "Verified report tracked directly from official coverage on Plateau Attacks: Tinubu Orders Immediate Rebuilding Of ."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/11/plateau-attacks-tinubu-orders-immediate-rebuilding-of-destroyed-homes-relief-for-victims/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/eec33cd7f838.jpg"
-    },
-    {
-      "id": "e602175d8554",
-      "title": "Zamfara Governor Lawal Says ₦76.14bn Spent On 98 Projects In Two LGAs",
-      "summary": "The governor added that his administration was also constructing a prototype local government secretariat complex and rehabilitating schools.",
-      "bullets": [
-        "The governor added that his administration was also constructing a prototype local government secretariat complex and rehabilitating schools.",
-        "Verified report tracked directly from official coverage on Zamfara Governor Lawal Says ₦76.14bn Spent On 98 Projec."
-      ],
-      "numbers": [
-        "₦76.14",
-        "98"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/11/zamfara-governor-lawal-says-%e2%82%a676-14bn-spent-on-98-projects-in-two-lgas/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/e602175d8554.jpg"
-    },
-    {
-      "id": "6e7e83f8dec6",
-      "title": "EKSIEC Begins Distribution Of Election Materials, Assures Residents Of Credible Ekiti LG Poll",
-      "summary": "EKSIEC chairman disclosed that election officials had received the necessary training to ensure the effective conduct of the poll.",
-      "bullets": [
-        "EKSIEC chairman disclosed that election officials had received the necessary training to ensure the effective conduct of the poll.",
-        "Verified report tracked directly from official coverage on EKSIEC Begins Distribution Of Election Materials, Assur."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/11/eksiec-begins-distribution-of-election-materials-assures-residents-of-credible-ekiti-lg-poll/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/6e7e83f8dec6.jpg"
-    },
-    {
-      "id": "14d5cc5c896b",
-      "title": "2027: Obi, Atiku Are Working For Tinubu, Says APC’s Morka",
-      "summary": "The APC spokesman also expressed confidence that Tinubu would win the election, saying he did not see a path to victory for the opposition candidates.",
-      "bullets": [
-        "The APC spokesman also expressed confidence that Tinubu would win the election, saying he did not see a path to victory for the opposition candidates.",
-        "Verified report tracked directly from official coverage on 2027: Obi, Atiku Are Working For Tinubu, Says APC’s Mor."
+        "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+        "Verified report tracked directly from official coverage on England drawn with Morocco for 2027 Women's World Cup."
       ],
       "numbers": [
         "2027"
       ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/a92e513a3f05.jpg"
+    },
+    {
+      "id": "7ec126511016",
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+      "bullets": [
+        "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+        "Verified report tracked directly from official coverage on Italian police fire water cannon as clashes erupt at Ro."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/7ec126511016.jpg"
+    },
+    {
+      "id": "cb7ee7acb6bf",
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+      "bullets": [
+        "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+        "Verified report tracked directly from official coverage on ‘It is not getting better’: Poverty rises again in Mile."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/cb7ee7acb6bf.jpg"
+    },
+    {
+      "id": "1985c233bd1d",
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "summary": "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
+      "bullets": [
+        "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
+        "Verified report tracked directly from official coverage on Mourning Jacky Liang, Asian New Yorkers grapple with wh."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/1985c233bd1d.jpg"
+    },
+    {
+      "id": "44bcf53a81c2",
+      "title": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
+      "summary": "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
+      "bullets": [
+        "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
+        "Verified report tracked directly from official coverage on Manchester City and Chelsea share 6-goals as Haaland mi."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/44bcf53a81c2.jpg"
+    },
+    {
+      "id": "3f13cec015ce",
+      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+      "summary": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
+      "bullets": [
+        "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
+        "Verified report tracked directly from official coverage on Why is Trump ramping up pressure on Cuba – and where do."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/3f13cec015ce.jpg"
+    },
+    {
+      "id": "9f0c1c46fe03",
+      "title": "67-Year-Old Farmer Matcheted To Death On Ondo Farm",
+      "summary": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
+      "bullets": [
+        "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
+        "Verified report tracked directly from official coverage on 67-Year-Old Farmer Matcheted To Death On Ondo Farm."
+      ],
+      "numbers": [
+        "67",
+        "11",
+        "2026"
+      ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/11/2027-obi-atiku-are-working-for-tinubu-says-apcs-morka/",
+      "source_url": "https://www.channelstv.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Sports",
+      "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/14d5cc5c896b.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/9f0c1c46fe03.jpg"
     },
     {
-      "id": "393cc59420d4",
-      "title": "‘Watch over the children and me,’ Francis Duru’s widow bids actor farewell",
-      "summary": "Francis Duru's widow, Adokiye, called the late Nollywood actor her king and hero at his burial in Imo State, asking him to watch over the family. Read More: https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/",
+      "id": "7fe02b290129",
+      "title": "Police Arrest Two, Recover 21 Live Cartridges, 25kg Gunpowder In Akwa Ibom",
+      "summary": "The police said both suspects and the recovered exhibits were in custody, as investigations continued to establish the full extent of their activities and identify other persons connected to the operation.",
       "bullets": [
-        "Francis Duru's widow, Adokiye, called the late Nollywood actor her king and hero at his burial in Imo State, asking him to watch over the family.",
-        "Read More: https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/watch-over-the-children-and-me-francis-durus-widow-bids-actor-farewell/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/393cc59420d4.jpg"
-    },
-    {
-      "id": "251ecce309d8",
-      "title": "Jigawa targets 9MW power supply to end 15-year blackout in three LGs",
-      "summary": "NamaJigawa State Governor, Umar Namadi, has promised to end years of darkness in Guri, Kiri-Kasamma and Birniwa, as Jigawa State partners the Rural Electrification Agency to provide three megawatts of electricity to each of the three local government areas. Read More: https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/",
-      "bullets": [
-        "NamaJigawa State Governor, Umar Namadi, has promised to end years of darkness in Guri, Kiri-Kasamma and Birniwa, as Jigawa State partners the Rural Electrification Agency to provide three megawatts of electricity to each of the three local government areas.",
-        "Read More: https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/"
+        "The police said both suspects and the recovered exhibits were in custody, as investigations continued to establish the full extent of their activities and identify other persons connected to the operation.",
+        "Verified report tracked directly from official coverage on Police Arrest Two, Recover 21 Live Cartridges, 25kg Gun."
       ],
       "numbers": [
-        "15"
+        "21",
+        "25"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/jigawa-targets-9mw-power-supply-to-end-15-year-blackout-in-three-lgs/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/12/police-arrest-two-recover-21-live-cartridges-25kg-gunpowder-in-akwa-ibom/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/251ecce309d8.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/7fe02b290129.jpg"
     },
     {
-      "id": "bac83cae2d71",
-      "title": "Nollywood actor Francis Duru buried in Imo",
-      "summary": "Nollywood actor Francis Duru has been buried in Okai, Eziama, Isiala Mbano LGA, Imo State, after dying in October following a brief illness. Read More: https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/",
+      "id": "a4224990fa49",
+      "title": "Dortmund Sink Augsburg To Go Four Points Clear In Bundesliga",
+      "summary": "Second-placed champions Bayern Munich, who are at Hoffenheim, and third-placed Bayer Leverkusen, who host Mainz, could close the gap on Sunday.",
       "bullets": [
-        "Nollywood actor Francis Duru has been buried in Okai, Eziama, Isiala Mbano LGA, Imo State, after dying in October following a brief illness.",
-        "Read More: https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/bac83cae2d71.jpg"
-    },
-    {
-      "id": "8efa26f25eab",
-      "title": "‘Daddy is coming home,’ Joshua tells newborn daughter after Fury win",
-      "summary": "Anthony Joshua sent an emotional message to his newborn daughter after beating Tyson Fury on a majority decision in Cardiff to become a three-time champion Read More: https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/",
-      "bullets": [
-        "Anthony Joshua sent an emotional message to his newborn daughter after beating Tyson Fury on a majority decision in Cardiff to become a three-time champion Read More: https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/",
-        "Verified report tracked directly from official coverage on ‘Daddy is coming home,’ Joshua tells newborn daughter a."
+        "Second-placed champions Bayern Munich, who are at Hoffenheim, and third-placed Bayer Leverkusen, who host Mainz, could close the gap on Sunday.",
+        "Verified report tracked directly from official coverage on Dortmund Sink Augsburg To Go Four Points Clear In Bunde."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/daddy-is-coming-home-joshua-tells-newborn-daughter-after-fury-win/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/12/dortmund-sink-augsburg-to-go-four-points-clear-in-bundesliga/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/8efa26f25eab.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/a4224990fa49.jpg"
     },
     {
-      "id": "272ca8e85d87",
-      "title": "Drake loses $900,000 bet as Joshua defeats Fury",
-      "summary": "Canadian rapper, Aubrey Graham, popularly known as Drake, has reportedly lost a $900,000 wager after backing Tyson Fury to defeat Anthony Joshua in their heavyweight showdown. Read More: https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/",
+      "id": "cf92cdc3fa9f",
+      "title": "La Liga Leaders Barcelona Hit Malaga For Six",
+      "summary": "Barca claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up.",
       "bullets": [
-        "Canadian rapper, Aubrey Graham, popularly known as Drake, has reportedly lost a $900,000 wager after backing Tyson Fury to defeat Anthony Joshua in their heavyweight showdown.",
-        "Read More: https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/"
+        "Barca claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up.",
+        "Verified report tracked directly from official coverage on La Liga Leaders Barcelona Hit Malaga For Six."
       ],
       "numbers": [
-        "$900,000",
-        "900000"
+        "10"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/drake-loses-900000-bet-as-joshua-defeats-fury/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/12/la-liga-leaders-barcelona-hit-malaga-for-six/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T06:14:44.697302+00:00",
-      "image": "images/272ca8e85d87.jpg"
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/cf92cdc3fa9f.jpg"
+    },
+    {
+      "id": "9e5454aaa42c",
+      "title": "Controversial Late Own Goal Rescues Man City In 3-3 Draw Against Chelsea",
+      "summary": "Maresca's side were bailed out in the closing stages when Marc Guehi's potential foul on Colwill, which led directly to his own goal, went unpunished by VAR.",
+      "bullets": [
+        "Maresca's side were bailed out in the closing stages when Marc Guehi's potential foul on Colwill, which led directly to his own goal, went unpunished by VAR.",
+        "Verified report tracked directly from official coverage on Controversial Late Own Goal Rescues Man City In 3-3 Dra."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/12/controversial-late-own-goal-rescues-man-city-in-3-3-draw-against-chelsea/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/9e5454aaa42c.jpg"
+    },
+    {
+      "id": "0df5ff34c524",
+      "title": "IGP orders nationwide crackdown on illegal firearms ahead of 2027 elections",
+      "summary": "This comes amid concerns over election-related violence ahead of the 2027 general elections, with illegal firearms posing a potential threat to political campaigns, voter safety and the credibility of the electoral process.",
+      "bullets": [
+        "This comes amid concerns over election-related violence ahead of the 2027 general elections, with illegal firearms posing a potential threat to political campaigns, voter safety and the credibility of the electoral process.",
+        "Verified report tracked directly from official coverage on IGP orders nationwide crackdown on illegal firearms ahe."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932016-igp-orders-nationwide-crackdown-on-illegal-firearms-ahead-of-2027-elections.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/0df5ff34c524.jpg"
+    },
+    {
+      "id": "a4b2494f9c0b",
+      "title": "I alerted police, SSS to threats before Uduere killings – Omo-Agege",
+      "summary": "The police confirmed that six people were killed and several others injured during the attack.",
+      "bullets": [
+        "The police confirmed that six people were killed and several others injured during the attack.",
+        "Verified report tracked directly from official coverage on I alerted police, SSS to threats before Uduere killings."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932013-i-alerted-police-sss-to-threats-before-uduere-killings-omo-agege.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/a4b2494f9c0b.jpg"
+    },
+    {
+      "id": "012a06dd8618",
+      "title": "Crude Oil Production: Navy targets 2m barrels per day in 2027",
+      "summary": "The Chief of Operations, Naval Headquarters, Patrick Effah, said this while speaking with journalists in Abuja on Thursday.",
+      "bullets": [
+        "The Chief of Operations, Naval Headquarters, Patrick Effah, said this while speaking with journalists in Abuja on Thursday.",
+        "Verified report tracked directly from official coverage on Crude Oil Production: Navy targets 2m barrels per day i."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932011-crude-oil-production-navy-targets-2m-barrels-per-day-in-2027.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/012a06dd8618.jpg"
+    },
+    {
+      "id": "f2b57966bf62",
+      "title": "NEMA, SEMA distribute relief materials to 607 households affected by floods in Ebonyi",
+      "summary": "The First Lady of Ebonyi Sttate Uzoamaka Nwifuru, who officially launched the distribution of the items, described the intervention as a demonstration of government’s concern for residents who lost their household belongings to the disaster.",
+      "bullets": [
+        "The First Lady of Ebonyi Sttate Uzoamaka Nwifuru, who officially launched the distribution of the items, described the intervention as a demonstration of government’s concern for residents who lost their household belongings to the disaster.",
+        "Verified report tracked directly from official coverage on NEMA, SEMA distribute relief materials to 607 household."
+      ],
+      "numbers": [
+        "607"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/932008-nema-sema-distribute-relief-materials-to-607-households-affected-by-floods-in-ebonyi.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/f2b57966bf62.jpg"
+    },
+    {
+      "id": "91df07213d60",
+      "title": "PIND, Okomu Oil unite 17 Edo communities through cultural celebrations",
+      "summary": "The Initiative brings more than 600 people together to promote peaceful coexistence amid efforts to strengthen community-led conflict prevention.",
+      "bullets": [
+        "The Initiative brings more than 600 people together to promote peaceful coexistence amid efforts to strengthen community-led conflict prevention.",
+        "Verified report tracked directly from official coverage on PIND, Okomu Oil unite 17 Edo communities through cultur."
+      ],
+      "numbers": [
+        "17",
+        "600"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932005-pind-okomu-oil-unite-17-edo-communities-through-cultural-celebrations.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/91df07213d60.jpg"
+    },
+    {
+      "id": "42e19185e268",
+      "title": "LAWMA rehabilitates Olusosun dumpsite to boost waste disposal capacity",
+      "summary": "LAWMA has rehabilitated the E2 tipping platform at Olusosun dumpsite, which can take 10 trucks at once, to ease waste evacuation across Lagos this festive Read More: https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/",
+      "bullets": [
+        "LAWMA has rehabilitated the E2 tipping platform at Olusosun dumpsite, which can take 10 trucks at once, to ease waste evacuation across Lagos this festive Read More: https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/",
+        "Verified report tracked directly from official coverage on LAWMA rehabilitates Olusosun dumpsite to boost waste di."
+      ],
+      "numbers": [
+        "10"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "image": "images/42e19185e268.jpg"
     }
   ]
 }
