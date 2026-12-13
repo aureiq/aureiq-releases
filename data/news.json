@@ -1,8 +1,107 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-12T21:12:52.894554+00:00",
-  "count": 40,
+  "updated_at": "2026-12-13T09:21:22.510362+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "d9af88825bae",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+      "bullets": [
+        "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+        "Verified report tracked directly from official coverage on Bringing war-torn Gaza’s historic Firas Market back to ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/d9af88825bae.jpg"
+    },
+    {
+      "id": "1d4f8f535cb9",
+      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+      "bullets": [
+        "Why can some children go to school while others cannot?",
+        "Why do some children have plenty to eat while others go hungry?"
+      ],
+      "numbers": [
+        "80"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/1d4f8f535cb9.jpg"
+    },
+    {
+      "id": "c1f2d74538d3",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+      "bullets": [
+        "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+        "Verified report tracked directly from official coverage on World News in Brief: Violence escalates in Haiti, X, th."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/c1f2d74538d3.jpg"
+    },
+    {
+      "id": "713b7d771cd3",
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+      "bullets": [
+        "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war.",
+        "The Security Council heard the latest updates from top UN officials on Friday afternoon."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/713b7d771cd3.jpg"
+    },
+    {
+      "id": "07d17ae050f3",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+      "bullets": [
+        "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+        "Verified report tracked directly from official coverage on DR Congo: Ebola cases top 13,000 as fighting hampers re."
+      ],
+      "numbers": [
+        "13,000"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/07d17ae050f3.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +120,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +143,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +166,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +187,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +208,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "0d8f6af084df",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "13",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/0d8f6af084df.jpg"
     },
     {
       "id": "f2b5554b8b5f",
@@ -132,7 +254,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/f2b5554b8b5f.jpg"
     },
     {
@@ -153,7 +275,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/bab3d56f9102.jpg"
     },
     {
@@ -175,7 +297,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/8bdf95d57cf6.jpg"
     },
     {
@@ -197,83 +319,37 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/4e7f8d37f40b.jpg"
     },
     {
-      "id": "c6455c046e5a",
-      "title": "Free Fall without Air Resistance",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#160;g: \\[\\LARGE...",
+      "id": "cf8fb8fef29c",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
       "bullets": [
-        "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object.",
-        "The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#160;g: \\[\\LARGE..."
+        "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+        "Verified report tracked directly from official coverage on Volunteers give mattresses and food to those displaced ."
       ],
-      "numbers": [
-        "160"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/c6455c046e5a.jpg"
-    },
-    {
-      "id": "dd5a174da2f8",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "bullets": [
-        "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-        "Verified report tracked directly from official coverage on Blast at Serbia explosives factory kills 11 and injures."
-      ],
-      "numbers": [
-        "11",
-        "1,700"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/dd5a174da2f8.jpg"
-    },
-    {
-      "id": "508614113393",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
-      "bullets": [
-        "A number of people are dead and hundreds injured, local officials say.",
-        "Verified report tracked directly from official coverage on 'It's a catastrophe': Moment blast rips through Serbia ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/508614113393.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/cf8fb8fef29c.jpg"
     },
     {
       "id": "f7dae2c3ae85",
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
       "bullets": [
-        "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+        "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
         "Verified report tracked directly from official coverage on Serbia explosion survivors describe waking to screams a."
       ],
-      "numbers": [
-        "10",
-        "15"
-      ],
+      "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
@@ -281,46 +357,89 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/f7dae2c3ae85.jpg"
     },
     {
-      "id": "73ffdbd5d5dd",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "id": "8e732e4e130b",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
       "bullets": [
-        "Bart De Wever quits after months of failed negotiations over the country's budget.",
-        "Verified report tracked directly from official coverage on Belgium's prime minister resigns after failed budget ne."
+        "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+        "Verified report tracked directly from official coverage on Family of slain chef Liang Jie Cai calls for unity as r."
       ],
-      "numbers": [],
+      "numbers": [
+        "100",
+        "84"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/8e732e4e130b.jpg"
+    },
+    {
+      "id": "f17debf78a3a",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "bullets": [
+        "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+        "Verified report tracked directly from official coverage on 500 applications and no luck: A top student's battle to."
+      ],
+      "numbers": [
+        "500"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/73ffdbd5d5dd.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/f17debf78a3a.jpg"
     },
     {
-      "id": "cfd132a15ea9",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "id": "568707082376",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
       "bullets": [
-        "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-        "Verified report tracked directly from official coverage on Gaza doctors save baby delivered from mother killed in ."
+        "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+        "Verified report tracked directly from official coverage on 'My world fell apart' - Cuban migrant deported by US to."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "source_url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/cfd132a15ea9.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/568707082376.jpg"
+    },
+    {
+      "id": "f37d8268c105",
+      "title": "Nigeria immigration system breach - Could your identity be at risk?",
+      "summary": "The breach has prompted concern among Nigerians and some previous visitors to the country.",
+      "bullets": [
+        "The breach has prompted concern among Nigerians and some previous visitors to the country.",
+        "Verified report tracked directly from official coverage on Nigeria immigration system breach - Could your identity."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/f37d8268c105.jpg"
     },
     {
       "id": "a9ae40a16e7c",
@@ -338,7 +457,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/a9ae40a16e7c.jpg"
     },
     {
@@ -357,7 +476,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/b38782419d0d.jpg"
     },
     {
@@ -376,29 +495,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/6b3503a0a430.jpg"
-    },
-    {
-      "id": "51f1074754cd",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "bullets": [
-        "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-        "Verified report tracked directly from official coverage on Eritreans flee to the mountains as military call-up int."
-      ],
-      "numbers": [
-        "70"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/51f1074754cd.jpg"
     },
     {
       "id": "a92e513a3f05",
@@ -418,334 +516,232 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
       "image": "images/a92e513a3f05.jpg"
     },
     {
-      "id": "7ec126511016",
-      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
-      "summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+      "id": "fdad36c2762d",
+      "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+      "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
       "bullets": [
-        "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
-        "Verified report tracked directly from official coverage on Italian police fire water cannon as clashes erupt at Ro."
+        "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
+        "Verified report tracked directly from official coverage on US’s Vance tells CEOs that ‘era of globalism is over’."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
       "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/fdad36c2762d.jpg"
+    },
+    {
+      "id": "02ba08fecf95",
+      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+      "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+      "bullets": [
+        "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+        "Verified report tracked directly from official coverage on Trump says Putin to join G20 via video; Zelenskyy slams."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/7ec126511016.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/02ba08fecf95.jpg"
     },
     {
-      "id": "cb7ee7acb6bf",
-      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
-      "summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+      "id": "d349213692b9",
+      "title": "2026: The year in pictures",
+      "summary": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
       "bullets": [
-        "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
-        "Verified report tracked directly from official coverage on ‘It is not getting better’: Poverty rises again in Mile."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/cb7ee7acb6bf.jpg"
-    },
-    {
-      "id": "1985c233bd1d",
-      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-      "summary": "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
-      "bullets": [
-        "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
-        "Verified report tracked directly from official coverage on Mourning Jacky Liang, Asian New Yorkers grapple with wh."
+        "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
+        "Verified report tracked directly from official coverage on 2026: The year in pictures."
       ],
       "numbers": [
-        "039"
+        "2026"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/1985c233bd1d.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/d349213692b9.jpg"
     },
     {
-      "id": "44bcf53a81c2",
-      "title": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
-      "summary": "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
+      "id": "b85b093cdaa0",
+      "title": "Escaped tiger captured in India after eight-day search",
+      "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
       "bullets": [
-        "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
-        "Verified report tracked directly from official coverage on Manchester City and Chelsea share 6-goals as Haaland mi."
+        "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+        "Verified report tracked directly from official coverage on Escaped tiger captured in India after eight-day search."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/44bcf53a81c2.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/b85b093cdaa0.jpg"
     },
     {
-      "id": "3f13cec015ce",
-      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-      "summary": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
+      "id": "86d9ca4c462f",
+      "title": "US Senator displays bomb casing decorated for Christmas",
+      "summary": "US Senator James Lankford is facing backlash over displaying a 500-pound bomb casing decorated for Christmas.",
       "bullets": [
-        "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
-        "Verified report tracked directly from official coverage on Why is Trump ramping up pressure on Cuba – and where do."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/3f13cec015ce.jpg"
-    },
-    {
-      "id": "9f0c1c46fe03",
-      "title": "67-Year-Old Farmer Matcheted To Death On Ondo Farm",
-      "summary": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
-      "bullets": [
-        "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
-        "Verified report tracked directly from official coverage on 67-Year-Old Farmer Matcheted To Death On Ondo Farm."
+        "US Senator James Lankford is facing backlash over displaying a 500-pound bomb casing decorated for Christmas.",
+        "Verified report tracked directly from official coverage on US Senator displays bomb casing decorated for Christmas."
       ],
       "numbers": [
-        "67",
+        "500"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/86d9ca4c462f.jpg"
+    },
+    {
+      "id": "3f6770653229",
+      "title": "Three Children Die, Eight Injured In Katsina Pit Collapse",
+      "summary": "Reacting to the tragedy, Katsina State Governor, Malam Dikko Umaru Radda, expressed deep sorrow over the loss of the children, describing the incident as heartbreaking.",
+      "bullets": [
+        "Reacting to the tragedy, Katsina State Governor, Malam Dikko Umaru Radda, expressed deep sorrow over the loss of the children, describing the incident as heartbreaking.",
+        "Verified report tracked directly from official coverage on Three Children Die, Eight Injured In Katsina Pit Collap."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/13/three-children-die-eight-injured-in-katsina-pit-collapse/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/3f6770653229.jpg"
+    },
+    {
+      "id": "29310e850dce",
+      "title": "Trump’s G20 To Feature Putin On Zoom, Dinner With Xi",
+      "summary": "Putin has not attended a meeting of the Group of 20 leading economies in person since 2019, and has been a pariah on the global stage since the full-scale invasion of Ukraine in 2022.",
+      "bullets": [
+        "Putin has not attended a meeting of the Group of 20 leading economies in person since 2019, and has been a pariah on the global stage since the full-scale invasion of Ukraine in 2022.",
+        "Verified report tracked directly from official coverage on Trump’s G20 To Feature Putin On Zoom, Dinner With Xi."
+      ],
+      "numbers": [
+        "20",
+        "2019",
+        "2022"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/29310e850dce.jpg"
+    },
+    {
+      "id": "3a0399bb794d",
+      "title": "Serbia Holds National Mourning After Factory Blasts Kill 11, Injure Nearly 1800",
+      "summary": "The cause of the initial blast was not yet known and the prosecutor's office for organised crime has taken over the investigation.",
+      "bullets": [
+        "The cause of the initial blast was not yet known and the prosecutor's office for organised crime has taken over the investigation.",
+        "Verified report tracked directly from official coverage on Serbia Holds National Mourning After Factory Blasts Kil."
+      ],
+      "numbers": [
         "11",
-        "2026"
+        "1800"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/9f0c1c46fe03.jpg"
-    },
-    {
-      "id": "7fe02b290129",
-      "title": "Police Arrest Two, Recover 21 Live Cartridges, 25kg Gunpowder In Akwa Ibom",
-      "summary": "The police said both suspects and the recovered exhibits were in custody, as investigations continued to establish the full extent of their activities and identify other persons connected to the operation.",
-      "bullets": [
-        "The police said both suspects and the recovered exhibits were in custody, as investigations continued to establish the full extent of their activities and identify other persons connected to the operation.",
-        "Verified report tracked directly from official coverage on Police Arrest Two, Recover 21 Live Cartridges, 25kg Gun."
-      ],
-      "numbers": [
-        "21",
-        "25"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/12/police-arrest-two-recover-21-live-cartridges-25kg-gunpowder-in-akwa-ibom/",
+      "source_url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/7fe02b290129.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/3a0399bb794d.jpg"
     },
     {
-      "id": "a4224990fa49",
-      "title": "Dortmund Sink Augsburg To Go Four Points Clear In Bundesliga",
-      "summary": "Second-placed champions Bayern Munich, who are at Hoffenheim, and third-placed Bayer Leverkusen, who host Mainz, could close the gap on Sunday.",
+      "id": "d57c91069765",
+      "title": "APC Condemns Alleged Attack On Atiku, Calls For Arrest Of Perpetrators",
+      "summary": "The party also called on security agencies to apprehend and prosecute those responsible for the incident.",
       "bullets": [
-        "Second-placed champions Bayern Munich, who are at Hoffenheim, and third-placed Bayer Leverkusen, who host Mainz, could close the gap on Sunday.",
-        "Verified report tracked directly from official coverage on Dortmund Sink Augsburg To Go Four Points Clear In Bunde."
+        "The party also called on security agencies to apprehend and prosecute those responsible for the incident.",
+        "Verified report tracked directly from official coverage on APC Condemns Alleged Attack On Atiku, Calls For Arrest ."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/12/dortmund-sink-augsburg-to-go-four-points-clear-in-bundesliga/",
+      "source_url": "https://www.channelstv.com/2026/12/12/apc-condemns-alleged-attack-on-atiku-calls-for-arrest-of-perpetrators/",
       "region": "Nigeria",
-      "category": "Health",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/a4224990fa49.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/d57c91069765.jpg"
     },
     {
-      "id": "cf92cdc3fa9f",
-      "title": "La Liga Leaders Barcelona Hit Malaga For Six",
-      "summary": "Barca claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up.",
+      "id": "5c53f4c7674c",
+      "title": "2027: Obi Urges Nigerians To Reject Vote-Buying, Promises To Tackle Insecurity, Poverty",
+      "summary": "He spoke on Saturday at a town hall meeting with party members and supporters at the Olusegun Obasanjo Presidential Library in Abeokuta, the Ogun State capital.",
       "bullets": [
-        "Barca claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up.",
-        "Verified report tracked directly from official coverage on La Liga Leaders Barcelona Hit Malaga For Six."
-      ],
-      "numbers": [
-        "10"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/12/la-liga-leaders-barcelona-hit-malaga-for-six/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/cf92cdc3fa9f.jpg"
-    },
-    {
-      "id": "9e5454aaa42c",
-      "title": "Controversial Late Own Goal Rescues Man City In 3-3 Draw Against Chelsea",
-      "summary": "Maresca's side were bailed out in the closing stages when Marc Guehi's potential foul on Colwill, which led directly to his own goal, went unpunished by VAR.",
-      "bullets": [
-        "Maresca's side were bailed out in the closing stages when Marc Guehi's potential foul on Colwill, which led directly to his own goal, went unpunished by VAR.",
-        "Verified report tracked directly from official coverage on Controversial Late Own Goal Rescues Man City In 3-3 Dra."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/12/controversial-late-own-goal-rescues-man-city-in-3-3-draw-against-chelsea/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/9e5454aaa42c.jpg"
-    },
-    {
-      "id": "0df5ff34c524",
-      "title": "IGP orders nationwide crackdown on illegal firearms ahead of 2027 elections",
-      "summary": "This comes amid concerns over election-related violence ahead of the 2027 general elections, with illegal firearms posing a potential threat to political campaigns, voter safety and the credibility of the electoral process.",
-      "bullets": [
-        "This comes amid concerns over election-related violence ahead of the 2027 general elections, with illegal firearms posing a potential threat to political campaigns, voter safety and the credibility of the electoral process.",
-        "Verified report tracked directly from official coverage on IGP orders nationwide crackdown on illegal firearms ahe."
+        "He spoke on Saturday at a town hall meeting with party members and supporters at the Olusegun Obasanjo Presidential Library in Abeokuta, the Ogun State capital.",
+        "Verified report tracked directly from official coverage on 2027: Obi Urges Nigerians To Reject Vote-Buying, Promis."
       ],
       "numbers": [
         "2027"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932016-igp-orders-nationwide-crackdown-on-illegal-firearms-ahead-of-2027-elections.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/12/2027-obi-urges-nigerians-to-reject-vote-buying-promises-to-tackle-insecurity-poverty/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/0df5ff34c524.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/5c53f4c7674c.jpg"
     },
     {
-      "id": "a4b2494f9c0b",
-      "title": "I alerted police, SSS to threats before Uduere killings – Omo-Agege",
-      "summary": "The police confirmed that six people were killed and several others injured during the attack.",
+      "id": "ec90b18ad1e5",
+      "title": "NPFL: Enyimba, Rangers set for explosive derby; Aba giants battle slide",
+      "summary": "The gulf between both sides in the current standings makes the contest even more significant",
       "bullets": [
-        "The police confirmed that six people were killed and several others injured during the attack.",
-        "Verified report tracked directly from official coverage on I alerted police, SSS to threats before Uduere killings."
+        "The gulf between both sides in the current standings makes the contest even more significant",
+        "Verified report tracked directly from official coverage on NPFL: Enyimba, Rangers set for explosive derby; Aba gia."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932013-i-alerted-police-sss-to-threats-before-uduere-killings-omo-agege.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/a4b2494f9c0b.jpg"
-    },
-    {
-      "id": "012a06dd8618",
-      "title": "Crude Oil Production: Navy targets 2m barrels per day in 2027",
-      "summary": "The Chief of Operations, Naval Headquarters, Patrick Effah, said this while speaking with journalists in Abuja on Thursday.",
-      "bullets": [
-        "The Chief of Operations, Naval Headquarters, Patrick Effah, said this while speaking with journalists in Abuja on Thursday.",
-        "Verified report tracked directly from official coverage on Crude Oil Production: Navy targets 2m barrels per day i."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932011-crude-oil-production-navy-targets-2m-barrels-per-day-in-2027.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/012a06dd8618.jpg"
-    },
-    {
-      "id": "f2b57966bf62",
-      "title": "NEMA, SEMA distribute relief materials to 607 households affected by floods in Ebonyi",
-      "summary": "The First Lady of Ebonyi Sttate Uzoamaka Nwifuru, who officially launched the distribution of the items, described the intervention as a demonstration of government’s concern for residents who lost their household belongings to the disaster.",
-      "bullets": [
-        "The First Lady of Ebonyi Sttate Uzoamaka Nwifuru, who officially launched the distribution of the items, described the intervention as a demonstration of government’s concern for residents who lost their household belongings to the disaster.",
-        "Verified report tracked directly from official coverage on NEMA, SEMA distribute relief materials to 607 household."
-      ],
-      "numbers": [
-        "607"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/932008-nema-sema-distribute-relief-materials-to-607-households-affected-by-floods-in-ebonyi.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/f2b57966bf62.jpg"
-    },
-    {
-      "id": "91df07213d60",
-      "title": "PIND, Okomu Oil unite 17 Edo communities through cultural celebrations",
-      "summary": "The Initiative brings more than 600 people together to promote peaceful coexistence amid efforts to strengthen community-led conflict prevention.",
-      "bullets": [
-        "The Initiative brings more than 600 people together to promote peaceful coexistence amid efforts to strengthen community-led conflict prevention.",
-        "Verified report tracked directly from official coverage on PIND, Okomu Oil unite 17 Edo communities through cultur."
-      ],
-      "numbers": [
-        "17",
-        "600"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/932005-pind-okomu-oil-unite-17-edo-communities-through-cultural-celebrations.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/91df07213d60.jpg"
-    },
-    {
-      "id": "42e19185e268",
-      "title": "LAWMA rehabilitates Olusosun dumpsite to boost waste disposal capacity",
-      "summary": "LAWMA has rehabilitated the E2 tipping platform at Olusosun dumpsite, which can take 10 trucks at once, to ease waste evacuation across Lagos this festive Read More: https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/",
-      "bullets": [
-        "LAWMA has rehabilitated the E2 tipping platform at Olusosun dumpsite, which can take 10 trucks at once, to ease waste evacuation across Lagos this festive Read More: https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/",
-        "Verified report tracked directly from official coverage on LAWMA rehabilitates Olusosun dumpsite to boost waste di."
-      ],
-      "numbers": [
-        "10"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/lawma-rehabilitates-olusosun-dumpsite-to-boost-waste-disposal-capacity/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932061-npfl-enyimba-rangers-set-for-explosive-derby-aba-giants-battle-slide.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-12T21:12:52.894554+00:00",
-      "image": "images/42e19185e268.jpg"
+      "published_at": "2026-12-13T09:21:22.510362+00:00",
+      "image": "images/ec90b18ad1e5.jpg"
     }
   ]
 }
