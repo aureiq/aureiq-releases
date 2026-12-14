@@ -1,107 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-14T01:27:37.787570+00:00",
-  "count": 45,
+  "updated_at": "2026-12-14T16:32:15.154492+00:00",
+  "count": 35,
   "stories": [
-    {
-      "id": "91f18f11370b",
-      "title": "Treating malnutrition, one child at a time in central Haiti",
-      "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-      "bullets": [
-        "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-        "Verified report tracked directly from official coverage on Treating malnutrition, one child at a time in central H."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/91f18f11370b.jpg"
-    },
-    {
-      "id": "b11f3a5d3714",
-      "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-      "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
-      "bullets": [
-        "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany.",
-        "For those who made it, the message was clear: young people want more than an invitation to speak."
-      ],
-      "numbers": [
-        "47,000"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-      "region": "US & Europe",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/b11f3a5d3714.jpg"
-    },
-    {
-      "id": "d9af88825bae",
-      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-      "bullets": [
-        "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-        "Verified report tracked directly from official coverage on Bringing war-torn Gaza’s historic Firas Market back to ."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/d9af88825bae.jpg"
-    },
-    {
-      "id": "1d4f8f535cb9",
-      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-      "bullets": [
-        "Why can some children go to school while others cannot?",
-        "Why do some children have plenty to eat while others go hungry?"
-      ],
-      "numbers": [
-        "80"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/1d4f8f535cb9.jpg"
-    },
-    {
-      "id": "c1f2d74538d3",
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-      "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-      "bullets": [
-        "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-        "Verified report tracked directly from official coverage on World News in Brief: Violence escalates in Haiti, X, th."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/c1f2d74538d3.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -120,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -143,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -166,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -187,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -208,8 +109,69 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "61fc31374d74",
+      "title": "NASA Data to Discovery Challenge",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "bullets": [
+        "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+        "Verified report tracked directly from official coverage on NASA Data to Discovery Challenge."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/61fc31374d74.jpg"
+    },
+    {
+      "id": "6e73bd071a17",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "14",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/6e73bd071a17.jpg"
+    },
+    {
+      "id": "fdd2187b0af6",
+      "title": "Record Heat in California’s Coastal Waters",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "bullets": [
+        "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+        "Verified report tracked directly from official coverage on Record Heat in California’s Coastal Waters."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/fdd2187b0af6.jpg"
     },
     {
       "id": "32ae862b7e92",
@@ -232,7 +194,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/32ae862b7e92.jpg"
     },
     {
@@ -255,495 +217,525 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
       "image": "images/0d8f6af084df.jpg"
     },
     {
-      "id": "f2b5554b8b5f",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon's Brood Explanation: [&#8230;]",
+      "id": "334372062e00",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+        "Verified report tracked directly from official coverage on China earthquake kills 61 as rescuers search for surviv."
       ],
       "numbers": [
-        "2026",
-        "12",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/f2b5554b8b5f.jpg"
-    },
-    {
-      "id": "bab3d56f9102",
-      "title": "Historical Wind Tunnel Gallery",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [&#8230;]",
-      "bullets": [
-        "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-        "These are historical photographs of wind tunnels currently used by NASA."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/bab3d56f9102.jpg"
-    },
-    {
-      "id": "8bdf95d57cf6",
-      "title": "Basic Object Motion",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&#160;translates, or changes&#160;location, from one point to another. And an object&#160;rotates, or changes its&#160;attitude. In general, the motion of any object involves [&#8230;]",
-      "bullets": [
-        "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension.",
-        "Objects move within this domain in two ways."
-      ],
-      "numbers": [
-        "160",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/8bdf95d57cf6.jpg"
-    },
-    {
-      "id": "84fa66cf870d",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "bullets": [
-        "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-        "Verified report tracked directly from official coverage on Serbia explosion death toll rises to 14 as thousands st."
-      ],
-      "numbers": [
-        "14",
-        "1,700"
+        "61"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/84fa66cf870d.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/334372062e00.jpg"
     },
     {
-      "id": "df41406a2e7e",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "id": "bf8983fb50c7",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
       "bullets": [
-        "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-        "Verified report tracked directly from official coverage on Smoke rises from site of Serbia blast as cause remains ."
+        "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+        "Verified report tracked directly from official coverage on Israel's new cabinet approves inquiry into 7 October 20."
       ],
       "numbers": [
-        "13",
-        "1,800"
+        "2023"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/df41406a2e7e.jpg"
-    },
-    {
-      "id": "cf44761a456e",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "bullets": [
-        "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-        "Verified report tracked directly from official coverage on A year on from Bondi shooting, a divided Australia look."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/cf44761a456e.jpg"
-    },
-    {
-      "id": "638043a88cd4",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "bullets": [
-        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-        "Verified report tracked directly from official coverage on Republicans win last two House seats of midterms follow."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/638043a88cd4.jpg"
-    },
-    {
-      "id": "ab755b90c1a9",
-      "title": "TV actor Lee Majors dies aged 87",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "bullets": [
-        "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-        "Verified report tracked directly from official coverage on TV actor Lee Majors dies aged 87."
-      ],
-      "numbers": [
-        "87",
-        "1960",
-        "1980"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/ab755b90c1a9.jpg"
-    },
-    {
-      "id": "f37d8268c105",
-      "title": "Nigeria immigration system breach - could your identity be at risk?",
-      "summary": "The breach has prompted concern among Nigerians and some previous visitors to the country.",
-      "bullets": [
-        "The breach has prompted concern among Nigerians and some previous visitors to the country.",
-        "Verified report tracked directly from official coverage on Nigeria immigration system breach - could your identity."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/f37d8268c105.jpg"
-    },
-    {
-      "id": "b4c7acae9fa5",
-      "title": "Chawinga voted BBC Women's Footballer of the Year",
-      "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-      "bullets": [
-        "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-        "Verified report tracked directly from official coverage on Chawinga voted BBC Women's Footballer of the Year."
-      ],
-      "numbers": [
-        "2026"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/b4c7acae9fa5.jpg"
-    },
-    {
-      "id": "a9ae40a16e7c",
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-      "bullets": [
-        "Peter Obi races for president with a fractured movement and a country under economic strain.",
-        "Verified report tracked directly from official coverage on Can Nigeria's 'Obidient' movement turn their online ene."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/a9ae40a16e7c.jpg"
-    },
-    {
-      "id": "b38782419d0d",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "bullets": [
-        "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-        "Verified report tracked directly from official coverage on Eritrea threatens UK with 'reciprocal measures' over vi."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/b38782419d0d.jpg"
-    },
-    {
-      "id": "6b3503a0a430",
-      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
-      "summary": "Royals and world leaders are among those affected by the breach, which affected six countries.",
-      "bullets": [
-        "Royals and world leaders are among those affected by the breach, which affected six countries.",
-        "Verified report tracked directly from official coverage on Nigeria says AI has blocked millions of cyber-attacks a."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/6b3503a0a430.jpg"
-    },
-    {
-      "id": "c3d8f9375d90",
-      "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-      "summary": "The Democratic National Committee said the &#039;diverse city&#039; would represent the &#039;broad coalition&#039; it hopes to build.",
-      "bullets": [
-        "The Democratic National Committee said the &#039;diverse city&#039; would represent the &#039;broad coalition&#039; it hopes to build.",
-        "Verified report tracked directly from official coverage on Democrats announce Philadelphia as pick for 2028 presid."
-      ],
-      "numbers": [
-        "2028",
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/c3d8f9375d90.jpg"
-    },
-    {
-      "id": "f9723367306c",
-      "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-      "summary": "Australians fly flags at half-mast, will hold a minute&#039;s silence nationwide and memorial service at Sydney Opera House.",
-      "bullets": [
-        "Australians fly flags at half-mast, will hold a minute&#039;s silence nationwide and memorial service at Sydney Opera House.",
-        "Verified report tracked directly from official coverage on Australia remembers Bondi Beach mass shooting a year af."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/f9723367306c.jpg"
-    },
-    {
-      "id": "74023b4b78aa",
-      "title": "Satellite images show devastation of Serbia blast",
-      "summary": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
-      "bullets": [
-        "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
-        "Verified report tracked directly from official coverage on Satellite images show devastation of Serbia blast."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/74023b4b78aa.jpg"
-    },
-    {
-      "id": "269f453d8d1f",
-      "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-      "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-      "bullets": [
-        "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-        "Verified report tracked directly from official coverage on Trump to host Israeli Prime Minister Gadi Eisenkot at M."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/269f453d8d1f.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/bf8983fb50c7.jpg"
     },
     {
-      "id": "f2cdb2784240",
-      "title": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
-      "summary": "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
+      "id": "7abe6ebec788",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "bullets": [
-        "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
-        "Verified report tracked directly from official coverage on Fears of an AI bubble have waned, but not gone away, as."
+        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+        "Verified report tracked directly from official coverage on Burnham says he will call out Putin if he joins G20 via."
       ],
       "numbers": [
-        "2027",
-        "2026"
+        "20"
       ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/f2cdb2784240.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/7abe6ebec788.jpg"
     },
     {
-      "id": "72862bd74e0c",
-      "title": "Man City Financial Breaches Appeal Begins Monday",
-      "summary": "An independent commission found the club guilty of operating a disguised funding scheme, which used a series of \"sham\" arrangements to inflate sponsorship revenues over a nine-season period. The aim was to circumvent spending restrictions.",
+      "id": "2983a361b781",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
       "bullets": [
-        "An independent commission found the club guilty of operating a disguised funding scheme, which used a series of \"sham\" arrangements to inflate sponsorship revenues over a nine-season period.",
-        "The aim was to circumvent spending restrictions."
+        "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+        "Verified report tracked directly from official coverage on Russia confirms Christmas and New Year ceasefires in Uk."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/13/man-city-financial-breaches-appeal-begins-monday/",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/2983a361b781.jpg"
+    },
+    {
+      "id": "5617a185048d",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "bullets": [
+        "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+        "Verified report tracked directly from official coverage on Race to find survivors as dozens feared trapped in Indi."
+      ],
+      "numbers": [
+        "50"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/5617a185048d.jpg"
+    },
+    {
+      "id": "31d4a11387b3",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "bullets": [
+        "Violence has also raised concerns ahead of the January 2027 presidential election.",
+        "Verified report tracked directly from official coverage on Nigeria is world's second-deadliest conflict nation aft."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/31d4a11387b3.jpg"
+    },
+    {
+      "id": "d7e935ac8793",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "bullets": [
+        "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+        "Verified report tracked directly from official coverage on In pictures: Lagos holds pet carnival in bid for Guinne."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/72862bd74e0c.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/d7e935ac8793.jpg"
     },
     {
-      "id": "ad27ac6e1b18",
-      "title": "Channels Television Mourns Passing Of Ladi Akeredolu-Ale, Distinguished Journalist, Former Senior Executive",
-      "summary": "Having joined the organisation in its formative years, he made an enduring contribution to the development of its newsroom and rose to serve as Controller, Current Affairs.",
+      "id": "3ea0cd771952",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
       "bullets": [
-        "Having joined the organisation in its formative years, he made an enduring contribution to the development of its newsroom and rose to serve as Controller, Current Affairs.",
-        "Verified report tracked directly from official coverage on Channels Television Mourns Passing Of Ladi Akeredolu-Al."
+        "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+        "Verified report tracked directly from official coverage on Has Zambia's president gone from democratic darling to ."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/13/channels-television-mourns-passing-of-ladi-akeredolu-ale-distinguished-journalist-former-senior-executive/",
-      "region": "Nigeria",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/ad27ac6e1b18.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/3ea0cd771952.jpg"
     },
     {
-      "id": "38255e4d7c0f",
-      "title": "Manchester United’s Relegation Fears Deepen With Defeat At Palace",
-      "summary": "It doesn't get any easier for United next weekend when they travel to champions Arsenal.",
+      "id": "a6ce472fd6bc",
+      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
       "bullets": [
-        "It doesn't get any easier for United next weekend when they travel to champions Arsenal.",
-        "Verified report tracked directly from official coverage on Manchester United’s Relegation Fears Deepen With Defeat."
+        "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+        "Verified report tracked directly from official coverage on King Mohammed welcomes election of first Israeli PM wit."
       ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/13/manchester-uniteds-relegation-fears-deepen-with-defeat-at-palace/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/38255e4d7c0f.jpg"
-    },
-    {
-      "id": "9ef2aa810f0f",
-      "title": "Bayern Drop To Fourth After 3-1 Loss To Hoffenheim",
-      "summary": "Bayern were again flat just days after their shock 5-3 Champions League loss to Slavia Prague.",
-      "bullets": [
-        "Bayern were again flat just days after their shock 5-3 Champions League loss to Slavia Prague.",
-        "Verified report tracked directly from official coverage on Bayern Drop To Fourth After 3-1 Loss To Hoffenheim."
+      "numbers": [
+        "10%"
       ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/13/bayern-drop-to-fourth-after-3-1-loss-to-hoffenheim/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/9ef2aa810f0f.jpg"
-    },
-    {
-      "id": "7b007a13bdfa",
-      "title": "Anti-Tinubu Advert In Miami: It’s Nothing Short Of Treason — Reno Omokri",
-      "summary": "Reno Omokri, who is Nigeria's Ambassador to Mexico, however, said he would expose those responsible so that they can be prosecuted.",
-      "bullets": [
-        "Reno Omokri, who is Nigeria's Ambassador to Mexico, however, said he would expose those responsible so that they can be prosecuted.",
-        "Verified report tracked directly from official coverage on Anti-Tinubu Advert In Miami: It’s Nothing Short Of Trea."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/13/anti-tinubu-advert-in-miami-its-nothing-short-of-treason-reno-omokri/",
-      "region": "Nigeria",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/7b007a13bdfa.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/a6ce472fd6bc.jpg"
     },
     {
-      "id": "5dfc7207cf89",
-      "title": "NDLEA arrests Bolivian woman with 5kg cocaine",
-      "summary": "The Bolivian woman reportedly told investigators that a Nigerian man she had known for more than 15 years invited her on an international tour and offered to sponsor the trip.",
+      "id": "1de660e28e86",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
       "bullets": [
-        "The Bolivian woman reportedly told investigators that a Nigerian man she had known for more than 15 years invited her on an international tour and offered to sponsor the trip.",
-        "Verified report tracked directly from official coverage on NDLEA arrests Bolivian woman with 5kg cocaine."
+        "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+        "Verified report tracked directly from official coverage on Somalia's national airline takes off again after 35 yea."
       ],
       "numbers": [
-        "15"
+        "35"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932248-ndlea-arrests-bolivian-woman-with-5kg-cocaine.html",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/1de660e28e86.jpg"
+    },
+    {
+      "id": "7956e2027557",
+      "title": "Israel’s new prime minister announces October 7 investigation",
+      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+      "bullets": [
+        "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+        "Verified report tracked directly from official coverage on Israel’s new prime minister announces October 7 investi."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/7956e2027557.jpg"
+    },
+    {
+      "id": "ea724e92f7a5",
+      "title": "Several killed as five-storey building collapses in DR Congo",
+      "summary": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
+      "bullets": [
+        "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
+        "Verified report tracked directly from official coverage on Several killed as five-storey building collapses in DR ."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/ea724e92f7a5.jpg"
+    },
+    {
+      "id": "6275c63051e0",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "summary": "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled.",
+      "bullets": [
+        "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled.",
+        "Verified report tracked directly from official coverage on Russia agrees additional holiday pause in hostilities a."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/6275c63051e0.jpg"
+    },
+    {
+      "id": "caf20a34f2f7",
+      "title": "Galliani elected president of crisis-hit Italian Football Federation",
+      "summary": "The 82-year-old former AC Milan executive set to grapple with Italy&#039;s ⁠⁠World Cup exile, alongside mounting club debts.",
+      "bullets": [
+        "The 82-year-old former AC Milan executive set to grapple with Italy&#039;s ⁠⁠World Cup exile, alongside mounting club debts.",
+        "Verified report tracked directly from official coverage on Galliani elected president of crisis-hit Italian Footba."
+      ],
+      "numbers": [
+        "82",
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/caf20a34f2f7.jpg"
+    },
+    {
+      "id": "ec664163f8a3",
+      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
+      "summary": "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+      "bullets": [
+        "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+        "Verified report tracked directly from official coverage on School meals in Sudan become scarce, sparking fears abo."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/ec664163f8a3.jpg"
+    },
+    {
+      "id": "f173eab850af",
+      "title": "Gov Buni Confirms Influx Of 12,998 Mahamid Arabs Into Yobe",
+      "summary": "Residents of five local government areas of the state had decried the influx of the foreigners through the Nigeria-Niger Republic border communities.",
+      "bullets": [
+        "Residents of five local government areas of the state had decried the influx of the foreigners through the Nigeria-Niger Republic border communities.",
+        "Verified report tracked directly from official coverage on Gov Buni Confirms Influx Of 12,998 Mahamid Arabs Into Y."
+      ],
+      "numbers": [
+        "12,998"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/14/gov-buni-confirms-influx-of-12998-mahamid-arabs-into-yobe/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T01:27:37.787570+00:00",
-      "image": "images/5dfc7207cf89.jpg"
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/f173eab850af.jpg"
+    },
+    {
+      "id": "650eb04368b2",
+      "title": "Court Orders Jimmy Odukoya, Two Trustees To Jointly Operate Fountain Of Life Church Accounts",
+      "summary": "It also restrained any of the trustees from independently withdrawing, spending or transferring the church’s funds, or dealing with its properties, without the consent of the other two.",
+      "bullets": [
+        "It also restrained any of the trustees from independently withdrawing, spending or transferring the church’s funds, or dealing with its properties, without the consent of the other two.",
+        "Verified report tracked directly from official coverage on Court Orders Jimmy Odukoya, Two Trustees To Jointly Ope."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/14/court-orders-jimmy-odukoya-two-trustees-to-jointly-operate-fountain-of-life-church-accounts/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/650eb04368b2.jpg"
+    },
+    {
+      "id": "d06547316784",
+      "title": "Nepal Flood Survivors Find Hope, One Stitch At A Time",
+      "summary": "The August 26 disaster, triggered by a rock and glacier collapse on the China-Nepal border, killed more than 4,000 people and left hundreds missing.",
+      "bullets": [
+        "The August 26 disaster, triggered by a rock and glacier collapse on the China-Nepal border, killed more than 4,000 people and left hundreds missing.",
+        "Verified report tracked directly from official coverage on Nepal Flood Survivors Find Hope, One Stitch At A Time."
+      ],
+      "numbers": [
+        "26",
+        "4,000"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/14/nepal-flood-survivors-find-hope-one-stitch-at-a-time/",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/d06547316784.jpg"
+    },
+    {
+      "id": "f3311e34c8f1",
+      "title": "APC Primary: Court Of Appeal Allows Chris Nkwonta’s Appeal, Sets Aside Lower Court Judgment",
+      "summary": "The dispute arose from the APC primary election conducted on May 16, 2026, following which Nkwonta challenged the party’s handling of the nomination process and the emergence of its candidate.",
+      "bullets": [
+        "The dispute arose from the APC primary election conducted on May 16, 2026, following which Nkwonta challenged the party’s handling of the nomination process and the emergence of its candidate.",
+        "Verified report tracked directly from official coverage on APC Primary: Court Of Appeal Allows Chris Nkwonta’s App."
+      ],
+      "numbers": [
+        "16",
+        "2026"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/14/apc-primary-court-of-appeal-allows-chris-nkwontas-appeal-sets-aside-lower-court-judgment/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/f3311e34c8f1.jpg"
+    },
+    {
+      "id": "640241d76187",
+      "title": "Vasseur Resigns As Ferrari Team Principal After Difficult Season",
+      "summary": "Vasseur and Ferrari's 2026 season was marked by increasing discord between the two drivers, Charles Leclerc and seven-time world champion Lewis Hamilton.",
+      "bullets": [
+        "Vasseur and Ferrari's 2026 season was marked by increasing discord between the two drivers, Charles Leclerc and seven-time world champion Lewis Hamilton.",
+        "Verified report tracked directly from official coverage on Vasseur Resigns As Ferrari Team Principal After Difficu."
+      ],
+      "numbers": [
+        "2026"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-after-difficult-season/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/640241d76187.jpg"
+    },
+    {
+      "id": "734b03e46181",
+      "title": "VIDEO: Tinubu joins Trump, Macron, others at Miami G20 summit",
+      "summary": "President Bola Tinubu was spotted behind United States President Donald Trump alongside other world leaders at the G20 Summit in Miami, Florida. Read More: https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/",
+      "bullets": [
+        "President Bola Tinubu was spotted behind United States President Donald Trump alongside other world leaders at the G20 Summit in Miami, Florida.",
+        "Read More: https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/"
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/734b03e46181.jpg"
+    },
+    {
+      "id": "bf257d5e2edb",
+      "title": "Senegal teenager joins Osimhen in U-17 World Cup Golden Boot history",
+      "summary": "Senegal's Sega Mbodji joins Victor Osimhen and Cesc Fabregas as a U-17 World Cup Golden Boot winner with eight goals as Senegal clinch bronze in Qatar. Read More: https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/",
+      "bullets": [
+        "Senegal's Sega Mbodji joins Victor Osimhen and Cesc Fabregas as a U-17 World Cup Golden Boot winner with eight goals as Senegal clinch bronze in Qatar.",
+        "Read More: https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/"
+      ],
+      "numbers": [
+        "17"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "West Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/bf257d5e2edb.jpg"
+    },
+    {
+      "id": "ac2940887be2",
+      "title": "Family marks 70 years since death of Lagos philanthropist J.K. Randle",
+      "summary": "The family of Lagos philanthropist J.K. Randle will hold a thanksgiving and memorial service on December 17, 2026, to mark 70 years since his death. Read More: https://punchng.com/family-marks-70-years-since-death-of-lagos-philanthropist-j-k-randle/",
+      "bullets": [
+        "The family of Lagos philanthropist J.K.",
+        "Randle will hold a thanksgiving and memorial service on December 17, 2026, to mark 70 years since his death."
+      ],
+      "numbers": [
+        "70",
+        "17",
+        "2026"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/family-marks-70-years-since-death-of-lagos-philanthropist-j-k-randle/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/ac2940887be2.jpg"
+    },
+    {
+      "id": "93eef6ef3d09",
+      "title": "Credit bureau adopts global standards to protect Nigerians’ financial data",
+      "summary": "CRC Credit Bureau obtains ISO/IEC 27001:2022 and ISO 22301:2019 certifications to protect the credit records of over 70 million Nigerians. Read More: https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/",
+      "bullets": [
+        "CRC Credit Bureau obtains ISO/IEC 27001:2022 and ISO 22301:2019 certifications to protect the credit records of over 70 million Nigerians.",
+        "Read More: https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/"
+      ],
+      "numbers": [
+        "27001",
+        "2022",
+        "22301",
+        "2019"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/93eef6ef3d09.jpg"
+    },
+    {
+      "id": "3305526ca50a",
+      "title": "E-invoicing and the future of tax administration in Nigeria",
+      "summary": "E-invoicing in Nigeria could widen the tax base and ease compliance burdens, but the Merchant Buyer Solution rollout must offer fairness and data safeguard Read More: https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/",
+      "bullets": [
+        "E-invoicing in Nigeria could widen the tax base and ease compliance burdens, but the Merchant Buyer Solution rollout must offer fairness and data safeguard Read More: https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/",
+        "Verified report tracked directly from official coverage on E-invoicing and the future of tax administration in Nig."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "image": "images/3305526ca50a.jpg"
     }
   ]
 }
