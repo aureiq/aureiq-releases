@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-14T16:32:15.154492+00:00",
-  "count": 35,
+  "updated_at": "2026-12-15T13:06:20.546089+00:00",
+  "count": 40,
   "stories": [
     {
       "id": "035f3afae74f",
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +109,97 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "a7b62c373c48",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "15",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/a7b62c373c48.jpg"
+    },
+    {
+      "id": "ef3d0f98b5fb",
+      "title": "Many Shades of Lake Magadi",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "bullets": [
+        "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+        "Verified report tracked directly from official coverage on Many Shades of Lake Magadi."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/ef3d0f98b5fb.jpg"
+    },
+    {
+      "id": "cc84300ddcec",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]",
+      "bullets": [
+        "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
+        "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1."
+      ],
+      "numbers": [
+        "100",
+        "2027",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/cc84300ddcec.jpg"
+    },
+    {
+      "id": "a5a236ef2038",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
+      "bullets": [
+        "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026.",
+        "In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean."
+      ],
+      "numbers": [
+        "20",
+        "10",
+        "2026",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "region": "Middle East & Asia",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/a5a236ef2038.jpg"
     },
     {
       "id": "61fc31374d74",
@@ -128,614 +217,535 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
       "image": "images/61fc31374d74.jpg"
     },
     {
-      "id": "6e73bd071a17",
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the [&#8230;]",
+      "id": "505e7069d548",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "14",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/6e73bd071a17.jpg"
-    },
-    {
-      "id": "fdd2187b0af6",
-      "title": "Record Heat in California’s Coastal Waters",
-      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "bullets": [
-        "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-        "Verified report tracked directly from official coverage on Record Heat in California’s Coastal Waters."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/fdd2187b0af6.jpg"
-    },
-    {
-      "id": "32ae862b7e92",
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]",
-      "bullets": [
-        "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.",
-        "This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]"
-      ],
-      "numbers": [
-        "79",
-        "2026",
-        "20",
-        "160"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/32ae862b7e92.jpg"
-    },
-    {
-      "id": "0d8f6af084df",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "13",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/0d8f6af084df.jpg"
-    },
-    {
-      "id": "334372062e00",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "bullets": [
-        "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-        "Verified report tracked directly from official coverage on China earthquake kills 61 as rescuers search for surviv."
-      ],
-      "numbers": [
-        "61"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/334372062e00.jpg"
-    },
-    {
-      "id": "bf8983fb50c7",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "bullets": [
-        "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-        "Verified report tracked directly from official coverage on Israel's new cabinet approves inquiry into 7 October 20."
-      ],
-      "numbers": [
-        "2023"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/bf8983fb50c7.jpg"
-    },
-    {
-      "id": "7abe6ebec788",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "bullets": [
-        "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-        "Verified report tracked directly from official coverage on Burnham says he will call out Putin if he joins G20 via."
+        "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+        "Verified report tracked directly from official coverage on Trump says 'it takes two to tango' to end war in Ukrain."
       ],
       "numbers": [
         "20"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/7abe6ebec788.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/505e7069d548.jpg"
     },
     {
-      "id": "2983a361b781",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "id": "a40a8123e68b",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
       "bullets": [
-        "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-        "Verified report tracked directly from official coverage on Russia confirms Christmas and New Year ceasefires in Uk."
+        "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+        "Verified report tracked directly from official coverage on What's at stake as Trump and Xi meet for the fourth tim."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/2983a361b781.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/a40a8123e68b.jpg"
     },
     {
-      "id": "5617a185048d",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "id": "26a0a1c3ff2d",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
       "bullets": [
-        "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-        "Verified report tracked directly from official coverage on Race to find survivors as dozens feared trapped in Indi."
+        "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+        "Verified report tracked directly from official coverage on Hope and anguish as Indian miners remain trapped since ."
       ],
       "numbers": [
         "50"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/5617a185048d.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/26a0a1c3ff2d.jpg"
     },
     {
-      "id": "31d4a11387b3",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "id": "78caf5949bb4",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
       "bullets": [
-        "Violence has also raised concerns ahead of the January 2027 presidential election.",
-        "Verified report tracked directly from official coverage on Nigeria is world's second-deadliest conflict nation aft."
+        "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+        "Verified report tracked directly from official coverage on Venezuela pardons more than 1,000 people detained over ."
       ],
       "numbers": [
-        "2027"
+        "1,000",
+        "141"
       ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/31d4a11387b3.jpg"
-    },
-    {
-      "id": "d7e935ac8793",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "bullets": [
-        "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-        "Verified report tracked directly from official coverage on In pictures: Lagos holds pet carnival in bid for Guinne."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/d7e935ac8793.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/78caf5949bb4.jpg"
     },
     {
-      "id": "3ea0cd771952",
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "id": "568eb2e55c95",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
       "bullets": [
-        "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-        "Verified report tracked directly from official coverage on Has Zambia's president gone from democratic darling to ."
+        "Global standards on aircraft accident investigations require countries to make reports public.",
+        "Verified report tracked directly from official coverage on Top court asks for Air India crash report to be submitt."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/568eb2e55c95.jpg"
+    },
+    {
+      "id": "b5119e1fc5cf",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "bullets": [
+        "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+        "Verified report tracked directly from official coverage on South Africa's top court strikes down rape law in landm."
       ],
       "numbers": [],
       "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/b5119e1fc5cf.jpg"
+    },
+    {
+      "id": "d1d12e3b8ccf",
+      "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+      "summary": "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
+      "bullets": [
+        "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
+        "Verified report tracked directly from official coverage on Ethiopian migrants drown crossing Zambia's Zambezi Rive."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
       "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/3ea0cd771952.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/d1d12e3b8ccf.jpg"
     },
     {
-      "id": "a6ce472fd6bc",
-      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "id": "ee08d1e78b6f",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
       "bullets": [
-        "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-        "Verified report tracked directly from official coverage on King Mohammed welcomes election of first Israeli PM wit."
+        "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+        "Verified report tracked directly from official coverage on South Africa's poet laureate Wally Serote dies aged 82."
       ],
       "numbers": [
-        "10%"
+        "82"
       ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/ee08d1e78b6f.jpg"
+    },
+    {
+      "id": "056542284c8f",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+      "bullets": [
+        "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+        "Verified report tracked directly from official coverage on Ghana's controversial anti-LGBT bill heads to president."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/056542284c8f.jpg"
+    },
+    {
+      "id": "966c4a66b894",
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "bullets": [
+        "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+        "Verified report tracked directly from official coverage on Morocco appoints first ambassador to Israel after Eisen."
+      ],
+      "numbers": [],
       "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Health",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/a6ce472fd6bc.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/966c4a66b894.jpg"
     },
     {
-      "id": "1de660e28e86",
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
-      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "id": "14c9b9bc8e3c",
+      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "summary": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
       "bullets": [
-        "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-        "Verified report tracked directly from official coverage on Somalia's national airline takes off again after 35 yea."
-      ],
-      "numbers": [
-        "35"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/1de660e28e86.jpg"
-    },
-    {
-      "id": "7956e2027557",
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
-      "bullets": [
-        "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
-        "Verified report tracked directly from official coverage on Israel’s new prime minister announces October 7 investi."
+        "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
+        "Verified report tracked directly from official coverage on Who is Zineb Bentahila, Morocco’s first ambassador to I."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Alert",
+      "category": "Health",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/7956e2027557.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/14c9b9bc8e3c.jpg"
     },
     {
-      "id": "ea724e92f7a5",
-      "title": "Several killed as five-storey building collapses in DR Congo",
-      "summary": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
+      "id": "9a7ba780f797",
+      "title": "Tunisia court upholds life sentence for Rached Ghannouchi",
+      "summary": "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
       "bullets": [
-        "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
-        "Verified report tracked directly from official coverage on Several killed as five-storey building collapses in DR ."
+        "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
+        "Verified report tracked directly from official coverage on Tunisia court upholds life sentence for Rached Ghannouc."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/ea724e92f7a5.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/9a7ba780f797.jpg"
     },
     {
-      "id": "6275c63051e0",
-      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-      "summary": "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled.",
+      "id": "9056efdfa6e0",
+      "title": "Photographer tells stories of children’s realities in Gaza",
+      "summary": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
       "bullets": [
-        "Moscow adds third holiday &#039;ceasefire&#039; as US-backed pauses continue, but peace efforts remain stalled.",
-        "Verified report tracked directly from official coverage on Russia agrees additional holiday pause in hostilities a."
+        "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
+        "Verified report tracked directly from official coverage on Photographer tells stories of children’s realities in G."
       ],
-      "numbers": [
-        "039"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/9056efdfa6e0.jpg"
+    },
+    {
+      "id": "f82417aa1679",
+      "title": "Is the EU able to survive Europe’s rising far-right tide?",
+      "summary": "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
+      "bullets": [
+        "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
+        "Verified report tracked directly from official coverage on Is the EU able to survive Europe’s rising far-right tid."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
       "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/6275c63051e0.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/f82417aa1679.jpg"
     },
     {
-      "id": "caf20a34f2f7",
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
-      "summary": "The 82-year-old former AC Milan executive set to grapple with Italy&#039;s ⁠⁠World Cup exile, alongside mounting club debts.",
+      "id": "5b4046d19a95",
+      "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+      "summary": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
       "bullets": [
-        "The 82-year-old former AC Milan executive set to grapple with Italy&#039;s ⁠⁠World Cup exile, alongside mounting club debts.",
-        "Verified report tracked directly from official coverage on Galliani elected president of crisis-hit Italian Footba."
+        "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
+        "Verified report tracked directly from official coverage on ‘Containment dressed up as deal-making’: Trump, Xi set ."
       ],
       "numbers": [
-        "82",
-        "039"
+        "2026"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/caf20a34f2f7.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/5b4046d19a95.jpg"
     },
     {
-      "id": "ec664163f8a3",
-      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
-      "summary": "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+      "id": "25efd421693d",
+      "title": "JUST IN: Court Of Appeal Reinstates Uzodimma As APC Imo West Senatorial Candidate",
+      "summary": "Delivering its judgment, the appellate court held that the suit before the lower court was statute-barred, having been filed outside the 14-day period stipulated by law.",
       "bullets": [
-        "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
-        "Verified report tracked directly from official coverage on School meals in Sudan become scarce, sparking fears abo."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/ec664163f8a3.jpg"
-    },
-    {
-      "id": "f173eab850af",
-      "title": "Gov Buni Confirms Influx Of 12,998 Mahamid Arabs Into Yobe",
-      "summary": "Residents of five local government areas of the state had decried the influx of the foreigners through the Nigeria-Niger Republic border communities.",
-      "bullets": [
-        "Residents of five local government areas of the state had decried the influx of the foreigners through the Nigeria-Niger Republic border communities.",
-        "Verified report tracked directly from official coverage on Gov Buni Confirms Influx Of 12,998 Mahamid Arabs Into Y."
+        "Delivering its judgment, the appellate court held that the suit before the lower court was statute-barred, having been filed outside the 14-day period stipulated by law.",
+        "Verified report tracked directly from official coverage on JUST IN: Court Of Appeal Reinstates Uzodimma As APC Imo."
       ],
       "numbers": [
-        "12,998"
+        "14"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/14/gov-buni-confirms-influx-of-12998-mahamid-arabs-into-yobe/",
+      "source_url": "https://www.channelstv.com/2026/12/15/just-in-court-of-appeal-reinstates-uzodimma-as-apc-imo-west-senatorial-candidate/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/25efd421693d.jpg"
+    },
+    {
+      "id": "0b783413e0e6",
+      "title": "UK Orders Meta To Let Rival AI Agents On WhatsApp",
+      "summary": "\"If the company fails to comply with the measures, it faces a fine of up to five percent of global revenue, as well as daily penalties.\" Britain's regulator's chief executive, Sarah Cardell, said.",
+      "bullets": [
+        "\"If the company fails to comply with the measures, it faces a fine of up to five percent of global revenue, as well as daily penalties.\" Britain's regulator's chief executive, Sarah Cardell, said.",
+        "Verified report tracked directly from official coverage on UK Orders Meta To Let Rival AI Agents On WhatsApp."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/15/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/0b783413e0e6.jpg"
+    },
+    {
+      "id": "9436d1dec94f",
+      "title": "Court Dismisses Suit Challenging Tunji-Ojo’s NYSC Certificate, Eligibility",
+      "summary": "Justice Ibrahim Salim held that nothing in the Constitution bars the minister from contesting legislative elections, serving as a minister or holding other specified political offices.",
+      "bullets": [
+        "Justice Ibrahim Salim held that nothing in the Constitution bars the minister from contesting legislative elections, serving as a minister or holding other specified political offices.",
+        "Verified report tracked directly from official coverage on Court Dismisses Suit Challenging Tunji-Ojo’s NYSC Certi."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/15/court-dismisses-suit-challenging-tunji-ojos-nysc-certificate-eligibility/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/f173eab850af.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/9436d1dec94f.jpg"
     },
     {
-      "id": "650eb04368b2",
-      "title": "Court Orders Jimmy Odukoya, Two Trustees To Jointly Operate Fountain Of Life Church Accounts",
-      "summary": "It also restrained any of the trustees from independently withdrawing, spending or transferring the church’s funds, or dealing with its properties, without the consent of the other two.",
+      "id": "420e3598d9ed",
+      "title": "Venezuela’s Interim President Pardons 1,200 Persons",
+      "summary": "About 300 of those pardoned were in custody, while others were subject to \"precautionary measures or alternative arrangements for serving their sentence,\" Rodriguez said in a speech broadcast on state television.",
       "bullets": [
-        "It also restrained any of the trustees from independently withdrawing, spending or transferring the church’s funds, or dealing with its properties, without the consent of the other two.",
-        "Verified report tracked directly from official coverage on Court Orders Jimmy Odukoya, Two Trustees To Jointly Ope."
+        "About 300 of those pardoned were in custody, while others were subject to \"precautionary measures or alternative arrangements for serving their sentence,\" Rodriguez said in a speech broadcast on state television.",
+        "Verified report tracked directly from official coverage on Venezuela’s Interim President Pardons 1,200 Persons."
       ],
-      "numbers": [],
+      "numbers": [
+        "1,200",
+        "300"
+      ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/14/court-orders-jimmy-odukoya-two-trustees-to-jointly-operate-fountain-of-life-church-accounts/",
+      "source_url": "https://www.channelstv.com/2026/12/15/venezuelas-interim-president-pardons-1200-persons/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/650eb04368b2.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/420e3598d9ed.jpg"
     },
     {
-      "id": "d06547316784",
-      "title": "Nepal Flood Survivors Find Hope, One Stitch At A Time",
-      "summary": "The August 26 disaster, triggered by a rock and glacier collapse on the China-Nepal border, killed more than 4,000 people and left hundreds missing.",
+      "id": "41b1c1faf5ea",
+      "title": "Alleged $35m Diversion: Timipre Sylva Denies Being Defendant, Questions EFCC’s Wanted Declaration",
+      "summary": "Timipre Sylva is expected to appear before the Westminster Magistrates’ Court in London on Tuesday following reports of his arrest.",
       "bullets": [
-        "The August 26 disaster, triggered by a rock and glacier collapse on the China-Nepal border, killed more than 4,000 people and left hundreds missing.",
-        "Verified report tracked directly from official coverage on Nepal Flood Survivors Find Hope, One Stitch At A Time."
+        "Timipre Sylva is expected to appear before the Westminster Magistrates’ Court in London on Tuesday following reports of his arrest.",
+        "Verified report tracked directly from official coverage on Alleged $35m Diversion: Timipre Sylva Denies Being Defe."
       ],
       "numbers": [
-        "26",
-        "4,000"
+        "$35"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/14/nepal-flood-survivors-find-hope-one-stitch-at-a-time/",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.channelstv.com/2026/12/15/35m-ncdmb-case-sylva-denies-being-defendant-questions-efccs-wanted-declaration/",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/41b1c1faf5ea.jpg"
+    },
+    {
+      "id": "7bee20d7ea6d",
+      "title": "BREAKING: Appeal court reinstates Uzodimma as senatorial candidate",
+      "summary": "The Court of Appeal reinstated Mr Uzodimma as the APC’s candidate for the Imo West Senatorial District in the 2027 elections and overturned the Federal High Court’s recognition of former governor, Mr Okorocha.",
+      "bullets": [
+        "The Court of Appeal reinstated Mr Uzodimma as the APC’s candidate for the Imo West Senatorial District in the 2027 elections and overturned the Federal High Court’s recognition of former governor, Mr Okorocha.",
+        "Verified report tracked directly from official coverage on BREAKING: Appeal court reinstates Uzodimma as senatoria."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/932625-breaking-appeal-court-reinstates-uzodimma-as-senatorial-candidate.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/7bee20d7ea6d.jpg"
+    },
+    {
+      "id": "74bffa70c01d",
+      "title": "INEC removes 4m invalid voters, total now 100m voters",
+      "summary": "The commission had earlier announced that Nigeria had 103,428,715 registered voters following the conclusion of the three phases of the Continuous Voter Registration exercise conducted between August 2025 and July 2026.",
+      "bullets": [
+        "The commission had earlier announced that Nigeria had 103,428,715 registered voters following the conclusion of the three phases of the Continuous Voter Registration exercise conducted between August 2025 and July 2026.",
+        "Verified report tracked directly from official coverage on INEC removes 4m invalid voters, total now 100m voters."
+      ],
+      "numbers": [
+        "100",
+        "103,428,715",
+        "2025",
+        "2026"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932621-inec-removes-4m-invalid-voters-total-now-100m-voters.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/74bffa70c01d.jpg"
+    },
+    {
+      "id": "633d20d31f7c",
+      "title": "2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary",
+      "summary": "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days.",
+      "bullets": [
+        "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days.",
+        "Verified report tracked directly from official coverage on 2027: NDC crisis deepens as aspirants vow to challenge ."
+      ],
+      "numbers": [
+        "2027",
+        "12",
+        "14"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html",
+      "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/d06547316784.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/633d20d31f7c.jpg"
     },
     {
-      "id": "f3311e34c8f1",
-      "title": "APC Primary: Court Of Appeal Allows Chris Nkwonta’s Appeal, Sets Aside Lower Court Judgment",
-      "summary": "The dispute arose from the APC primary election conducted on May 16, 2026, following which Nkwonta challenged the party’s handling of the nomination process and the emergence of its candidate.",
+      "id": "25a008d1561c",
+      "title": "Women’s evolving role in the Lake Chad Basin’s illicit economies",
+      "summary": "The growing involvement of women in drug trafficking for bandits and terrorists demands a closer look at their motivations.",
       "bullets": [
-        "The dispute arose from the APC primary election conducted on May 16, 2026, following which Nkwonta challenged the party’s handling of the nomination process and the emergence of its candidate.",
-        "Verified report tracked directly from official coverage on APC Primary: Court Of Appeal Allows Chris Nkwonta’s App."
-      ],
-      "numbers": [
-        "16",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/14/apc-primary-court-of-appeal-allows-chris-nkwontas-appeal-sets-aside-lower-court-judgment/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/f3311e34c8f1.jpg"
-    },
-    {
-      "id": "640241d76187",
-      "title": "Vasseur Resigns As Ferrari Team Principal After Difficult Season",
-      "summary": "Vasseur and Ferrari's 2026 season was marked by increasing discord between the two drivers, Charles Leclerc and seven-time world champion Lewis Hamilton.",
-      "bullets": [
-        "Vasseur and Ferrari's 2026 season was marked by increasing discord between the two drivers, Charles Leclerc and seven-time world champion Lewis Hamilton.",
-        "Verified report tracked directly from official coverage on Vasseur Resigns As Ferrari Team Principal After Difficu."
-      ],
-      "numbers": [
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-after-difficult-season/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/640241d76187.jpg"
-    },
-    {
-      "id": "734b03e46181",
-      "title": "VIDEO: Tinubu joins Trump, Macron, others at Miami G20 summit",
-      "summary": "President Bola Tinubu was spotted behind United States President Donald Trump alongside other world leaders at the G20 Summit in Miami, Florida. Read More: https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/",
-      "bullets": [
-        "President Bola Tinubu was spotted behind United States President Donald Trump alongside other world leaders at the G20 Summit in Miami, Florida.",
-        "Read More: https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/"
-      ],
-      "numbers": [
-        "20"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/video-tinubu-joins-trump-macron-others-at-miami-g20-summit/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/734b03e46181.jpg"
-    },
-    {
-      "id": "bf257d5e2edb",
-      "title": "Senegal teenager joins Osimhen in U-17 World Cup Golden Boot history",
-      "summary": "Senegal's Sega Mbodji joins Victor Osimhen and Cesc Fabregas as a U-17 World Cup Golden Boot winner with eight goals as Senegal clinch bronze in Qatar. Read More: https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/",
-      "bullets": [
-        "Senegal's Sega Mbodji joins Victor Osimhen and Cesc Fabregas as a U-17 World Cup Golden Boot winner with eight goals as Senegal clinch bronze in Qatar.",
-        "Read More: https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/"
-      ],
-      "numbers": [
-        "17"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/senegal-teenager-joins-osimhen-in-u-17-world-cup-golden-boot-history/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/bf257d5e2edb.jpg"
-    },
-    {
-      "id": "ac2940887be2",
-      "title": "Family marks 70 years since death of Lagos philanthropist J.K. Randle",
-      "summary": "The family of Lagos philanthropist J.K. Randle will hold a thanksgiving and memorial service on December 17, 2026, to mark 70 years since his death. Read More: https://punchng.com/family-marks-70-years-since-death-of-lagos-philanthropist-j-k-randle/",
-      "bullets": [
-        "The family of Lagos philanthropist J.K.",
-        "Randle will hold a thanksgiving and memorial service on December 17, 2026, to mark 70 years since his death."
-      ],
-      "numbers": [
-        "70",
-        "17",
-        "2026"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/family-marks-70-years-since-death-of-lagos-philanthropist-j-k-randle/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/ac2940887be2.jpg"
-    },
-    {
-      "id": "93eef6ef3d09",
-      "title": "Credit bureau adopts global standards to protect Nigerians’ financial data",
-      "summary": "CRC Credit Bureau obtains ISO/IEC 27001:2022 and ISO 22301:2019 certifications to protect the credit records of over 70 million Nigerians. Read More: https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/",
-      "bullets": [
-        "CRC Credit Bureau obtains ISO/IEC 27001:2022 and ISO 22301:2019 certifications to protect the credit records of over 70 million Nigerians.",
-        "Read More: https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/"
-      ],
-      "numbers": [
-        "27001",
-        "2022",
-        "22301",
-        "2019"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/93eef6ef3d09.jpg"
-    },
-    {
-      "id": "3305526ca50a",
-      "title": "E-invoicing and the future of tax administration in Nigeria",
-      "summary": "E-invoicing in Nigeria could widen the tax base and ease compliance burdens, but the Merchant Buyer Solution rollout must offer fairness and data safeguard Read More: https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/",
-      "bullets": [
-        "E-invoicing in Nigeria could widen the tax base and ease compliance burdens, but the Merchant Buyer Solution rollout must offer fairness and data safeguard Read More: https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/",
-        "Verified report tracked directly from official coverage on E-invoicing and the future of tax administration in Nig."
+        "The growing involvement of women in drug trafficking for bandits and terrorists demands a closer look at their motivations.",
+        "Verified report tracked directly from official coverage on Women’s evolving role in the Lake Chad Basin’s illicit ."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/e-invoicing-and-the-future-of-tax-administration-in-nigeria/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/932615-womens-evolving-role-in-the-lake-chad-basins-illicit-economies.html",
       "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-14T16:32:15.154492+00:00",
-      "image": "images/3305526ca50a.jpg"
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/25a008d1561c.jpg"
+    },
+    {
+      "id": "6dc6f36021e4",
+      "title": "How Nigeria is preparing to sustain its FATF grey-list exit ahead of 2027 assessment – NFIU",
+      "summary": "Ms Bakari, NFIU's CEO, explained that private-sector participation was essential to maintaining the progress Nigeria had made in tackling financial crimes.",
+      "bullets": [
+        "Ms Bakari, NFIU's CEO, explained that private-sector participation was essential to maintaining the progress Nigeria had made in tackling financial crimes.",
+        "Verified report tracked directly from official coverage on How Nigeria is preparing to sustain its FATF grey-list ."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932611-how-nigeria-is-preparing-to-sustain-its-fatf-grey-list-exit-ahead-of-2027-assessment-nfiu.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/6dc6f36021e4.jpg"
+    },
+    {
+      "id": "48da6244e454",
+      "title": "Tinubu hails Nigerian martial arts fighters for winning three African titles",
+      "summary": "President Tinubu congratulates Raphael Uchegbu, Patrick Ocheme and David Samuel on winning all three titles at the 2026 PFL Africa Finals in Kigali, Rwanda Read More: https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/",
+      "bullets": [
+        "President Tinubu congratulates Raphael Uchegbu, Patrick Ocheme and David Samuel on winning all three titles at the 2026 PFL Africa Finals in Kigali, Rwanda Read More: https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/",
+        "Verified report tracked directly from official coverage on Tinubu hails Nigerian martial arts fighters for winning."
+      ],
+      "numbers": [
+        "2026"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "image": "images/48da6244e454.jpg"
     }
   ]
 }
