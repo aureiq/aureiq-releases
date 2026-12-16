@@ -1,8 +1,107 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-16T17:39:42.099134+00:00",
-  "count": 40,
+  "updated_at": "2026-12-16T23:37:32.430756+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "f446c6c1971f",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+      "bullets": [
+        "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+        "Verified report tracked directly from official coverage on Haiti: Over 30,000 displaced in two weeks as violence g."
+      ],
+      "numbers": [
+        "30,000",
+        "30",
+        "300"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/f446c6c1971f.jpg"
+    },
+    {
+      "id": "d46e502a4daf",
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+      "bullets": [
+        "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+        "Verified report tracked directly from official coverage on Four Nepalese peacekeepers killed after Israeli militar."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/d46e502a4daf.jpg"
+    },
+    {
+      "id": "d91032f980d1",
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+      "bullets": [
+        "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+        "Verified report tracked directly from official coverage on UN rights chief urges enforceable global rules as AI ag."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/d91032f980d1.jpg"
+    },
+    {
+      "id": "7216bf2ecef4",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "bullets": [
+        "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+        "Verified report tracked directly from official coverage on From AI to global conflicts, Guterres reflects on a ‘de."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "region": "West Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/7216bf2ecef4.jpg"
+    },
+    {
+      "id": "54caccd86e89",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+      "bullets": [
+        "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements.",
+        "The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/54caccd86e89.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +120,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +143,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +166,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +187,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +208,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "cb121da40e62",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+      "bullets": [
+        "Quick Summary: Click here for Roman’s FIRST IMAGES!!",
+        "Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/cb121da40e62.jpg"
+    },
+    {
+      "id": "0216e0df0595",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+      "bullets": [
+        "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
+        "BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "region": "Africa",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/0216e0df0595.jpg"
     },
     {
       "id": "76b4e44f0bd8",
@@ -133,7 +270,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/76b4e44f0bd8.jpg"
     },
     {
@@ -152,7 +289,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/9329dbbe0a9b.jpg"
     },
     {
@@ -173,95 +310,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/bebb5513a73b.jpg"
     },
     {
-      "id": "3f3c5b55a99f",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "id": "3bdc1e44289b",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "bullets": [
-        "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-        "Verified report tracked directly from official coverage on NASA’s Hubble Catches an Exploding Star."
+        "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "Verified report tracked directly from official coverage on Four UN peacekeepers killed by Israeli artillery in sou."
       ],
       "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/3f3c5b55a99f.jpg"
-    },
-    {
-      "id": "c7b8e6ad6b0c",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "16",
-        "777",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/c7b8e6ad6b0c.jpg"
-    },
-    {
-      "id": "5f1aa03bafc6",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "bullets": [
-        "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-        "Verified report tracked directly from official coverage on Trump closes G20 summit saying Putin wants a deal, but ."
-      ],
-      "numbers": [
-        "20"
-      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/5f1aa03bafc6.jpg"
-    },
-    {
-      "id": "5ff5aa75a3de",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "bullets": [
-        "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-        "Verified report tracked directly from official coverage on US Supreme Court agrees to hear Trump's appeal in E Jea."
-      ],
-      "numbers": [
-        "2024",
-        "$83",
-        "£66"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/5ff5aa75a3de.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/3bdc1e44289b.jpg"
     },
     {
       "id": "d91686dadf66",
@@ -281,27 +350,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/d91686dadf66.jpg"
     },
     {
-      "id": "8221781fbe05",
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "id": "47223af4b23c",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "bullets": [
-        "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-        "Verified report tracked directly from official coverage on Two UN peacekeepers killed by Israeli artillery fire in."
+        "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "Verified report tracked directly from official coverage on US Supreme Court to review E Jean Carroll judgement aga."
       ],
-      "numbers": [],
+      "numbers": [
+        "2024",
+        "$83",
+        "£66"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/8221781fbe05.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/47223af4b23c.jpg"
     },
     {
       "id": "1918119cbe43",
@@ -319,8 +392,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/1918119cbe43.jpg"
+    },
+    {
+      "id": "06e2b9ef95e5",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "bullets": [
+        "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+        "Verified report tracked directly from official coverage on US immigration agent charged in Alex Pretti's death con."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/06e2b9ef95e5.jpg"
     },
     {
       "id": "b0cd89c1108f",
@@ -338,9 +430,9 @@
       "region": "West Africa",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/b0cd89c1108f.jpg"
     },
     {
@@ -359,7 +451,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/5dc09316ef7d.jpg"
     },
     {
@@ -378,8 +470,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/a9def8b42a8f.jpg"
+    },
+    {
+      "id": "a54ef0c9d701",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+      "bullets": [
+        "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+        "Verified report tracked directly from official coverage on 'Injustice' and safety behind Senegal's Afcon final wal."
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/a54ef0c9d701.jpg"
     },
     {
       "id": "292b761d8622",
@@ -397,366 +510,234 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
       "image": "images/292b761d8622.jpg"
     },
     {
-      "id": "9b87ea84efc9",
-      "title": "Uganda arrests former army commander for 'subversive activities'",
-      "summary": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+      "id": "98e5a58d3bc0",
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
       "bullets": [
-        "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
-        "Verified report tracked directly from official coverage on Uganda arrests former army commander for 'subversive ac."
-      ],
-      "numbers": [
-        "0.5%"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/9b87ea84efc9.jpg"
-    },
-    {
-      "id": "6b70bb8760d5",
-      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-      "summary": "Israeli army says fire on peacekeepers in Syria was &#039;inadvertent&#039;, UN confirms deaths and injuries, says investigating.",
-      "bullets": [
-        "Israeli army says fire on peacekeepers in Syria was &#039;inadvertent&#039;, UN confirms deaths and injuries, says investigating.",
-        "Verified report tracked directly from official coverage on Live: Israeli shelling of UN position in Syria kills, w."
+        "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
+        "Verified report tracked directly from official coverage on US to end temporary legal status for Sudan despite huma."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/6b70bb8760d5.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/98e5a58d3bc0.jpg"
     },
     {
-      "id": "67b5143ca07c",
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+      "id": "47f1565a82a5",
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
       "bullets": [
-        "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-        "Verified report tracked directly from official coverage on Jerusalem Daily: Israel strikes near Gaza girls’ school."
+        "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+        "Verified report tracked directly from official coverage on Rubbish fills Beirut streets amid Hezbollah protesters’."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/67b5143ca07c.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/47f1565a82a5.jpg"
     },
     {
-      "id": "c888fea9c07f",
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+      "id": "e8bd105508d0",
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
       "bullets": [
-        "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-        "Verified report tracked directly from official coverage on International coalition appeals to church leaders to ac."
+        "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+        "Verified report tracked directly from official coverage on Google agrees to $1bn settlement over AI use in schools."
       ],
       "numbers": [
-        "2,600"
+        "$1"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/c888fea9c07f.jpg"
-    },
-    {
-      "id": "aa6c8f5300b0",
-      "title": "Israeli forces raid school, detain students in occupied West Bank",
-      "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-      "bullets": [
-        "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-        "Verified report tracked directly from official coverage on Israeli forces raid school, detain students in occupied."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/aa6c8f5300b0.jpg"
-    },
-    {
-      "id": "bbdf90b67279",
-      "title": "US states seek moratorium on AI development without safeguards",
-      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-      "bullets": [
-        "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-        "Verified report tracked directly from official coverage on US states seek moratorium on AI development without saf."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/bbdf90b67279.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/e8bd105508d0.jpg"
     },
     {
-      "id": "2a8fa0eaab37",
-      "title": "Okpebholo Urges LG Chairmen To Use Construction Equipment For Grassroots Development",
-      "summary": "Governor Monday Okpebholo said he had not interfered in the affairs of local government councils.",
+      "id": "817974ec1741",
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
       "bullets": [
-        "Governor Monday Okpebholo said he had not interfered in the affairs of local government councils.",
-        "Verified report tracked directly from official coverage on Okpebholo Urges LG Chairmen To Use Construction Equipme."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/okpebholo-urges-lg-chairmen-to-use-construction-equipment-for-grassroots-development/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/2a8fa0eaab37.jpg"
-    },
-    {
-      "id": "026c7cb2c226",
-      "title": "Ogun 2027 Election: Court Grants Leave To Compel INEC To Release Adeola’s Credentials",
-      "summary": "A constituent of Senator Solomon Adeola (popularly called Yayi), had applied for the information, saying he suspected that Adeola provided incorrect information in his bid for public office.",
-      "bullets": [
-        "A constituent of Senator Solomon Adeola (popularly called Yayi), had applied for the information, saying he suspected that Adeola provided incorrect information in his bid for public office.",
-        "Verified report tracked directly from official coverage on Ogun 2027 Election: Court Grants Leave To Compel INEC T."
+        "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+        "Verified report tracked directly from official coverage on Pentagon approves first conscientious objector discharg."
       ],
       "numbers": [
-        "2027"
+        "200"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/ogun-2027-election-court-grants-leave-to-compel-inec-to-release-adeolas-credentials/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/026c7cb2c226.jpg"
-    },
-    {
-      "id": "2e3c7d6fdb1e",
-      "title": "FG, States, LGs Share ₦2.321trn November 2026 Revenue",
-      "summary": "The local government councils received ₦289.383 billion, and the sum of ₦251.824 billion (13 per cent of mineral revenue) was shared with the benefiting states as derivation revenue.",
-      "bullets": [
-        "The local government councils received ₦289.383 billion, and the sum of ₦251.824 billion (13 per cent of mineral revenue) was shared with the benefiting states as derivation revenue.",
-        "Verified report tracked directly from official coverage on FG, States, LGs Share ₦2.321trn November 2026 Revenue."
-      ],
-      "numbers": [
-        "₦2.321",
-        "2026",
-        "₦289.383 billion",
-        "₦251.824 billion"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/fg-states-lgs-share-%e2%82%a62-321trn-november-2026-revenue/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/2e3c7d6fdb1e.jpg"
-    },
-    {
-      "id": "ed26a338b13f",
-      "title": "Appeal Court Upholds Osun Govt’s Authority Over LGAs",
-      "summary": "It dismissed the appeal brought before it by the aggrieved local government chairmen and councilors, whose tenure was terminated on October 22, 2025.",
-      "bullets": [
-        "It dismissed the appeal brought before it by the aggrieved local government chairmen and councilors, whose tenure was terminated on October 22, 2025.",
-        "Verified report tracked directly from official coverage on Appeal Court Upholds Osun Govt’s Authority Over LGAs."
-      ],
-      "numbers": [
-        "22",
-        "2025"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/appeal-court-upholds-osun-govts-authority-over-lgas/",
-      "region": "Nigeria",
-      "category": "Health",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/ed26a338b13f.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/817974ec1741.jpg"
     },
     {
-      "id": "b0b531537c75",
-      "title": "Trump Faces Epstein Files Dilemma As Deadline Looms",
-      "summary": "Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.",
+      "id": "44a8d6d8362d",
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
       "bullets": [
-        "Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.",
-        "Verified report tracked directly from official coverage on Trump Faces Epstein Files Dilemma As Deadline Looms."
+        "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+        "Verified report tracked directly from official coverage on US Supreme Court to review DOJ push to shield Trump fro."
       ],
       "numbers": [
-        "2019"
+        "$83.3"
       ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/44a8d6d8362d.jpg"
+    },
+    {
+      "id": "d079d777490b",
+      "title": "Kwara Road Accident Claims Nine Lives",
+      "summary": "The state fire service said two drivers had allegedly engaged in an argument before parking their vehicles on the highway, leaving only a narrow passage for other motorists before the accident occurred.",
+      "bullets": [
+        "The state fire service said two drivers had allegedly engaged in an argument before parking their vehicles on the highway, leaving only a narrow passage for other motorists before the accident occurred.",
+        "Verified report tracked directly from official coverage on Kwara Road Accident Claims Nine Lives."
+      ],
+      "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/trump-faces-epstein-files-dilemma-as-deadline-looms/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/b0b531537c75.jpg"
-    },
-    {
-      "id": "f81bc716198f",
-      "title": "Dangote Refinery runs at 107% capacity as petrol receipts rise 14% – NMDPRA",
-      "summary": "NMDPRA said Nigeria’s petrol receipts rose by 14 per cent in November 2026, while the Dangote Refinery operated above its installed capacity.",
-      "bullets": [
-        "NMDPRA said Nigeria’s petrol receipts rose by 14 per cent in November 2026, while the Dangote Refinery operated above its installed capacity.",
-        "Verified report tracked directly from official coverage on Dangote Refinery runs at 107% capacity as petrol receip."
-      ],
-      "numbers": [
-        "107%",
-        "14%",
-        "14",
-        "2026"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/932983-dangote-refinery-runs-at-107-capacity-as-petrol-receipts-rise-14-nmdpra.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/f81bc716198f.jpg"
-    },
-    {
-      "id": "2674835162c8",
-      "title": "The healthcare industry President Tinubu asked us to build, By Abdu Mukhtar",
-      "summary": "By 2030, Nigeria aims to manufacture at least 70 per cent of its essential healthcare products and establish two commercial vaccine plants. By 2031, Health Textiles Nigeria could employ over 600 people and supply ten million nets annually across Africa. Three Years of Investment, Innovation and Emerging Self-Reliance One of my most enduring memories of [&#8230;]",
-      "bullets": [
-        "By 2030, Nigeria aims to manufacture at least 70 per cent of its essential healthcare products and establish two commercial vaccine plants.",
-        "By 2031, Health Textiles Nigeria could employ over 600 people and supply ten million nets annually across Africa."
-      ],
-      "numbers": [
-        "2030",
-        "70",
-        "2031",
-        "600"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/932969-the-healthcare-industry-president-tinubu-asked-us-to-build-by-abdu-mukhtar.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/2674835162c8.jpg"
-    },
-    {
-      "id": "7fbd213c2ca4",
-      "title": "Ogun pupil wins national financial literacy competition",
-      "summary": "The competition, which tests pupils' understanding of basic financial principles, is part of JAN's Cha-Ching financial literacy programme implemented in partnership with Prudence Foundation",
-      "bullets": [
-        "The competition, which tests pupils' understanding of basic financial principles, is part of JAN's Cha-Ching financial literacy programme implemented in partnership with Prudence Foundation",
-        "Verified report tracked directly from official coverage on Ogun pupil wins national financial literacy competition."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/932975-ogun-pupil-wins-national-financial-literacy-competition.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/7fbd213c2ca4.jpg"
-    },
-    {
-      "id": "1c8fbee3e1e6",
-      "title": "Oyebanji signs Ekiti N490.7bn 2027 budget, targets consolidation of development gains",
-      "summary": "Mr Oyebanji said the budget aligned with his administration's six-point development agenda, the Medium-Term Expenditure Framework (MTEF) 2027–2029, and the Ekiti State 30-year Development Plan 2021–2050.",
-      "bullets": [
-        "Mr Oyebanji said the budget aligned with his administration's six-point development agenda, the Medium-Term Expenditure Framework (MTEF) 2027–2029, and the Ekiti State 30-year Development Plan 2021–2050.",
-        "Verified report tracked directly from official coverage on Oyebanji signs Ekiti N490.7bn 2027 budget, targets cons."
-      ],
-      "numbers": [
-        "490.7",
-        "2027",
-        "2029",
-        "30"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/932972-oyebanji-signs-ekiti-n490-7bn-2027-budget-targets-consolidation-of-development-gains.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/1c8fbee3e1e6.jpg"
-    },
-    {
-      "id": "751a910cd805",
-      "title": "BOI, Kano Govt deepen industrialisation drive with N25 billion financing agreements",
-      "summary": "The effort will also stimulate enterprise growth, strengthen local production and generate employment across the state.",
-      "bullets": [
-        "The effort will also stimulate enterprise growth, strengthen local production and generate employment across the state.",
-        "Verified report tracked directly from official coverage on BOI, Kano Govt deepen industrialisation drive with N25 ."
-      ],
-      "numbers": [
-        "25 billion"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/932970-boi-kano-govt-deepen-industrialisation-drive-with-n25-billion-financing-agreements.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/751a910cd805.jpg"
-    },
-    {
-      "id": "d6c2a85dff75",
-      "title": "NSCDC arrests four suspected motorcycle snatchers in Gombe",
-      "summary": "NSCDC arrests four suspected motorcycle snatchers in Gombe over alleged hammer attacks on motorcycle operators, as other syndicate members remain at large. Read More: https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/",
-      "bullets": [
-        "NSCDC arrests four suspected motorcycle snatchers in Gombe over alleged hammer attacks on motorcycle operators, as other syndicate members remain at large.",
-        "Read More: https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://www.channelstv.com/2026/12/16/kwara-road-accident-claims-nine-lives/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T17:39:42.099134+00:00",
-      "image": "images/d6c2a85dff75.jpg"
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/d079d777490b.jpg"
+    },
+    {
+      "id": "3ccbe356be2b",
+      "title": "2027: Shettima Launches APC Crowdfunding Application For Presidential Campaign",
+      "summary": "Kashim Shettima attributed President Bola Tinubu’s expanding political dynasty, broad coalition-building, and longevity to his adherence to pure democratic principles, inclusivity, and strategic bridge-building across Nigeria.",
+      "bullets": [
+        "Kashim Shettima attributed President Bola Tinubu’s expanding political dynasty, broad coalition-building, and longevity to his adherence to pure democratic principles, inclusivity, and strategic bridge-building across Nigeria.",
+        "Verified report tracked directly from official coverage on 2027: Shettima Launches APC Crowdfunding Application Fo."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/2027-shettima-launches-apc-crowdfunding-application-for-presidential-campaign/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/3ccbe356be2b.jpg"
+    },
+    {
+      "id": "a6a6fc14748c",
+      "title": "[VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Rent Collectors With National Assets — Agbon",
+      "summary": "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
+      "bullets": [
+        "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
+        "Verified report tracked directly from official coverage on [VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Re."
+      ],
+      "numbers": [
+        "49"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/video-nnpcl-chinese-refinery-deal-we-shouldnt-be-rent-collectors-with-national-assets-agbon/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/a6a6fc14748c.jpg"
+    },
+    {
+      "id": "e00fe79a0d2a",
+      "title": "Alleged Cyberbullying: Court Grants DSS’ Request, Forecloses Sowore’s Defence",
+      "summary": "The DSS had sought an order foreclosing Omoyele Sowore's defence on the ground that he had exceeded the five adjournments he was entitled to in a criminal trial by nine.",
+      "bullets": [
+        "The DSS had sought an order foreclosing Omoyele Sowore's defence on the ground that he had exceeded the five adjournments he was entitled to in a criminal trial by nine.",
+        "Verified report tracked directly from official coverage on Alleged Cyberbullying: Court Grants DSS’ Request, Forec."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/alleged-cyberbullying-court-grants-dss-request-forecloses-sowores-defence/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/e00fe79a0d2a.jpg"
+    },
+    {
+      "id": "3fac3c9a71e4",
+      "title": "National Grid Collapses Again As Power Generation Drops",
+      "summary": "Data obtained from the NISO grid data portal showed that several distribution companies received zero load allocation as of 8:48 p.m on Wednesday.",
+      "bullets": [
+        "Data obtained from the NISO grid data portal showed that several distribution companies received zero load allocation as of 8:48 p.m on Wednesday.",
+        "Verified report tracked directly from official coverage on National Grid Collapses Again As Power Generation Drops."
+      ],
+      "numbers": [
+        "48"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/national-grid-collapses-again-as-power-generation-drops/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/3fac3c9a71e4.jpg"
+    },
+    {
+      "id": "4fbd2ae4112a",
+      "title": "Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case",
+      "summary": "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June.",
+      "bullets": [
+        "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June.",
+        "Verified report tracked directly from official coverage on Appeal court dismisses Osun APC-elected LG chairmen’s t."
+      ],
+      "numbers": [
+        "22",
+        "2025"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/933041-appeal-court-dismisses-osun-apc-elected-lg-chairmens-tenure-dispute-case.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "image": "images/4fbd2ae4112a.jpg"
     }
   ]
 }
