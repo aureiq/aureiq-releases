@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-16T13:24:23.113211+00:00",
+  "updated_at": "2026-12-16T17:39:42.099134+00:00",
   "count": 40,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +109,91 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "76b4e44f0bd8",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view [&#8230;]",
+      "bullets": [
+        "NASA’s OSIRIS-APEX imaged Earth on Sept.",
+        "23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface."
+      ],
+      "numbers": [
+        "23",
+        "2025",
+        "160",
+        "2,100"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/76b4e44f0bd8.jpg"
+    },
+    {
+      "id": "9329dbbe0a9b",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+      "bullets": [
+        "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
+        "Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/9329dbbe0a9b.jpg"
+    },
+    {
+      "id": "bebb5513a73b",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping [&#8230;]",
+      "bullets": [
+        "What does a highly specialized plumber for rockets look like?",
+        "He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/bebb5513a73b.jpg"
+    },
+    {
+      "id": "3f3c5b55a99f",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "bullets": [
+        "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+        "Verified report tracked directly from official coverage on NASA’s Hubble Catches an Exploding Star."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/3f3c5b55a99f.jpg"
     },
     {
       "id": "c7b8e6ad6b0c",
@@ -133,98 +216,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/c7b8e6ad6b0c.jpg"
-    },
-    {
-      "id": "568974ab5f92",
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-      "bullets": [
-        "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-        "Verified report tracked directly from official coverage on Aqua Satellite Eyes Punjab Fires."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-      "region": "Middle East & Asia",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/568974ab5f92.jpg"
-    },
-    {
-      "id": "0ea2270b1847",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;]",
-      "bullets": [
-        "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;]",
-        "Verified report tracked directly from official coverage on Making an Impact: Johnson Recognizes Fall 2026 Interns ."
-      ],
-      "numbers": [
-        "2026",
-        "160",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/0ea2270b1847.jpg"
-    },
-    {
-      "id": "8e0f5f099c7a",
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module's forward port for upcoming spacecraft operations. [&#8230;]",
-      "bullets": [
-        "Editor’s note: This advisory was updated on Dec.",
-        "15, 2026, to correct the number of Dragon port relocations at the International Space Station."
-      ],
-      "numbers": [
-        "13",
-        "15",
-        "2026",
-        "21"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/8e0f5f099c7a.jpg"
-    },
-    {
-      "id": "87cf3b8aa2fd",
-      "title": "Great Egret at NASA Kennedy",
-      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 [&#8230;]",
-      "bullets": [
-        "A great egret takes flight on Nov.",
-        "24, 2026, over the wetlands of the Merritt Island Wildlife Refuge."
-      ],
-      "numbers": [
-        "24",
-        "2026",
-        "330",
-        "25"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/87cf3b8aa2fd.jpg"
     },
     {
       "id": "5f1aa03bafc6",
@@ -244,86 +237,130 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/5f1aa03bafc6.jpg"
     },
     {
-      "id": "c9be92886a97",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "id": "5ff5aa75a3de",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "bullets": [
-        "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-        "Verified report tracked directly from official coverage on G20 exposes rifts between Trump and allies on Russia."
+        "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "Verified report tracked directly from official coverage on US Supreme Court agrees to hear Trump's appeal in E Jea."
       ],
       "numbers": [
-        "20"
+        "2024",
+        "$83",
+        "£66"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/c9be92886a97.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/5ff5aa75a3de.jpg"
     },
     {
       "id": "d91686dadf66",
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "bullets": [
-        "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+        "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
         "Verified report tracked directly from official coverage on US envoys Kushner and Witkoff attend largest Ukraine-Ru."
       ],
-      "numbers": [],
+      "numbers": [
+        "2,000"
+      ],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/d91686dadf66.jpg"
     },
     {
-      "id": "d7c847d4dcd9",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "id": "8221781fbe05",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
       "bullets": [
-        "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-        "Verified report tracked directly from official coverage on Russia and Ukraine begin largest prisoner exchange of t."
+        "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+        "Verified report tracked directly from official coverage on Two UN peacekeepers killed by Israeli artillery fire in."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/d7c847d4dcd9.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/8221781fbe05.jpg"
     },
     {
-      "id": "5cfc936165d9",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "id": "1918119cbe43",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
       "bullets": [
-        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-        "Verified report tracked directly from official coverage on Point at which humans can no longer keep pace with AI h."
+        "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "Verified report tracked directly from official coverage on France's National Rally criticised over plan to attend ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/5cfc936165d9.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/1918119cbe43.jpg"
+    },
+    {
+      "id": "b0cd89c1108f",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "bullets": [
+        "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+        "Verified report tracked directly from official coverage on Ex-Goldman Sachs banker jailed for 10 years in US for b."
+      ],
+      "numbers": [
+        "10"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/b0cd89c1108f.jpg"
+    },
+    {
+      "id": "5dc09316ef7d",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "bullets": [
+        "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+        "Verified report tracked directly from official coverage on Five dead after eating anthrax-infected hippo meat in K."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/5dc09316ef7d.jpg"
     },
     {
       "id": "a9def8b42a8f",
@@ -341,7 +378,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/a9def8b42a8f.jpg"
     },
     {
@@ -360,27 +397,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/292b761d8622.jpg"
-    },
-    {
-      "id": "5dc09316ef7d",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "bullets": [
-        "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-        "Verified report tracked directly from official coverage on Five dead after eating anthrax-infected hippo meat in K."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/5dc09316ef7d.jpg"
     },
     {
       "id": "9b87ea84efc9",
@@ -400,351 +418,345 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
       "image": "images/9b87ea84efc9.jpg"
     },
     {
-      "id": "9abdb4e36682",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "id": "6b70bb8760d5",
+      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+      "summary": "Israeli army says fire on peacekeepers in Syria was &#039;inadvertent&#039;, UN confirms deaths and injuries, says investigating.",
       "bullets": [
-        "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-        "Verified report tracked directly from official coverage on Belgium confirms raids on houses linked to DR Congo pre."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/9abdb4e36682.jpg"
-    },
-    {
-      "id": "b7819ab014e0",
-      "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
-      "summary": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
-      "bullets": [
-        "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
-        "Verified report tracked directly from official coverage on ‘Killer bread’: How aluminium flakes triggered sliced l."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/b7819ab014e0.jpg"
-    },
-    {
-      "id": "b264b51017fc",
-      "title": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
-      "summary": "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
-      "bullets": [
-        "Follow updates, with build-up and team news coverage, from our live text commentary stream as Ousmane Dembele headlines.",
-        "Verified report tracked directly from official coverage on PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-      "region": "Global",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/b264b51017fc.jpg"
-    },
-    {
-      "id": "5bf1715595bd",
-      "title": "Modi’s mega diaspora rallies cause backlash over conflict of interest",
-      "summary": "Toronto rally&#039;s sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
-      "bullets": [
-        "Toronto rally&#039;s sponsor also heads conglomerate cleared to acquire controlling stake in major Indian bank.",
-        "Verified report tracked directly from official coverage on Modi’s mega diaspora rallies cause backlash over confli."
+        "Israeli army says fire on peacekeepers in Syria was &#039;inadvertent&#039;, UN confirms deaths and injuries, says investigating.",
+        "Verified report tracked directly from official coverage on Live: Israeli shelling of UN position in Syria kills, w."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/5bf1715595bd.jpg"
-    },
-    {
-      "id": "27459646869c",
-      "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
-      "summary": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-      "bullets": [
-        "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-        "Verified report tracked directly from official coverage on ‘Door closed forever’ for players who left IPL and join."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/27459646869c.jpg"
-    },
-    {
-      "id": "e2b3b5316b76",
-      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-      "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-      "bullets": [
-        "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-        "Verified report tracked directly from official coverage on Iran says it has begun to break the US naval blockade: ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/e2b3b5316b76.jpg"
-    },
-    {
-      "id": "e985ee60a3fe",
-      "title": "Military Airstrikes Neutralise Terrorists, Destroy Logistics Assets In Borno, Adamawa",
-      "summary": "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
-      "bullets": [
-        "The operations, carried out between December 13 and 15, 2026, targeted terrorist fighters, infrastructure and logistics assets across the North-East theatre.",
-        "Verified report tracked directly from official coverage on Military Airstrikes Neutralise Terrorists, Destroy Logi."
-      ],
-      "numbers": [
-        "13",
-        "15",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/military-airstrikes-neutralise-terrorists-destroy-logistics-assets-in-borno-adamawa/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/e985ee60a3fe.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/6b70bb8760d5.jpg"
     },
     {
-      "id": "821b8ec9ae3e",
-      "title": "OpenAI Says It Has Solved Another Million-Dollar Math Problem",
-      "summary": "The recent mathematical breakthroughs by powerful AI models have alarmed some in the scientific and cybersecurity communities.",
+      "id": "67b5143ca07c",
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
       "bullets": [
-        "The recent mathematical breakthroughs by powerful AI models have alarmed some in the scientific and cybersecurity communities.",
-        "Verified report tracked directly from official coverage on OpenAI Says It Has Solved Another Million-Dollar Math P."
+        "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+        "Verified report tracked directly from official coverage on Jerusalem Daily: Israel strikes near Gaza girls’ school."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/67b5143ca07c.jpg"
+    },
+    {
+      "id": "c888fea9c07f",
+      "title": "International coalition appeals to church leaders to act on Palestine",
+      "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+      "bullets": [
+        "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+        "Verified report tracked directly from official coverage on International coalition appeals to church leaders to ac."
+      ],
+      "numbers": [
+        "2,600"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/c888fea9c07f.jpg"
+    },
+    {
+      "id": "aa6c8f5300b0",
+      "title": "Israeli forces raid school, detain students in occupied West Bank",
+      "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+      "bullets": [
+        "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+        "Verified report tracked directly from official coverage on Israeli forces raid school, detain students in occupied."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/aa6c8f5300b0.jpg"
+    },
+    {
+      "id": "bbdf90b67279",
+      "title": "US states seek moratorium on AI development without safeguards",
+      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+      "bullets": [
+        "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+        "Verified report tracked directly from official coverage on US states seek moratorium on AI development without saf."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/bbdf90b67279.jpg"
+    },
+    {
+      "id": "2a8fa0eaab37",
+      "title": "Okpebholo Urges LG Chairmen To Use Construction Equipment For Grassroots Development",
+      "summary": "Governor Monday Okpebholo said he had not interfered in the affairs of local government councils.",
+      "bullets": [
+        "Governor Monday Okpebholo said he had not interfered in the affairs of local government councils.",
+        "Verified report tracked directly from official coverage on Okpebholo Urges LG Chairmen To Use Construction Equipme."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/",
+      "source_url": "https://www.channelstv.com/2026/12/16/okpebholo-urges-lg-chairmen-to-use-construction-equipment-for-grassroots-development/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/2a8fa0eaab37.jpg"
+    },
+    {
+      "id": "026c7cb2c226",
+      "title": "Ogun 2027 Election: Court Grants Leave To Compel INEC To Release Adeola’s Credentials",
+      "summary": "A constituent of Senator Solomon Adeola (popularly called Yayi), had applied for the information, saying he suspected that Adeola provided incorrect information in his bid for public office.",
+      "bullets": [
+        "A constituent of Senator Solomon Adeola (popularly called Yayi), had applied for the information, saying he suspected that Adeola provided incorrect information in his bid for public office.",
+        "Verified report tracked directly from official coverage on Ogun 2027 Election: Court Grants Leave To Compel INEC T."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/ogun-2027-election-court-grants-leave-to-compel-inec-to-release-adeolas-credentials/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/026c7cb2c226.jpg"
+    },
+    {
+      "id": "2e3c7d6fdb1e",
+      "title": "FG, States, LGs Share ₦2.321trn November 2026 Revenue",
+      "summary": "The local government councils received ₦289.383 billion, and the sum of ₦251.824 billion (13 per cent of mineral revenue) was shared with the benefiting states as derivation revenue.",
+      "bullets": [
+        "The local government councils received ₦289.383 billion, and the sum of ₦251.824 billion (13 per cent of mineral revenue) was shared with the benefiting states as derivation revenue.",
+        "Verified report tracked directly from official coverage on FG, States, LGs Share ₦2.321trn November 2026 Revenue."
+      ],
+      "numbers": [
+        "₦2.321",
+        "2026",
+        "₦289.383 billion",
+        "₦251.824 billion"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/fg-states-lgs-share-%e2%82%a62-321trn-november-2026-revenue/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/2e3c7d6fdb1e.jpg"
+    },
+    {
+      "id": "ed26a338b13f",
+      "title": "Appeal Court Upholds Osun Govt’s Authority Over LGAs",
+      "summary": "It dismissed the appeal brought before it by the aggrieved local government chairmen and councilors, whose tenure was terminated on October 22, 2025.",
+      "bullets": [
+        "It dismissed the appeal brought before it by the aggrieved local government chairmen and councilors, whose tenure was terminated on October 22, 2025.",
+        "Verified report tracked directly from official coverage on Appeal Court Upholds Osun Govt’s Authority Over LGAs."
+      ],
+      "numbers": [
+        "22",
+        "2025"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/appeal-court-upholds-osun-govts-authority-over-lgas/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/ed26a338b13f.jpg"
+    },
+    {
+      "id": "b0b531537c75",
+      "title": "Trump Faces Epstein Files Dilemma As Deadline Looms",
+      "summary": "Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.",
+      "bullets": [
+        "Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.",
+        "Verified report tracked directly from official coverage on Trump Faces Epstein Files Dilemma As Deadline Looms."
+      ],
+      "numbers": [
+        "2019"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/16/trump-faces-epstein-files-dilemma-as-deadline-looms/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/b0b531537c75.jpg"
+    },
+    {
+      "id": "f81bc716198f",
+      "title": "Dangote Refinery runs at 107% capacity as petrol receipts rise 14% – NMDPRA",
+      "summary": "NMDPRA said Nigeria’s petrol receipts rose by 14 per cent in November 2026, while the Dangote Refinery operated above its installed capacity.",
+      "bullets": [
+        "NMDPRA said Nigeria’s petrol receipts rose by 14 per cent in November 2026, while the Dangote Refinery operated above its installed capacity.",
+        "Verified report tracked directly from official coverage on Dangote Refinery runs at 107% capacity as petrol receip."
+      ],
+      "numbers": [
+        "107%",
+        "14%",
+        "14",
+        "2026"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/932983-dangote-refinery-runs-at-107-capacity-as-petrol-receipts-rise-14-nmdpra.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/f81bc716198f.jpg"
+    },
+    {
+      "id": "2674835162c8",
+      "title": "The healthcare industry President Tinubu asked us to build, By Abdu Mukhtar",
+      "summary": "By 2030, Nigeria aims to manufacture at least 70 per cent of its essential healthcare products and establish two commercial vaccine plants. By 2031, Health Textiles Nigeria could employ over 600 people and supply ten million nets annually across Africa. Three Years of Investment, Innovation and Emerging Self-Reliance One of my most enduring memories of [&#8230;]",
+      "bullets": [
+        "By 2030, Nigeria aims to manufacture at least 70 per cent of its essential healthcare products and establish two commercial vaccine plants.",
+        "By 2031, Health Textiles Nigeria could employ over 600 people and supply ten million nets annually across Africa."
+      ],
+      "numbers": [
+        "2030",
+        "70",
+        "2031",
+        "600"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/932969-the-healthcare-industry-president-tinubu-asked-us-to-build-by-abdu-mukhtar.html",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/821b8ec9ae3e.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/2674835162c8.jpg"
     },
     {
-      "id": "de3df9d4d68e",
-      "title": "Zamfara Proposes 90-Day Plan For Disarmament, Reintegration Of Repentant Bandits",
-      "summary": "Governor Dauda Lawal described the initiative as a practical approach to consolidating the gains recorded by security agencies in Zamfara.",
+      "id": "7fbd213c2ca4",
+      "title": "Ogun pupil wins national financial literacy competition",
+      "summary": "The competition, which tests pupils' understanding of basic financial principles, is part of JAN's Cha-Ching financial literacy programme implemented in partnership with Prudence Foundation",
       "bullets": [
-        "Governor Dauda Lawal described the initiative as a practical approach to consolidating the gains recorded by security agencies in Zamfara.",
-        "Verified report tracked directly from official coverage on Zamfara Proposes 90-Day Plan For Disarmament, Reintegra."
-      ],
-      "numbers": [
-        "90"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/zamfara-proposes-90-day-plan-for-disarmament-reintegration-of-repentant-bandits/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/de3df9d4d68e.jpg"
-    },
-    {
-      "id": "3c45cd38aaa8",
-      "title": "Tinubu In America: What Will Nigeria Bring Home?",
-      "summary": "President Bola Tinubu went to the United States with an argument about the limits of reform.",
-      "bullets": [
-        "President Bola Tinubu went to the United States with an argument about the limits of reform.",
-        "Verified report tracked directly from official coverage on Tinubu In America: What Will Nigeria Bring Home?."
+        "The competition, which tests pupils' understanding of basic financial principles, is part of JAN's Cha-Ching financial literacy programme implemented in partnership with Prudence Foundation",
+        "Verified report tracked directly from official coverage on Ogun pupil wins national financial literacy competition."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/tinubu-in-america-what-will-nigeria-bring-home/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/3c45cd38aaa8.jpg"
-    },
-    {
-      "id": "23f8d7f0ebf4",
-      "title": "VIDEO: Four Trapped As Truck Falls On Passenger Bus At OPIC",
-      "summary": "The accident has also obstructed the affected route, disrupting traffic as rescue and clearance operations continue.",
-      "bullets": [
-        "The accident has also obstructed the affected route, disrupting traffic as rescue and clearance operations continue.",
-        "Verified report tracked directly from official coverage on VIDEO: Four Trapped As Truck Falls On Passenger Bus At ."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/four-trapped-as-truck-falls-on-passenger-bus-at-opic/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/23f8d7f0ebf4.jpg"
-    },
-    {
-      "id": "f78852a0d185",
-      "title": "Nigeria is paying for darkness at a discount, By Jude Dike",
-      "summary": "The answer is not to abolish support overnight and congratulate ourselves on economic purity while poor households sink. That would be cruelty dressed as reform. The answer is to target honestly. Protect a lifeline quantity of electricity for low-income households. Publish, by distribution company and tariff band, who receives the subsidy, how much they receive, [&#8230;]",
-      "bullets": [
-        "The answer is not to abolish support overnight and congratulate ourselves on economic purity while poor households sink.",
-        "That would be cruelty dressed as reform."
-      ],
-      "numbers": [
-        "8230"
-      ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/932915-nigeria-is-paying-for-darkness-at-a-discount-by-jude-dike.html",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/932975-ogun-pupil-wins-national-financial-literacy-competition.html",
       "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/f78852a0d185.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/7fbd213c2ca4.jpg"
     },
     {
-      "id": "1a291097b43d",
-      "title": "2027: Why Tinubu will think Nigerians are foolish if they re-elect him – Bishop",
-      "summary": "The bishop, who stated this on Sunday during the 2026 Advent Diaconate Ordination which was streamed live on social media, urged Nigerians to vote for Peter Obi",
+      "id": "1c8fbee3e1e6",
+      "title": "Oyebanji signs Ekiti N490.7bn 2027 budget, targets consolidation of development gains",
+      "summary": "Mr Oyebanji said the budget aligned with his administration's six-point development agenda, the Medium-Term Expenditure Framework (MTEF) 2027–2029, and the Ekiti State 30-year Development Plan 2021–2050.",
       "bullets": [
-        "The bishop, who stated this on Sunday during the 2026 Advent Diaconate Ordination which was streamed live on social media, urged Nigerians to vote for Peter Obi",
-        "Verified report tracked directly from official coverage on 2027: Why Tinubu will think Nigerians are foolish if th."
+        "Mr Oyebanji said the budget aligned with his administration's six-point development agenda, the Medium-Term Expenditure Framework (MTEF) 2027–2029, and the Ekiti State 30-year Development Plan 2021–2050.",
+        "Verified report tracked directly from official coverage on Oyebanji signs Ekiti N490.7bn 2027 budget, targets cons."
       ],
       "numbers": [
+        "490.7",
         "2027",
-        "2026"
+        "2029",
+        "30"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932912-2027-why-tinubu-will-think-nigerians-are-foolish-if-they-re-elect-him-bishop.html",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/932972-oyebanji-signs-ekiti-n490-7bn-2027-budget-targets-consolidation-of-development-gains.html",
       "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/1a291097b43d.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/1c8fbee3e1e6.jpg"
     },
     {
-      "id": "cae5bebf9e9a",
-      "title": "APC’s massive show in Atiku’s backyard, By Abdulaziz Abdulaziz",
-      "summary": "\"As Rarara sang ..., and as Shettima repeated ..., the APC believes Adamawa has already spoken—and will speak again with its votes.\"",
+      "id": "751a910cd805",
+      "title": "BOI, Kano Govt deepen industrialisation drive with N25 billion financing agreements",
+      "summary": "The effort will also stimulate enterprise growth, strengthen local production and generate employment across the state.",
       "bullets": [
-        "\"As Rarara sang ..., and as Shettima repeated ..., the APC believes Adamawa has already spoken—and will speak again with its votes.\"",
-        "Verified report tracked directly from official coverage on APC’s massive show in Atiku’s backyard, By Abdulaziz Ab."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/932907-apcs-massive-show-in-atikus-backyard-by-abdulaziz-abdulaziz.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/cae5bebf9e9a.jpg"
-    },
-    {
-      "id": "5b6ec3c95c3d",
-      "title": "Investors bid ₦1.28 trillion for FGN bonds; DMO allots ₦1.18 trillion",
-      "summary": "The outcome indicated that investors showed particular interest in the longer-dated May 2033 instrument, which attracted subscriptions significantly above its initial offer",
-      "bullets": [
-        "The outcome indicated that investors showed particular interest in the longer-dated May 2033 instrument, which attracted subscriptions significantly above its initial offer",
-        "Verified report tracked directly from official coverage on Investors bid ₦1.28 trillion for FGN bonds; DMO allots ."
+        "The effort will also stimulate enterprise growth, strengthen local production and generate employment across the state.",
+        "Verified report tracked directly from official coverage on BOI, Kano Govt deepen industrialisation drive with N25 ."
       ],
       "numbers": [
-        "₦1.28 trillion",
-        "₦1.18 trillion",
-        "2033"
+        "25 billion"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/932904-investors-bid-%e2%82%a61-28-trillion-for-fgn-bonds-dmo-allots-%e2%82%a61-18-trillion.html",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/932970-boi-kano-govt-deepen-industrialisation-drive-with-n25-billion-financing-agreements.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/5b6ec3c95c3d.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/751a910cd805.jpg"
     },
     {
-      "id": "bb4afe54cf8a",
-      "title": "Osimhen sweeps Turkish Football Awards, wins third major individual honour",
-      "summary": "His influence has also been reflected in the wider recognition enjoyed by the Istanbul giants at the Fotomaç ceremony, where Galatasaray were named Team of the Year",
+      "id": "d6c2a85dff75",
+      "title": "NSCDC arrests four suspected motorcycle snatchers in Gombe",
+      "summary": "NSCDC arrests four suspected motorcycle snatchers in Gombe over alleged hammer attacks on motorcycle operators, as other syndicate members remain at large. Read More: https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/",
       "bullets": [
-        "His influence has also been reflected in the wider recognition enjoyed by the Istanbul giants at the Fotomaç ceremony, where Galatasaray were named Team of the Year",
-        "Verified report tracked directly from official coverage on Osimhen sweeps Turkish Football Awards, wins third majo."
+        "NSCDC arrests four suspected motorcycle snatchers in Gombe over alleged hammer attacks on motorcycle operators, as other syndicate members remain at large.",
+        "Read More: https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/"
       ],
       "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/932902-osimhen-sweeps-turkish-football-awards-wins-third-major-individual-honour.html",
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/nscdc-arrests-four-suspected-motorcycle-snatchers-in-gombe/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/bb4afe54cf8a.jpg"
-    },
-    {
-      "id": "9d76a8fc1de6",
-      "title": "From security votes to missing oil funds: 10 key public accountability suits filed by SERAP",
-      "summary": "SERAP lawsuits targeted Wike, 36 governors, INEC, NNPCL and the CBN over alleged missing funds, security votes and rights violations. See 10 key suits. Read More: https://punchng.com/from-security-votes-to-missing-oil-funds-10-key-public-accountability-suits-filed-by-serap/",
-      "bullets": [
-        "SERAP lawsuits targeted Wike, 36 governors, INEC, NNPCL and the CBN over alleged missing funds, security votes and rights violations.",
-        "Read More: https://punchng.com/from-security-votes-to-missing-oil-funds-10-key-public-accountability-suits-filed-by-serap/"
-      ],
-      "numbers": [
-        "10",
-        "36"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/from-security-votes-to-missing-oil-funds-10-key-public-accountability-suits-filed-by-serap/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T13:24:23.113211+00:00",
-      "image": "images/9d76a8fc1de6.jpg"
+      "published_at": "2026-12-16T17:39:42.099134+00:00",
+      "image": "images/d6c2a85dff75.jpg"
     }
   ]
 }
