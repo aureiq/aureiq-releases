@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-15T13:06:20.546089+00:00",
+  "updated_at": "2026-12-16T06:50:56.349032+00:00",
   "count": 40,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,218 +109,299 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "a7b62c373c48",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the [&#8230;]",
+      "id": "c7b8e6ad6b0c",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: [&#8230;]",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
         "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
       ],
       "numbers": [
         "2026",
-        "15",
+        "16",
+        "777",
         "8230"
       ],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/a7b62c373c48.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/c7b8e6ad6b0c.jpg"
     },
     {
-      "id": "ef3d0f98b5fb",
-      "title": "Many Shades of Lake Magadi",
-      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "id": "568974ab5f92",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
       "bullets": [
-        "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-        "Verified report tracked directly from official coverage on Many Shades of Lake Magadi."
+        "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+        "Verified report tracked directly from official coverage on Aqua Satellite Eyes Punjab Fires."
       ],
       "numbers": [],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/ef3d0f98b5fb.jpg"
-    },
-    {
-      "id": "cc84300ddcec",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]",
-      "bullets": [
-        "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
-        "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1."
-      ],
-      "numbers": [
-        "100",
-        "2027",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/cc84300ddcec.jpg"
-    },
-    {
-      "id": "a5a236ef2038",
-      "title": "Cyclones Spinning in Opposite Directions",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
-      "bullets": [
-        "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026.",
-        "In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean."
-      ],
-      "numbers": [
-        "20",
-        "10",
-        "2026",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "region": "Middle East & Asia",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/a5a236ef2038.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/568974ab5f92.jpg"
     },
     {
-      "id": "61fc31374d74",
-      "title": "NASA Data to Discovery Challenge",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "id": "0ea2270b1847",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;]",
       "bullets": [
-        "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-        "Verified report tracked directly from official coverage on NASA Data to Discovery Challenge."
+        "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;]",
+        "Verified report tracked directly from official coverage on Making an Impact: Johnson Recognizes Fall 2026 Interns ."
       ],
-      "numbers": [],
+      "numbers": [
+        "2026",
+        "160",
+        "8230"
+      ],
       "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/0ea2270b1847.jpg"
+    },
+    {
+      "id": "8e0f5f099c7a",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module's forward port for upcoming spacecraft operations. [&#8230;]",
+      "bullets": [
+        "Editor’s note: This advisory was updated on Dec.",
+        "15, 2026, to correct the number of Dragon port relocations at the International Space Station."
+      ],
+      "numbers": [
+        "13",
+        "15",
+        "2026",
+        "21"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/8e0f5f099c7a.jpg"
+    },
+    {
+      "id": "87cf3b8aa2fd",
+      "title": "Great Egret at NASA Kennedy",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 [&#8230;]",
+      "bullets": [
+        "A great egret takes flight on Nov.",
+        "24, 2026, over the wetlands of the Merritt Island Wildlife Refuge."
+      ],
+      "numbers": [
+        "24",
+        "2026",
+        "330",
+        "25"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/61fc31374d74.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/87cf3b8aa2fd.jpg"
     },
     {
-      "id": "505e7069d548",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "id": "5f1aa03bafc6",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
       "bullets": [
-        "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-        "Verified report tracked directly from official coverage on Trump says 'it takes two to tango' to end war in Ukrain."
+        "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+        "Verified report tracked directly from official coverage on Trump closes G20 summit saying Putin wants a deal, but ."
       ],
       "numbers": [
         "20"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/5f1aa03bafc6.jpg"
+    },
+    {
+      "id": "c9be92886a97",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "bullets": [
+        "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "Verified report tracked directly from official coverage on G20 exposes rifts between Trump and allies on Russia."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/c9be92886a97.jpg"
+    },
+    {
+      "id": "d7c847d4dcd9",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "bullets": [
+        "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "Verified report tracked directly from official coverage on Russia and Ukraine begin largest prisoner exchange of t."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/505e7069d548.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/d7c847d4dcd9.jpg"
     },
     {
-      "id": "a40a8123e68b",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "id": "5cfc936165d9",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
       "bullets": [
-        "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-        "Verified report tracked directly from official coverage on What's at stake as Trump and Xi meet for the fourth tim."
+        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "Verified report tracked directly from official coverage on Point at which humans can no longer keep pace with AI h."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/5cfc936165d9.jpg"
+    },
+    {
+      "id": "c060fb977152",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "bullets": [
+        "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "Verified report tracked directly from official coverage on AfD premier plans office to organise 'remigration' from."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/a40a8123e68b.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/c060fb977152.jpg"
     },
     {
-      "id": "26a0a1c3ff2d",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "id": "a9def8b42a8f",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
       "bullets": [
-        "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-        "Verified report tracked directly from official coverage on Hope and anguish as Indian miners remain trapped since ."
-      ],
-      "numbers": [
-        "50"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/26a0a1c3ff2d.jpg"
-    },
-    {
-      "id": "78caf5949bb4",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "bullets": [
-        "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-        "Verified report tracked directly from official coverage on Venezuela pardons more than 1,000 people detained over ."
-      ],
-      "numbers": [
-        "1,000",
-        "141"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/78caf5949bb4.jpg"
-    },
-    {
-      "id": "568eb2e55c95",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "bullets": [
-        "Global standards on aircraft accident investigations require countries to make reports public.",
-        "Verified report tracked directly from official coverage on Top court asks for Air India crash report to be submitt."
+        "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+        "Verified report tracked directly from official coverage on Ballet helps children in Nairobi's biggest slum leap to."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/a9def8b42a8f.jpg"
+    },
+    {
+      "id": "5dc09316ef7d",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "bullets": [
+        "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+        "Verified report tracked directly from official coverage on Five dead after eating anthrax-infected hippo meat in K."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/568eb2e55c95.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/5dc09316ef7d.jpg"
+    },
+    {
+      "id": "9b87ea84efc9",
+      "title": "Uganda arrests former army commander for 'subversive activities'",
+      "summary": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+      "bullets": [
+        "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+        "Verified report tracked directly from official coverage on Uganda arrests former army commander for 'subversive ac."
+      ],
+      "numbers": [
+        "0.5%"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6zxvj0npl0go?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/9b87ea84efc9.jpg"
+    },
+    {
+      "id": "9abdb4e36682",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "bullets": [
+        "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+        "Verified report tracked directly from official coverage on Belgium confirms raids on houses linked to DR Congo pre."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/9abdb4e36682.jpg"
     },
     {
       "id": "b5119e1fc5cf",
@@ -338,414 +419,327 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
       "image": "images/b5119e1fc5cf.jpg"
     },
     {
-      "id": "d1d12e3b8ccf",
-      "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
-      "summary": "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
+      "id": "edbfe0329a64",
+      "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+      "summary": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
       "bullets": [
-        "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
-        "Verified report tracked directly from official coverage on Ethiopian migrants drown crossing Zambia's Zambezi Rive."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/d1d12e3b8ccf.jpg"
-    },
-    {
-      "id": "ee08d1e78b6f",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "bullets": [
-        "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-        "Verified report tracked directly from official coverage on South Africa's poet laureate Wally Serote dies aged 82."
-      ],
-      "numbers": [
-        "82"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/ee08d1e78b6f.jpg"
-    },
-    {
-      "id": "056542284c8f",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "bullets": [
-        "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-        "Verified report tracked directly from official coverage on Ghana's controversial anti-LGBT bill heads to president."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/056542284c8f.jpg"
-    },
-    {
-      "id": "966c4a66b894",
-      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-      "bullets": [
-        "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-        "Verified report tracked directly from official coverage on Morocco appoints first ambassador to Israel after Eisen."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/966c4a66b894.jpg"
-    },
-    {
-      "id": "14c9b9bc8e3c",
-      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-      "summary": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
-      "bullets": [
-        "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
-        "Verified report tracked directly from official coverage on Who is Zineb Bentahila, Morocco’s first ambassador to I."
+        "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
+        "Verified report tracked directly from official coverage on Australia investigates wave of cyberattacks as Albanese."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/14c9b9bc8e3c.jpg"
-    },
-    {
-      "id": "9a7ba780f797",
-      "title": "Tunisia court upholds life sentence for Rached Ghannouchi",
-      "summary": "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
-      "bullets": [
-        "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
-        "Verified report tracked directly from official coverage on Tunisia court upholds life sentence for Rached Ghannouc."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/9a7ba780f797.jpg"
-    },
-    {
-      "id": "9056efdfa6e0",
-      "title": "Photographer tells stories of children’s realities in Gaza",
-      "summary": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-      "bullets": [
-        "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-        "Verified report tracked directly from official coverage on Photographer tells stories of children’s realities in G."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/9056efdfa6e0.jpg"
-    },
-    {
-      "id": "f82417aa1679",
-      "title": "Is the EU able to survive Europe’s rising far-right tide?",
-      "summary": "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
-      "bullets": [
-        "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
-        "Verified report tracked directly from official coverage on Is the EU able to survive Europe’s rising far-right tid."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/f82417aa1679.jpg"
-    },
-    {
-      "id": "5b4046d19a95",
-      "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
-      "summary": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
-      "bullets": [
-        "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
-        "Verified report tracked directly from official coverage on ‘Containment dressed up as deal-making’: Trump, Xi set ."
-      ],
-      "numbers": [
-        "2026"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/5b4046d19a95.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/edbfe0329a64.jpg"
     },
     {
-      "id": "25efd421693d",
-      "title": "JUST IN: Court Of Appeal Reinstates Uzodimma As APC Imo West Senatorial Candidate",
-      "summary": "Delivering its judgment, the appellate court held that the suit before the lower court was statute-barred, having been filed outside the 14-day period stipulated by law.",
+      "id": "3a2a0d7e7743",
+      "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+      "summary": "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.",
       "bullets": [
-        "Delivering its judgment, the appellate court held that the suit before the lower court was statute-barred, having been filed outside the 14-day period stipulated by law.",
-        "Verified report tracked directly from official coverage on JUST IN: Court Of Appeal Reinstates Uzodimma As APC Imo."
+        "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.",
+        "Verified report tracked directly from official coverage on Displaced families returning to Iraq’s al-Awja find sol."
       ],
-      "numbers": [
-        "14"
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/3a2a0d7e7743.jpg"
+    },
+    {
+      "id": "d13790df98ed",
+      "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+      "summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
+      "bullets": [
+        "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
+        "Verified report tracked directly from official coverage on Algeria’s Olympic boxing champ Khelif wins first fight ."
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/15/just-in-court-of-appeal-reinstates-uzodimma-as-apc-imo-west-senatorial-candidate/",
-      "region": "Nigeria",
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/25efd421693d.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/d13790df98ed.jpg"
     },
     {
-      "id": "0b783413e0e6",
-      "title": "UK Orders Meta To Let Rival AI Agents On WhatsApp",
-      "summary": "\"If the company fails to comply with the measures, it faces a fine of up to five percent of global revenue, as well as daily penalties.\" Britain's regulator's chief executive, Sarah Cardell, said.",
+      "id": "1955d1d56a62",
+      "title": "Death toll from India’s mine blast rises to at least 18",
+      "summary": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
       "bullets": [
-        "\"If the company fails to comply with the measures, it faces a fine of up to five percent of global revenue, as well as daily penalties.\" Britain's regulator's chief executive, Sarah Cardell, said.",
-        "Verified report tracked directly from official coverage on UK Orders Meta To Let Rival AI Agents On WhatsApp."
+        "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+        "Verified report tracked directly from official coverage on Death toll from India’s mine blast rises to at least 18."
+      ],
+      "numbers": [
+        "18"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/1955d1d56a62.jpg"
+    },
+    {
+      "id": "ec8073208292",
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+      "bullets": [
+        "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+        "Verified report tracked directly from official coverage on Modi in Brussels: What’s on the agenda as EU, India set."
+      ],
+      "numbers": [
+        "2007"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/ec8073208292.jpg"
+    },
+    {
+      "id": "ad2b5d990950",
+      "title": "Russian Missile Attack On Kyiv Kills Four",
+      "summary": "The Ukrainian capital has been targeted repeatedly in recent months, particularly its energy infrastructure and bridges spanning the Dnipro River.",
+      "bullets": [
+        "The Ukrainian capital has been targeted repeatedly in recent months, particularly its energy infrastructure and bridges spanning the Dnipro River.",
+        "Verified report tracked directly from official coverage on Russian Missile Attack On Kyiv Kills Four."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/15/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/",
+      "source_url": "https://www.channelstv.com/2026/12/15/russian-missile-attack-on-kyiv-kills-four/",
       "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/0b783413e0e6.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/ad2b5d990950.jpg"
     },
     {
-      "id": "9436d1dec94f",
-      "title": "Court Dismisses Suit Challenging Tunji-Ojo’s NYSC Certificate, Eligibility",
-      "summary": "Justice Ibrahim Salim held that nothing in the Constitution bars the minister from contesting legislative elections, serving as a minister or holding other specified political offices.",
+      "id": "88c98ecf961a",
+      "title": "Tinubu Adds EFCC, Police, NIA To Virtual Assets Council",
+      "summary": "The move is aimed at strengthening cooperation among agencies responsible for overseeing virtual asset activities and addressing concerns about overlapping regulatory requirements for operators.",
       "bullets": [
-        "Justice Ibrahim Salim held that nothing in the Constitution bars the minister from contesting legislative elections, serving as a minister or holding other specified political offices.",
-        "Verified report tracked directly from official coverage on Court Dismisses Suit Challenging Tunji-Ojo’s NYSC Certi."
+        "The move is aimed at strengthening cooperation among agencies responsible for overseeing virtual asset activities and addressing concerns about overlapping regulatory requirements for operators.",
+        "Verified report tracked directly from official coverage on Tinubu Adds EFCC, Police, NIA To Virtual Assets Council."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/15/court-dismisses-suit-challenging-tunji-ojos-nysc-certificate-eligibility/",
+      "source_url": "https://www.channelstv.com/2026/12/15/tinubu-adds-efcc-police-nia-to-virtual-assets-council/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/9436d1dec94f.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/88c98ecf961a.jpg"
     },
     {
-      "id": "420e3598d9ed",
-      "title": "Venezuela’s Interim President Pardons 1,200 Persons",
-      "summary": "About 300 of those pardoned were in custody, while others were subject to \"precautionary measures or alternative arrangements for serving their sentence,\" Rodriguez said in a speech broadcast on state television.",
+      "id": "35d2cef3d4de",
+      "title": "Why It Is Difficult To Name And Shame Terror Sponsors In Nigeria – Enenche",
+      "summary": "The former Defence spokesman said sponsors of terrorism should not only be named and shamed but also sanctioned and made to pay for their crimes against Nigeria and society.",
       "bullets": [
-        "About 300 of those pardoned were in custody, while others were subject to \"precautionary measures or alternative arrangements for serving their sentence,\" Rodriguez said in a speech broadcast on state television.",
-        "Verified report tracked directly from official coverage on Venezuela’s Interim President Pardons 1,200 Persons."
+        "The former Defence spokesman said sponsors of terrorism should not only be named and shamed but also sanctioned and made to pay for their crimes against Nigeria and society.",
+        "Verified report tracked directly from official coverage on Why It Is Difficult To Name And Shame Terror Sponsors I."
       ],
-      "numbers": [
-        "1,200",
-        "300"
-      ],
+      "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/15/venezuelas-interim-president-pardons-1200-persons/",
+      "source_url": "https://www.channelstv.com/2026/12/15/why-it-is-difficult-to-name-and-shame-terror-sponsors-in-nigeria-enenche/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/420e3598d9ed.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/35d2cef3d4de.jpg"
     },
     {
-      "id": "41b1c1faf5ea",
-      "title": "Alleged $35m Diversion: Timipre Sylva Denies Being Defendant, Questions EFCC’s Wanted Declaration",
-      "summary": "Timipre Sylva is expected to appear before the Westminster Magistrates’ Court in London on Tuesday following reports of his arrest.",
+      "id": "7d262b93e791",
+      "title": "Okorocha To Challenge Appeal Court Ruling Reinstating Uzodimma At Supreme Court",
+      "summary": "Okorocha said he would consult with his lawyers with a view to appealing the matter at the Supreme Court, which would have the final say.",
       "bullets": [
-        "Timipre Sylva is expected to appear before the Westminster Magistrates’ Court in London on Tuesday following reports of his arrest.",
-        "Verified report tracked directly from official coverage on Alleged $35m Diversion: Timipre Sylva Denies Being Defe."
+        "Okorocha said he would consult with his lawyers with a view to appealing the matter at the Supreme Court, which would have the final say.",
+        "Verified report tracked directly from official coverage on Okorocha To Challenge Appeal Court Ruling Reinstating U."
       ],
-      "numbers": [
-        "$35"
-      ],
+      "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/15/35m-ncdmb-case-sylva-denies-being-defendant-questions-efccs-wanted-declaration/",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/41b1c1faf5ea.jpg"
-    },
-    {
-      "id": "7bee20d7ea6d",
-      "title": "BREAKING: Appeal court reinstates Uzodimma as senatorial candidate",
-      "summary": "The Court of Appeal reinstated Mr Uzodimma as the APC’s candidate for the Imo West Senatorial District in the 2027 elections and overturned the Federal High Court’s recognition of former governor, Mr Okorocha.",
-      "bullets": [
-        "The Court of Appeal reinstated Mr Uzodimma as the APC’s candidate for the Imo West Senatorial District in the 2027 elections and overturned the Federal High Court’s recognition of former governor, Mr Okorocha.",
-        "Verified report tracked directly from official coverage on BREAKING: Appeal court reinstates Uzodimma as senatoria."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/932625-breaking-appeal-court-reinstates-uzodimma-as-senatorial-candidate.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/7bee20d7ea6d.jpg"
-    },
-    {
-      "id": "74bffa70c01d",
-      "title": "INEC removes 4m invalid voters, total now 100m voters",
-      "summary": "The commission had earlier announced that Nigeria had 103,428,715 registered voters following the conclusion of the three phases of the Continuous Voter Registration exercise conducted between August 2025 and July 2026.",
-      "bullets": [
-        "The commission had earlier announced that Nigeria had 103,428,715 registered voters following the conclusion of the three phases of the Continuous Voter Registration exercise conducted between August 2025 and July 2026.",
-        "Verified report tracked directly from official coverage on INEC removes 4m invalid voters, total now 100m voters."
-      ],
-      "numbers": [
-        "100",
-        "103,428,715",
-        "2025",
-        "2026"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932621-inec-removes-4m-invalid-voters-total-now-100m-voters.html",
+      "source_url": "https://www.channelstv.com/2026/12/15/okorocha-to-challenge-appeal-court-ruling-reinstating-uzodimma-at-supreme-court/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/74bffa70c01d.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/7d262b93e791.jpg"
     },
     {
-      "id": "633d20d31f7c",
-      "title": "2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary",
-      "summary": "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days.",
+      "id": "8a33a76ec34e",
+      "title": "Tinubu Tasks NNPC Board On New Deal To Revive Warri, Port Harcourt Refineries",
+      "summary": "The President described the signing of a Collaboration Agreement between NNPC Limited and the Sanjiang–New Future Consortium as a major step towards restoring the state-owned refineries to sustainable and commercially viable operations.",
       "bullets": [
-        "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days.",
-        "Verified report tracked directly from official coverage on 2027: NDC crisis deepens as aspirants vow to challenge ."
+        "The President described the signing of a Collaboration Agreement between NNPC Limited and the Sanjiang–New Future Consortium as a major step towards restoring the state-owned refineries to sustainable and commercially viable operations.",
+        "Verified report tracked directly from official coverage on Tinubu Tasks NNPC Board On New Deal To Revive Warri, Po."
       ],
-      "numbers": [
-        "2027",
-        "12",
-        "14"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html",
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/15/tinubu-tasks-nnpc-board-on-new-deal-to-revive-warri-port-harcourt-refineries/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/633d20d31f7c.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/8a33a76ec34e.jpg"
     },
     {
-      "id": "25a008d1561c",
-      "title": "Women’s evolving role in the Lake Chad Basin’s illicit economies",
-      "summary": "The growing involvement of women in drug trafficking for bandits and terrorists demands a closer look at their motivations.",
+      "id": "5f00c108e7c5",
+      "title": "NBA sets up committee to ensure effective justice system",
+      "summary": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges.",
       "bullets": [
-        "The growing involvement of women in drug trafficking for bandits and terrorists demands a closer look at their motivations.",
-        "Verified report tracked directly from official coverage on Women’s evolving role in the Lake Chad Basin’s illicit ."
+        "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges.",
+        "Verified report tracked directly from official coverage on NBA sets up committee to ensure effective justice syste."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/932615-womens-evolving-role-in-the-lake-chad-basins-illicit-economies.html",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/25a008d1561c.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/5f00c108e7c5.jpg"
     },
     {
-      "id": "6dc6f36021e4",
-      "title": "How Nigeria is preparing to sustain its FATF grey-list exit ahead of 2027 assessment – NFIU",
-      "summary": "Ms Bakari, NFIU's CEO, explained that private-sector participation was essential to maintaining the progress Nigeria had made in tackling financial crimes.",
+      "id": "5b84984a38f5",
+      "title": "Philip Asiodu dies at 92, Tinubu mourns",
+      "summary": "The president described Mr Asiodu as an accomplished public servant, diplomat, and patriot whose distinguished career and contributions to Nigeria's economic development.",
       "bullets": [
-        "Ms Bakari, NFIU's CEO, explained that private-sector participation was essential to maintaining the progress Nigeria had made in tackling financial crimes.",
-        "Verified report tracked directly from official coverage on How Nigeria is preparing to sustain its FATF grey-list ."
+        "The president described Mr Asiodu as an accomplished public servant, diplomat, and patriot whose distinguished career and contributions to Nigeria's economic development.",
+        "Verified report tracked directly from official coverage on Philip Asiodu dies at 92, Tinubu mourns."
+      ],
+      "numbers": [
+        "92"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/932482-philip-asiodu-dies-at-92-tinubu-mourns.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/5b84984a38f5.jpg"
+    },
+    {
+      "id": "f835039a4ef8",
+      "title": "Why Nigeria sustained OPEC quota for seven months – NUPENG",
+      "summary": "Nigeria’s crude oil and condensate production rose by 1.72 per cent to 1.716 million barrels per day (mbpd) in November 2026, from 1.687 mbpd recorded in October",
+      "bullets": [
+        "Nigeria’s crude oil and condensate production rose by 1.72 per cent to 1.716 million barrels per day (mbpd) in November 2026, from 1.687 mbpd recorded in October",
+        "Verified report tracked directly from official coverage on Why Nigeria sustained OPEC quota for seven months – NUP."
+      ],
+      "numbers": [
+        "1.72",
+        "1.716 million",
+        "2026",
+        "1.687"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/932788-why-nigeria-sustained-opec-quota-for-seven-months-nupeng.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/f835039a4ef8.jpg"
+    },
+    {
+      "id": "649c48d5375a",
+      "title": "I meant no disrespect for Emir – Awoniyi clarifies stance on Ilorin property",
+      "summary": "The Super Eagles striker says his proposed youth football and education project was inspired by his childhood in Ilorin, as he seeks an amicable resolution to the land dispute",
+      "bullets": [
+        "The Super Eagles striker says his proposed youth football and education project was inspired by his childhood in Ilorin, as he seeks an amicable resolution to the land dispute",
+        "Verified report tracked directly from official coverage on I meant no disrespect for Emir – Awoniyi clarifies stan."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932792-i-meant-no-disrespect-for-emir-awoniyi-clarifies-stance-on-ilorin-property.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/649c48d5375a.jpg"
+    },
+    {
+      "id": "ce90cc96bddb",
+      "title": "NEITI Report: 16 oil firms shun Senate panel’s unremitted revenue probe",
+      "summary": "The committee warned that companies that failed to honour the invitation could be compelled to appear before it through the legislative powers vested in the National Assembly",
+      "bullets": [
+        "The committee warned that companies that failed to honour the invitation could be compelled to appear before it through the legislative powers vested in the National Assembly",
+        "Verified report tracked directly from official coverage on NEITI Report: 16 oil firms shun Senate panel’s unremitt."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/932790-neiti-report-16-oil-firms-shun-senate-panels-unremitted-revenue-probe.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/ce90cc96bddb.jpg"
+    },
+    {
+      "id": "44c741a9c587",
+      "title": "NDC unveils crowdfunding campaign for Obi, Kwankwaso, others",
+      "summary": "The NDC has launched a crowdfunding campaign to fund Peter Obi, Rabiu Kwankwaso and other candidates for 2027, promising transparency over all donations. Read More: https://punchng.com/ndc-unveils-crowdfunding-campaign-for-obi-kwankwaso-others/",
+      "bullets": [
+        "The NDC has launched a crowdfunding campaign to fund Peter Obi, Rabiu Kwankwaso and other candidates for 2027, promising transparency over all donations.",
+        "Read More: https://punchng.com/ndc-unveils-crowdfunding-campaign-for-obi-kwankwaso-others/"
       ],
       "numbers": [
         "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/932611-how-nigeria-is-preparing-to-sustain-its-fatf-grey-list-exit-ahead-of-2027-assessment-nfiu.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/6dc6f36021e4.jpg"
-    },
-    {
-      "id": "48da6244e454",
-      "title": "Tinubu hails Nigerian martial arts fighters for winning three African titles",
-      "summary": "President Tinubu congratulates Raphael Uchegbu, Patrick Ocheme and David Samuel on winning all three titles at the 2026 PFL Africa Finals in Kigali, Rwanda Read More: https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/",
-      "bullets": [
-        "President Tinubu congratulates Raphael Uchegbu, Patrick Ocheme and David Samuel on winning all three titles at the 2026 PFL Africa Finals in Kigali, Rwanda Read More: https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/",
-        "Verified report tracked directly from official coverage on Tinubu hails Nigerian martial arts fighters for winning."
-      ],
-      "numbers": [
-        "2026"
       ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/tinubu-hails-nigerian-martial-arts-fighters-for-winning-three-african-titles/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/ndc-unveils-crowdfunding-campaign-for-obi-kwankwaso-others/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-15T13:06:20.546089+00:00",
-      "image": "images/48da6244e454.jpg"
+      "published_at": "2026-12-16T06:50:56.349032+00:00",
+      "image": "images/44c741a9c587.jpg"
     }
   ]
 }
