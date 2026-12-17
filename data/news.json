@@ -1,8 +1,107 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-17T03:47:05.956334+00:00",
-  "count": 40,
+  "updated_at": "2026-12-17T10:40:45.550853+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "f446c6c1971f",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+      "bullets": [
+        "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+        "Verified report tracked directly from official coverage on Haiti: Over 30,000 displaced in two weeks as violence g."
+      ],
+      "numbers": [
+        "30,000",
+        "30",
+        "300"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/f446c6c1971f.jpg"
+    },
+    {
+      "id": "d46e502a4daf",
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+      "bullets": [
+        "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+        "Verified report tracked directly from official coverage on Four Nepalese peacekeepers killed after Israeli militar."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/d46e502a4daf.jpg"
+    },
+    {
+      "id": "d91032f980d1",
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+      "bullets": [
+        "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+        "Verified report tracked directly from official coverage on UN rights chief urges enforceable global rules as AI ag."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/d91032f980d1.jpg"
+    },
+    {
+      "id": "7216bf2ecef4",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "bullets": [
+        "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+        "Verified report tracked directly from official coverage on From AI to global conflicts, Guterres reflects on a ‘de."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "region": "West Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/7216bf2ecef4.jpg"
+    },
+    {
+      "id": "54caccd86e89",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+      "bullets": [
+        "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements.",
+        "The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/54caccd86e89.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +120,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +143,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +166,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +187,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +208,52 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "0b0fd99e699e",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "17",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/0b0fd99e699e.jpg"
+    },
+    {
+      "id": "32d2695393a1",
+      "title": "Terra’s Parting Shot",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "bullets": [
+        "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+        "Verified report tracked directly from official coverage on Terra’s Parting Shot."
+      ],
+      "numbers": [
+        "27"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/32d2695393a1.jpg"
     },
     {
       "id": "1dafd4c7b0db",
@@ -132,7 +275,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/1dafd4c7b0db.jpg"
     },
     {
@@ -151,7 +294,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/cb121da40e62.jpg"
     },
     {
@@ -170,51 +313,67 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/0216e0df0595.jpg"
     },
     {
-      "id": "76b4e44f0bd8",
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view [&#8230;]",
+      "id": "0d8f4760344d",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
       "bullets": [
-        "NASA’s OSIRIS-APEX imaged Earth on Sept.",
-        "23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface."
-      ],
-      "numbers": [
-        "23",
-        "2025",
-        "160",
-        "2,100"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/76b4e44f0bd8.jpg"
-    },
-    {
-      "id": "9329dbbe0a9b",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
-      "bullets": [
-        "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
-        "Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth."
+        "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+        "Verified report tracked directly from official coverage on Trump vetoes Epstein files bill minutes before deadline."
       ],
       "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/0d8f4760344d.jpg"
+    },
+    {
+      "id": "09bc05e7c297",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "bullets": [
+        "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+        "Verified report tracked directly from official coverage on Trump remark that Ukraine doesn't want peace deal 'nons."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/09bc05e7c297.jpg"
+    },
+    {
+      "id": "4b6676b49fff",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "bullets": [
+        "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+        "Verified report tracked directly from official coverage on India and EU sign 'mother of all deals' as Trump reshap."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/9329dbbe0a9b.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/4b6676b49fff.jpg"
     },
     {
       "id": "3bdc1e44289b",
@@ -230,94 +389,50 @@
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/3bdc1e44289b.jpg"
     },
     {
-      "id": "d91686dadf66",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "id": "6c217980b516",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
       "bullets": [
-        "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-        "Verified report tracked directly from official coverage on US envoys Kushner and Witkoff attend largest Ukraine-Ru."
-      ],
-      "numbers": [
-        "2,000"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/d91686dadf66.jpg"
-    },
-    {
-      "id": "deb56d62a97b",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "bullets": [
-        "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-        "Verified report tracked directly from official coverage on Blair was keen to build relationship with Putin, new fi."
-      ],
-      "numbers": [
-        "1999"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/deb56d62a97b.jpg"
-    },
-    {
-      "id": "47223af4b23c",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "bullets": [
-        "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-        "Verified report tracked directly from official coverage on US Supreme Court to review E Jean Carroll judgement aga."
-      ],
-      "numbers": [
-        "2024",
-        "$83",
-        "£66"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/47223af4b23c.jpg"
-    },
-    {
-      "id": "1918119cbe43",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "bullets": [
-        "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-        "Verified report tracked directly from official coverage on France's National Rally criticised over plan to attend ."
+        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+        "Verified report tracked directly from official coverage on Nvidia boss Huang admitted more sexual encounters with ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/1918119cbe43.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/6c217980b516.jpg"
+    },
+    {
+      "id": "8e8450833f3d",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "bullets": [
+        "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+        "Verified report tracked directly from official coverage on South Africa criticises Nigeria and Kenya over silence ."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/8e8450833f3d.jpg"
     },
     {
       "id": "882366c4752d",
@@ -335,8 +450,46 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/882366c4752d.jpg"
+    },
+    {
+      "id": "25756d396342",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "bullets": [
+        "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+        "Verified report tracked directly from official coverage on Nigeria hit by nationwide blackout after power grid col."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/25756d396342.jpg"
+    },
+    {
+      "id": "4635c475830f",
+      "title": "US plans to end deportation protections for Sudanese nationals",
+      "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
+      "bullets": [
+        "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
+        "Verified report tracked directly from official coverage on US plans to end deportation protections for Sudanese na."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/4635c475830f.jpg"
     },
     {
       "id": "b0cd89c1108f",
@@ -356,391 +509,233 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
       "image": "images/b0cd89c1108f.jpg"
     },
     {
-      "id": "5dc09316ef7d",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "id": "511e74aa2feb",
+      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
       "bullets": [
-        "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-        "Verified report tracked directly from official coverage on Five dead after eating anthrax-infected hippo meat in K."
+        "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
+        "Verified report tracked directly from official coverage on Gaza girl, 8, finally got a bionic hand. Israel seized ."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/5dc09316ef7d.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/511e74aa2feb.jpg"
     },
     {
-      "id": "a9def8b42a8f",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "id": "132423aeb453",
+      "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+      "summary": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
       "bullets": [
-        "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-        "Verified report tracked directly from official coverage on Ballet helps children in Nairobi's biggest slum leap to."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/a9def8b42a8f.jpg"
-    },
-    {
-      "id": "a54ef0c9d701",
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-      "bullets": [
-        "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-        "Verified report tracked directly from official coverage on 'Injustice' and safety behind Senegal's Afcon final wal."
+        "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
+        "Verified report tracked directly from official coverage on Filipino senator casts decisive vote in Sara Duterte im."
       ],
       "numbers": [
-        "2025"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/a54ef0c9d701.jpg"
-    },
-    {
-      "id": "f4fc4044e59e",
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
-      "bullets": [
-        "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
-        "Verified report tracked directly from official coverage on India and EU sign trade deal covering 2 billion people."
-      ],
-      "numbers": [
-        "2 billion"
+        "2028"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/f4fc4044e59e.jpg"
-    },
-    {
-      "id": "45590dc90401",
-      "title": "BBC to be funded by all UK households under reduced TV licence fee",
-      "summary": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
-      "bullets": [
-        "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
-        "Verified report tracked directly from official coverage on BBC to be funded by all UK households under reduced TV ."
-      ],
-      "numbers": [
-        "150",
-        "$192",
-        "180",
-        "$230"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/45590dc90401.jpg"
-    },
-    {
-      "id": "ac58995b6d7a",
-      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-      "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-      "bullets": [
-        "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-        "Verified report tracked directly from official coverage on Venezuelan shot by ICE sentenced to time served, faces ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/ac58995b6d7a.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/132423aeb453.jpg"
     },
     {
-      "id": "08a8827e90f3",
-      "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
-      "summary": "Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.",
+      "id": "3b1365365cea",
+      "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
       "bullets": [
-        "Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.",
-        "Verified report tracked directly from official coverage on France’s top court rejects Marine Le Pen’s graft case c."
+        "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
+        "Verified report tracked directly from official coverage on Yemeni forces, Houthis clash in Taiz; missiles downed o."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/3b1365365cea.jpg"
+    },
+    {
+      "id": "f7907771f410",
+      "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+      "summary": "US lawmakers are scrutinising Lutnick&#039;s role in Nvidia chip export controls amid concerns over national security risks.",
+      "bullets": [
+        "US lawmakers are scrutinising Lutnick&#039;s role in Nvidia chip export controls amid concerns over national security risks.",
+        "Verified report tracked directly from official coverage on Why is US Commerce Secretary Lutnick testifying on AI c."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/08a8827e90f3.jpg"
-    },
-    {
-      "id": "90bee65c9f32",
-      "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
-      "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-      "bullets": [
-        "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-        "Verified report tracked directly from official coverage on Far-right Tommy Robinson avoids jail for harassing jour."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/90bee65c9f32.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/f7907771f410.jpg"
     },
     {
-      "id": "d079d777490b",
-      "title": "Kwara Road Accident Claims Nine Lives",
-      "summary": "The state fire service said two drivers had allegedly engaged in an argument before parking their vehicles on the highway, leaving only a narrow passage for other motorists before the accident occurred.",
+      "id": "7f7e467ad7bb",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
       "bullets": [
-        "The state fire service said two drivers had allegedly engaged in an argument before parking their vehicles on the highway, leaving only a narrow passage for other motorists before the accident occurred.",
-        "Verified report tracked directly from official coverage on Kwara Road Accident Claims Nine Lives."
+        "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+        "Verified report tracked directly from official coverage on Strike on UN peacekeepers: Why are Israeli troops in Sy."
+      ],
+      "numbers": [
+        "1974"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/7f7e467ad7bb.jpg"
+    },
+    {
+      "id": "06db88e13d75",
+      "title": "Imo Govt Disowns Okorocha’s Expulsion From APC, Says Action Is Invalid",
+      "summary": "The state government said it did not recognise the action, insisting that it failed to comply with the disciplinary procedures prescribed by the APC Constitution.",
+      "bullets": [
+        "The state government said it did not recognise the action, insisting that it failed to comply with the disciplinary procedures prescribed by the APC Constitution.",
+        "Verified report tracked directly from official coverage on Imo Govt Disowns Okorocha’s Expulsion From APC, Says Ac."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/kwara-road-accident-claims-nine-lives/",
+      "source_url": "https://www.channelstv.com/2026/12/17/imo-govt-disowns-okorochas-expulsion-from-apc-says-action-is-invalid/",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/d079d777490b.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/06db88e13d75.jpg"
     },
     {
-      "id": "3ccbe356be2b",
-      "title": "2027: Shettima Launches APC Crowdfunding Application For Presidential Campaign",
-      "summary": "Kashim Shettima attributed President Bola Tinubu’s expanding political dynasty, broad coalition-building, and longevity to his adherence to pure democratic principles, inclusivity, and strategic bridge-building across Nigeria.",
+      "id": "3355b3dd1f93",
+      "title": "Zelensky Meets EU Chiefs After Saying Trump Is ‘Taking Russia’s Side’",
+      "summary": "Zelensky replied \"peace\" when asked by reporters what he wished for 2027.",
       "bullets": [
-        "Kashim Shettima attributed President Bola Tinubu’s expanding political dynasty, broad coalition-building, and longevity to his adherence to pure democratic principles, inclusivity, and strategic bridge-building across Nigeria.",
-        "Verified report tracked directly from official coverage on 2027: Shettima Launches APC Crowdfunding Application Fo."
+        "Zelensky replied \"peace\" when asked by reporters what he wished for 2027.",
+        "Verified report tracked directly from official coverage on Zelensky Meets EU Chiefs After Saying Trump Is ‘Taking ."
       ],
       "numbers": [
         "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/2027-shettima-launches-apc-crowdfunding-application-for-presidential-campaign/",
-      "region": "Nigeria",
+      "source_url": "https://www.channelstv.com/2026/12/17/zelensky-meets-eu-chiefs-after-saying-trump-is-taking-russias-side/",
+      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/3ccbe356be2b.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/3355b3dd1f93.jpg"
     },
     {
-      "id": "a6a6fc14748c",
-      "title": "[VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Rent Collectors With National Assets — Agbon",
-      "summary": "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
+      "id": "9b655f4c4e37",
+      "title": "Trump’s G20 Show Went Off-Script On Ukraine",
+      "summary": "The divisions were underscored by the fact that the so-called Doral Declaration contained not a single mention of the Ukraine war.",
       "bullets": [
-        "The NNPCL on Tuesday confirmed a 49 per cent ownership stake in the Warri and Port Harcourt refineries under a new technical equity partnership with a Chinese investor.",
-        "Verified report tracked directly from official coverage on [VIDEO] NNPCL-Chinese Refinery Deal: We Shouldn’t Be Re."
+        "The divisions were underscored by the fact that the so-called Doral Declaration contained not a single mention of the Ukraine war.",
+        "Verified report tracked directly from official coverage on Trump’s G20 Show Went Off-Script On Ukraine."
       ],
       "numbers": [
-        "49"
+        "20"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/video-nnpcl-chinese-refinery-deal-we-shouldnt-be-rent-collectors-with-national-assets-agbon/",
-      "region": "Nigeria",
+      "source_url": "https://www.channelstv.com/2026/12/17/trumps-g20-show-went-off-script-on-ukraine/",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/a6a6fc14748c.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/9b655f4c4e37.jpg"
     },
     {
-      "id": "e00fe79a0d2a",
-      "title": "Alleged Cyberbullying: Court Grants DSS’ Request, Forecloses Sowore’s Defence",
-      "summary": "The DSS had sought an order foreclosing Omoyele Sowore's defence on the ground that he had exceeded the five adjournments he was entitled to in a criminal trial by nine.",
+      "id": "2e45c9c2ee05",
+      "title": "NNPC Refinery Deal: Nigeria Still Has Significant Say Despite 49% Stake, Says PETROAN",
+      "summary": "PETROAN President Billy Gillis-Harry argued that Nigeria's remaining stake was substantial enough to ensure its voice was heard on major decisions concerning the facilities.",
       "bullets": [
-        "The DSS had sought an order foreclosing Omoyele Sowore's defence on the ground that he had exceeded the five adjournments he was entitled to in a criminal trial by nine.",
-        "Verified report tracked directly from official coverage on Alleged Cyberbullying: Court Grants DSS’ Request, Forec."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/alleged-cyberbullying-court-grants-dss-request-forecloses-sowores-defence/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/e00fe79a0d2a.jpg"
-    },
-    {
-      "id": "3fac3c9a71e4",
-      "title": "National Grid Collapses Again As Power Generation Drops",
-      "summary": "Data obtained from the NISO grid data portal showed that several distribution companies received zero load allocation as of 8:48 p.m on Wednesday.",
-      "bullets": [
-        "Data obtained from the NISO grid data portal showed that several distribution companies received zero load allocation as of 8:48 p.m on Wednesday.",
-        "Verified report tracked directly from official coverage on National Grid Collapses Again As Power Generation Drops."
+        "PETROAN President Billy Gillis-Harry argued that Nigeria's remaining stake was substantial enough to ensure its voice was heard on major decisions concerning the facilities.",
+        "Verified report tracked directly from official coverage on NNPC Refinery Deal: Nigeria Still Has Significant Say D."
       ],
       "numbers": [
-        "48"
+        "49%"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/16/national-grid-collapses-again-as-power-generation-drops/",
+      "source_url": "https://www.channelstv.com/2026/12/17/nnpc-refinery-deal-nigeria-still-has-significant-say-despite-49-stake-says-petroan/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/3fac3c9a71e4.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/2e45c9c2ee05.jpg"
     },
     {
-      "id": "4fbd2ae4112a",
-      "title": "Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case",
-      "summary": "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June.",
+      "id": "68f52cccad27",
+      "title": "Google To Pay $1b Penalty, Let Schools Turn Off AI Search Features",
+      "summary": "The tech giant said in a blog post that schools and parents around the world would be able to choose \"in the coming months\" the version of search they want to turn on for children.",
       "bullets": [
-        "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June.",
-        "Verified report tracked directly from official coverage on Appeal court dismisses Osun APC-elected LG chairmen’s t."
+        "The tech giant said in a blog post that schools and parents around the world would be able to choose \"in the coming months\" the version of search they want to turn on for children.",
+        "Verified report tracked directly from official coverage on Google To Pay $1b Penalty, Let Schools Turn Off AI Sear."
       ],
       "numbers": [
-        "22",
-        "2025"
+        "$1"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933041-appeal-court-dismisses-osun-apc-elected-lg-chairmens-tenure-dispute-case.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/4fbd2ae4112a.jpg"
-    },
-    {
-      "id": "104af6789555",
-      "title": "Iran’s foreign minister visits three African countries, seeks closer ties",
-      "summary": "The junta-led states are attractive diplomatic partners for Tehran because of their strained relations with Western powers.",
-      "bullets": [
-        "The junta-led states are attractive diplomatic partners for Tehran because of their strained relations with Western powers.",
-        "Verified report tracked directly from official coverage on Iran’s foreign minister visits three African countries,."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/foreign/933031-irans-foreign-minister-visits-three-african-countries-seeks-closer-ties.html",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/104af6789555.jpg"
-    },
-    {
-      "id": "75280c0ac41f",
-      "title": "Lagos begins construction of one-million-gallon water scheme for Island residents",
-      "summary": "The Lagos Water Corporation (LWC), which is executing the project, said it would improve water supply and reduce residents' reliance on expensive alternatives.",
-      "bullets": [
-        "The Lagos Water Corporation (LWC), which is executing the project, said it would improve water supply and reduce residents' reliance on expensive alternatives.",
-        "Verified report tracked directly from official coverage on Lagos begins construction of one-million-gallon water s."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/933022-lagos-begins-construction-of-one-million-gallon-water-scheme-for-island-residents.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/75280c0ac41f.jpg"
-    },
-    {
-      "id": "1eda08f30445",
-      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
-      "summary": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out.",
-      "bullets": [
-        "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out.",
-        "Verified report tracked directly from official coverage on Court gives lawyers five days to argue fate of Jimmy Od."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/1eda08f30445.jpg"
-    },
-    {
-      "id": "410d43bf0530",
-      "title": "PREMIUM TIMES’ Journalists, partners nominated for Fetisov Global Journalism Awards",
-      "summary": "PREMIUM TIMES' Business, Energy and Economy Editor, Oladeinde Olawoyin, who led the investigation, and award-winning investigative reporter Folashade Ogunrinde were nominated in the ‘Excellence in Environmental Journalism’ category.",
-      "bullets": [
-        "PREMIUM TIMES' Business, Energy and Economy Editor, Oladeinde Olawoyin, who led the investigation, and award-winning investigative reporter Folashade Ogunrinde were nominated in the ‘Excellence in Environmental Journalism’ category.",
-        "Verified report tracked directly from official coverage on PREMIUM TIMES’ Journalists, partners nominated for Feti."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933015-premium-times-journalists-partners-nominated-for-fetisov-global-journalism-awards.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/410d43bf0530.jpg"
-    },
-    {
-      "id": "a5fd6d8f0bb6",
-      "title": "NISO confirms national grid collapse, begins restoration",
-      "summary": "NISO confirms the national grid collapse after 838.8MW was lost from the Delta and Okpai complexes, and says restoration has begun from Osogbo. Read More: https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/",
-      "bullets": [
-        "NISO confirms the national grid collapse after 838.8MW was lost from the Delta and Okpai complexes, and says restoration has begun from Osogbo.",
-        "Read More: https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/"
-      ],
-      "numbers": [
-        "838.8"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/17/google-to-pay-1b-penalty-let-schools-turn-off-ai-search-features/",
       "region": "Nigeria",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T03:47:05.956334+00:00",
-      "image": "images/a5fd6d8f0bb6.jpg"
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/68f52cccad27.jpg"
+    },
+    {
+      "id": "5227ae8d8c5e",
+      "title": "Oscars 2027: After seven years, five entries, Nigeria still awaits international feature shortlist",
+      "summary": "Dear Ajayi failed to advance, but Lagos-set Clarissa, directed by Nigerian twin brothers Arie and Chuko Esiri, made the Casting shortlist.",
+      "bullets": [
+        "Dear Ajayi failed to advance, but Lagos-set Clarissa, directed by Nigerian twin brothers Arie and Chuko Esiri, made the Casting shortlist.",
+        "Verified report tracked directly from official coverage on Oscars 2027: After seven years, five entries, Nigeria s."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/entertainment/movies/933102-oscars-2027-after-seven-years-five-entries-nigeria-still-awaits-international-feature-shortlist.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T10:40:45.550853+00:00",
+      "image": "images/5227ae8d8c5e.jpg"
     }
   ]
 }
