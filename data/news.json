@@ -1,107 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-16T23:37:32.430756+00:00",
-  "count": 45,
+  "updated_at": "2026-12-17T03:47:05.956334+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "f446c6c1971f",
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
-      "bullets": [
-        "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
-        "Verified report tracked directly from official coverage on Haiti: Over 30,000 displaced in two weeks as violence g."
-      ],
-      "numbers": [
-        "30,000",
-        "30",
-        "300"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/f446c6c1971f.jpg"
-    },
-    {
-      "id": "d46e502a4daf",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-      "bullets": [
-        "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-        "Verified report tracked directly from official coverage on Four Nepalese peacekeepers killed after Israeli militar."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/d46e502a4daf.jpg"
-    },
-    {
-      "id": "d91032f980d1",
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-      "bullets": [
-        "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-        "Verified report tracked directly from official coverage on UN rights chief urges enforceable global rules as AI ag."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/d91032f980d1.jpg"
-    },
-    {
-      "id": "7216bf2ecef4",
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-      "bullets": [
-        "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-        "Verified report tracked directly from official coverage on From AI to global conflicts, Guterres reflects on a ‘de."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "region": "West Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/7216bf2ecef4.jpg"
-    },
-    {
-      "id": "54caccd86e89",
-      "title": "Security Council LIVE: How do we make peace last?",
-      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-      "bullets": [
-        "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements.",
-        "The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/54caccd86e89.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -120,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -143,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -166,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -187,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -208,8 +109,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "1dafd4c7b0db",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+      "bullets": [
+        "Written by Margaret Deahn, Ph.D.",
+        "candidate at Purdue University Dec."
+      ],
+      "numbers": [
+        "2026",
+        "2024",
+        "2020"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/1dafd4c7b0db.jpg"
     },
     {
       "id": "cb121da40e62",
@@ -227,7 +151,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/cb121da40e62.jpg"
     },
     {
@@ -246,7 +170,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/0216e0df0595.jpg"
     },
     {
@@ -270,7 +194,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/76b4e44f0bd8.jpg"
     },
     {
@@ -289,29 +213,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/9329dbbe0a9b.jpg"
-    },
-    {
-      "id": "bebb5513a73b",
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping [&#8230;]",
-      "bullets": [
-        "What does a highly specialized plumber for rockets look like?",
-        "He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/bebb5513a73b.jpg"
     },
     {
       "id": "3bdc1e44289b",
@@ -327,9 +230,9 @@
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/3bdc1e44289b.jpg"
     },
     {
@@ -350,8 +253,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/d91686dadf66.jpg"
+    },
+    {
+      "id": "deb56d62a97b",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "bullets": [
+        "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+        "Verified report tracked directly from official coverage on Blair was keen to build relationship with Putin, new fi."
+      ],
+      "numbers": [
+        "1999"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/deb56d62a97b.jpg"
     },
     {
       "id": "47223af4b23c",
@@ -371,9 +295,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/47223af4b23c.jpg"
     },
     {
@@ -392,27 +316,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/1918119cbe43.jpg"
     },
     {
-      "id": "06e2b9ef95e5",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "id": "882366c4752d",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
       "bullets": [
-        "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-        "Verified report tracked directly from official coverage on US immigration agent charged in Alex Pretti's death con."
+        "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+        "Verified report tracked directly from official coverage on Young Africans hired to play video games for Chinese pl."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/06e2b9ef95e5.jpg"
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/882366c4752d.jpg"
     },
     {
       "id": "b0cd89c1108f",
@@ -432,7 +356,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/b0cd89c1108f.jpg"
     },
     {
@@ -451,7 +375,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/5dc09316ef7d.jpg"
     },
     {
@@ -470,7 +394,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/a9def8b42a8f.jpg"
     },
     {
@@ -491,130 +415,112 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/a54ef0c9d701.jpg"
     },
     {
-      "id": "292b761d8622",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "id": "f4fc4044e59e",
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
       "bullets": [
-        "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-        "Verified report tracked directly from official coverage on Kagame hits back at EU over sanctions on Rwanda's new m."
+        "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+        "Verified report tracked directly from official coverage on India and EU sign trade deal covering 2 billion people."
       ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
+      "numbers": [
+        "2 billion"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/f4fc4044e59e.jpg"
+    },
+    {
+      "id": "45590dc90401",
+      "title": "BBC to be funded by all UK households under reduced TV licence fee",
+      "summary": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+      "bullets": [
+        "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+        "Verified report tracked directly from official coverage on BBC to be funded by all UK households under reduced TV ."
+      ],
+      "numbers": [
+        "150",
+        "$192",
+        "180",
+        "$230"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/292b761d8622.jpg"
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/45590dc90401.jpg"
     },
     {
-      "id": "98e5a58d3bc0",
-      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
+      "id": "ac58995b6d7a",
+      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+      "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
       "bullets": [
-        "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
-        "Verified report tracked directly from official coverage on US to end temporary legal status for Sudan despite huma."
+        "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+        "Verified report tracked directly from official coverage on Venezuelan shot by ICE sentenced to time served, faces ."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/ac58995b6d7a.jpg"
+    },
+    {
+      "id": "08a8827e90f3",
+      "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+      "summary": "Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.",
+      "bullets": [
+        "Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.",
+        "Verified report tracked directly from official coverage on France’s top court rejects Marine Le Pen’s graft case c."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/98e5a58d3bc0.jpg"
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/08a8827e90f3.jpg"
     },
     {
-      "id": "47f1565a82a5",
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "id": "90bee65c9f32",
+      "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
+      "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
       "bullets": [
-        "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-        "Verified report tracked directly from official coverage on Rubbish fills Beirut streets amid Hezbollah protesters’."
+        "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
+        "Verified report tracked directly from official coverage on Far-right Tommy Robinson avoids jail for harassing jour."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/47f1565a82a5.jpg"
-    },
-    {
-      "id": "e8bd105508d0",
-      "title": "Google agrees to $1bn settlement over AI use in schools",
-      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
-      "bullets": [
-        "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
-        "Verified report tracked directly from official coverage on Google agrees to $1bn settlement over AI use in schools."
-      ],
-      "numbers": [
-        "$1"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/e8bd105508d0.jpg"
-    },
-    {
-      "id": "817974ec1741",
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-      "bullets": [
-        "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-        "Verified report tracked directly from official coverage on Pentagon approves first conscientious objector discharg."
-      ],
-      "numbers": [
-        "200"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/817974ec1741.jpg"
-    },
-    {
-      "id": "44a8d6d8362d",
-      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-      "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-      "bullets": [
-        "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-        "Verified report tracked directly from official coverage on US Supreme Court to review DOJ push to shield Trump fro."
-      ],
-      "numbers": [
-        "$83.3"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
-      "image": "images/44a8d6d8362d.jpg"
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/90bee65c9f32.jpg"
     },
     {
       "id": "d079d777490b",
@@ -632,7 +538,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/d079d777490b.jpg"
     },
     {
@@ -653,7 +559,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/3ccbe356be2b.jpg"
     },
     {
@@ -674,7 +580,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/a6a6fc14748c.jpg"
     },
     {
@@ -693,7 +599,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/e00fe79a0d2a.jpg"
     },
     {
@@ -714,7 +620,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/3fac3c9a71e4.jpg"
     },
     {
@@ -736,8 +642,105 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-16T23:37:32.430756+00:00",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
       "image": "images/4fbd2ae4112a.jpg"
+    },
+    {
+      "id": "104af6789555",
+      "title": "Iran’s foreign minister visits three African countries, seeks closer ties",
+      "summary": "The junta-led states are attractive diplomatic partners for Tehran because of their strained relations with Western powers.",
+      "bullets": [
+        "The junta-led states are attractive diplomatic partners for Tehran because of their strained relations with Western powers.",
+        "Verified report tracked directly from official coverage on Iran’s foreign minister visits three African countries,."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/foreign/933031-irans-foreign-minister-visits-three-african-countries-seeks-closer-ties.html",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/104af6789555.jpg"
+    },
+    {
+      "id": "75280c0ac41f",
+      "title": "Lagos begins construction of one-million-gallon water scheme for Island residents",
+      "summary": "The Lagos Water Corporation (LWC), which is executing the project, said it would improve water supply and reduce residents' reliance on expensive alternatives.",
+      "bullets": [
+        "The Lagos Water Corporation (LWC), which is executing the project, said it would improve water supply and reduce residents' reliance on expensive alternatives.",
+        "Verified report tracked directly from official coverage on Lagos begins construction of one-million-gallon water s."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/933022-lagos-begins-construction-of-one-million-gallon-water-scheme-for-island-residents.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/75280c0ac41f.jpg"
+    },
+    {
+      "id": "1eda08f30445",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "summary": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out.",
+      "bullets": [
+        "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out.",
+        "Verified report tracked directly from official coverage on Court gives lawyers five days to argue fate of Jimmy Od."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/1eda08f30445.jpg"
+    },
+    {
+      "id": "410d43bf0530",
+      "title": "PREMIUM TIMES’ Journalists, partners nominated for Fetisov Global Journalism Awards",
+      "summary": "PREMIUM TIMES' Business, Energy and Economy Editor, Oladeinde Olawoyin, who led the investigation, and award-winning investigative reporter Folashade Ogunrinde were nominated in the ‘Excellence in Environmental Journalism’ category.",
+      "bullets": [
+        "PREMIUM TIMES' Business, Energy and Economy Editor, Oladeinde Olawoyin, who led the investigation, and award-winning investigative reporter Folashade Ogunrinde were nominated in the ‘Excellence in Environmental Journalism’ category.",
+        "Verified report tracked directly from official coverage on PREMIUM TIMES’ Journalists, partners nominated for Feti."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/933015-premium-times-journalists-partners-nominated-for-fetisov-global-journalism-awards.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/410d43bf0530.jpg"
+    },
+    {
+      "id": "a5fd6d8f0bb6",
+      "title": "NISO confirms national grid collapse, begins restoration",
+      "summary": "NISO confirms the national grid collapse after 838.8MW was lost from the Delta and Okpai complexes, and says restoration has begun from Osogbo. Read More: https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/",
+      "bullets": [
+        "NISO confirms the national grid collapse after 838.8MW was lost from the Delta and Okpai complexes, and says restoration has begun from Osogbo.",
+        "Read More: https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/"
+      ],
+      "numbers": [
+        "838.8"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/niso-confirms-national-grid-collapse-begins-restoration/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T03:47:05.956334+00:00",
+      "image": "images/a5fd6d8f0bb6.jpg"
     }
   ]
 }
