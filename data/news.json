@@ -1,18 +1,62 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-17T16:59:48.106856+00:00",
+  "updated_at": "2026-12-17T20:58:52.192982+00:00",
   "count": 45,
   "stories": [
     {
+      "id": "947c50a12a3d",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow...",
+      "bullets": [
+        "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan.",
+        "But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle."
+      ],
+      "numbers": [
+        "4,500",
+        "1948"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "region": "Middle East & Asia",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/947c50a12a3d.jpg"
+    },
+    {
+      "id": "822cd691d861",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "bullets": [
+        "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+        "Verified report tracked directly from official coverage on South Sudan: UN peacekeeping chief presses for aid acce."
+      ],
+      "numbers": [
+        "$1.9 billion",
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/822cd691d861.jpg"
+    },
+    {
       "id": "e9a684ef6d9e",
       "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
       "bullets": [
-        "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.",
+        "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone.",
         "Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank."
       ],
       "numbers": [
-        "10",
+        "11",
         "1974"
       ],
       "source": "UN News",
@@ -22,7 +66,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/e9a684ef6d9e.jpg"
     },
     {
@@ -41,7 +85,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/dfdc8e2c5c04.jpg"
     },
     {
@@ -64,46 +108,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/f446c6c1971f.jpg"
-    },
-    {
-      "id": "d46e502a4daf",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-      "bullets": [
-        "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-        "Verified report tracked directly from official coverage on Four Nepalese peacekeepers killed after Israeli militar."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/d46e502a4daf.jpg"
-    },
-    {
-      "id": "d91032f980d1",
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-      "bullets": [
-        "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-        "Verified report tracked directly from official coverage on UN rights chief urges enforceable global rules as AI ag."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/d91032f980d1.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -123,7 +129,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -146,7 +152,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -169,7 +175,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -190,7 +196,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -211,8 +217,53 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "fa90d275da04",
+      "title": "Northern Coalsack Nebula",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;]",
+      "bullets": [
+        "This new image from the NASA/ESA Hubble Space Telescope, released Dec.",
+        "15, 2026, features a rarely seen site of star formation."
+      ],
+      "numbers": [
+        "15",
+        "2026",
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/fa90d275da04.jpg"
+    },
+    {
+      "id": "1d59eba21aae",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. [&#8230;]",
+      "bullets": [
+        "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.",
+        "The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/1d59eba21aae.jpg"
     },
     {
       "id": "0b0fd99e699e",
@@ -234,7 +285,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/0b0fd99e699e.jpg"
     },
     {
@@ -255,7 +306,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/32d2695393a1.jpg"
     },
     {
@@ -278,46 +329,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/1dafd4c7b0db.jpg"
-    },
-    {
-      "id": "cb121da40e62",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-      "bullets": [
-        "Quick Summary: Click here for Roman’s FIRST IMAGES!!",
-        "Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/cb121da40e62.jpg"
-    },
-    {
-      "id": "0216e0df0595",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-      "bullets": [
-        "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
-        "BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "region": "Africa",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/0216e0df0595.jpg"
     },
     {
       "id": "9b1e029df48d",
@@ -337,7 +350,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/9b1e029df48d.jpg"
     },
     {
@@ -358,8 +371,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/f80132215bca.jpg"
+    },
+    {
+      "id": "b1e89084123d",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "bullets": [
+        "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "Verified report tracked directly from official coverage on Lutnick faces calls to quit as he rejects blame for Nvi."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/b1e89084123d.jpg"
     },
     {
       "id": "21396938fbb9",
@@ -379,29 +411,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/21396938fbb9.jpg"
-    },
-    {
-      "id": "5b7d61023d63",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "bullets": [
-        "The social media platform said it strongly disagreed with the decision and would be appealing.",
-        "Verified report tracked directly from official coverage on TikTok fined €1.9bn and told to stop 'addictive feature."
-      ],
-      "numbers": [
-        "€1.9"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/5b7d61023d63.jpg"
     },
     {
       "id": "dd4a522c3128",
@@ -419,9 +430,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/dd4a522c3128.jpg"
     },
     {
@@ -442,7 +453,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/8e8450833f3d.jpg"
     },
     {
@@ -461,16 +472,16 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/882366c4752d.jpg"
     },
     {
-      "id": "25756d396342",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "id": "1c1d1b40fe98",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "bullets": [
-        "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-        "Verified report tracked directly from official coverage on Nigeria hit by nationwide blackout after power grid col."
+        "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+        "Verified report tracked directly from official coverage on Nigeria hit by nationwide blackouts after power grid co."
       ],
       "numbers": [],
       "source": "BBC Africa",
@@ -480,16 +491,16 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/25756d396342.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/1c1d1b40fe98.jpg"
     },
     {
-      "id": "1193e50fa555",
-      "title": "First ever climate loss and damage funds handed to five countries",
+      "id": "acd7b39b0e0d",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "bullets": [
         "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-        "Verified report tracked directly from official coverage on First ever climate loss and damage funds handed to five."
+        "Verified report tracked directly from official coverage on Five countries first to receive cash from UN loss and d."
       ],
       "numbers": [
         "119"
@@ -501,8 +512,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/1193e50fa555.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/acd7b39b0e0d.jpg"
     },
     {
       "id": "36d471670bdd",
@@ -520,110 +531,147 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/36d471670bdd.jpg"
     },
     {
-      "id": "38315e0bff4b",
-      "title": "Landslide in Peru’s Andean region kills at least 13",
-      "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+      "id": "b066ee159788",
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "summary": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
       "bullets": [
-        "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-        "Verified report tracked directly from official coverage on Landslide in Peru’s Andean region kills at least 13."
+        "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+        "Verified report tracked directly from official coverage on US ‘most likely’ broke war laws hiding troops in Gulf h."
       ],
       "numbers": [
-        "13",
-        "194"
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/38315e0bff4b.jpg"
-    },
-    {
-      "id": "8a59a795077e",
-      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-      "bullets": [
-        "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-        "Verified report tracked directly from official coverage on Jerusalem Daily: Floodwaters reach Gaza field hospital."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/8a59a795077e.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/b066ee159788.jpg"
     },
     {
-      "id": "65c2faa6fd96",
-      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-      "summary": "US Democratic lawmakers condemned President Trump&#039;s veto of the Epstein Files Transparency Act vowed to override it.",
+      "id": "ff5f5ea403ad",
+      "title": "India and the EU sign landmark free trade agreement",
+      "summary": "Deal will eventually affect billions of dollars in goods.",
       "bullets": [
-        "US Democratic lawmakers condemned President Trump&#039;s veto of the Epstein Files Transparency Act vowed to override it.",
-        "Verified report tracked directly from official coverage on Democrats vow to override Trump’s veto of Epstein files."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/65c2faa6fd96.jpg"
-    },
-    {
-      "id": "22cd80f1789e",
-      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-      "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-      "bullets": [
-        "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-        "Verified report tracked directly from official coverage on Former Kosovo prime minister slaps lawmaker in parliame."
+        "Deal will eventually affect billions of dollars in goods.",
+        "Verified report tracked directly from official coverage on India and the EU sign landmark free trade agreement."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/22cd80f1789e.jpg"
-    },
-    {
-      "id": "2f16809c3d7d",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "summary": "Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-      "bullets": [
-        "Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-        "Verified report tracked directly from official coverage on What could Iran’s ‘new phase’ for the Strait of Hormuz ."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/2f16809c3d7d.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/ff5f5ea403ad.jpg"
+    },
+    {
+      "id": "cada00a764e4",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "summary": "The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.",
+      "bullets": [
+        "The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.",
+        "Verified report tracked directly from official coverage on Congress overrides Trump’s Epstein files veto: What hap."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/cada00a764e4.jpg"
+    },
+    {
+      "id": "66455f51d3e5",
+      "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+      "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+      "bullets": [
+        "Dune draws heavily on Islamic history and Middle Eastern culture.",
+        "But does the sci-fi franchise challenge colonialism?"
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/66455f51d3e5.jpg"
+    },
+    {
+      "id": "fd3480f87f49",
+      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+      "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+      "bullets": [
+        "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+        "Verified report tracked directly from official coverage on ‘You’re hurting your country’: Lutnick grilled over Nvi."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/fd3480f87f49.jpg"
+    },
+    {
+      "id": "027fdafa0fc3",
+      "title": "US Congress Overrides Trump’s Epstein Veto",
+      "summary": "It comes as a huge blow to Trump's authority and underscores his status for the remaining two years of his presidency following the huge Democratic victory in the US midterm elections.",
+      "bullets": [
+        "It comes as a huge blow to Trump's authority and underscores his status for the remaining two years of his presidency following the huge Democratic victory in the US midterm elections.",
+        "Verified report tracked directly from official coverage on US Congress Overrides Trump’s Epstein Veto."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/17/us-congress-overrides-trumps-epstein-veto/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/027fdafa0fc3.jpg"
+    },
+    {
+      "id": "a8c7d4e604ad",
+      "title": "Alleged ₦21.2m Fraud: Court Adjourns Felix Duke’s Trial Till Feb 1",
+      "summary": "The defendant pleaded \"not guilty\" to the charges when they were read to him.",
+      "bullets": [
+        "The defendant pleaded \"not guilty\" to the charges when they were read to him.",
+        "Verified report tracked directly from official coverage on Alleged ₦21.2m Fraud: Court Adjourns Felix Duke’s Trial."
+      ],
+      "numbers": [
+        "₦21.2"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/17/alleged-%e2%82%a621-2m-fraud-court-adjourns-felix-dukes-trial-till-feb-1/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/a8c7d4e604ad.jpg"
     },
     {
       "id": "22db85e7690f",
@@ -643,27 +691,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/22db85e7690f.jpg"
     },
     {
-      "id": "27faf677ecd2",
-      "title": "[JUST IN] National Peace Committee, Amupitan, Representatives Of Political Parties Hold Closed-Door Meeting",
-      "summary": "‎The engagement is aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
+      "id": "e5e85c0f5bcb",
+      "title": "[UPDATED] National Peace Committee Warns Against Political Violence Ahead Of 2027 Elections",
+      "summary": "‎The engagement was aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
       "bullets": [
-        "‎The engagement is aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
-        "Verified report tracked directly from official coverage on [JUST IN] National Peace Committee, Amupitan, Represent."
+        "‎The engagement was aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
+        "Verified report tracked directly from official coverage on [UPDATED] National Peace Committee Warns Against Politi."
       ],
-      "numbers": [],
+      "numbers": [
+        "2027"
+      ],
       "source": "Channels TV",
       "source_url": "https://www.channelstv.com/2026/12/17/just-in-national-peace-committee-amupitan-representatives-of-political-parties-hold-closed-door-meeting/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/27faf677ecd2.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/e5e85c0f5bcb.jpg"
     },
     {
       "id": "bda76039f0b0",
@@ -683,72 +733,32 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
       "image": "images/bda76039f0b0.jpg"
     },
     {
-      "id": "77072899fcd4",
-      "title": "Profiling Ongoing For 12,998 Mahamid Arab Migrants – Yobe Govt",
-      "summary": "The Special Adviser to Governor Mai Mala Buni on Security, retired Brigadier General Dahiru Abdulsalam, said the Nigerian Immigration Service had deployed officials from Abuja to carry out the digital registration of the migrants.",
+      "id": "522ae6b7ff91",
+      "title": "NHIA resolves 3,878 complaints, refunds N14.2m to enrollees in 2025",
+      "summary": "He said the Authority also resolved 3,507 complaints in 2024, with appropriate enforcement measures taken against erring HMOs and healthcare facilities.",
       "bullets": [
-        "The Special Adviser to Governor Mai Mala Buni on Security, retired Brigadier General Dahiru Abdulsalam, said the Nigerian Immigration Service had deployed officials from Abuja to carry out the digital registration of the migrants.",
-        "Verified report tracked directly from official coverage on Profiling Ongoing For 12,998 Mahamid Arab Migrants – Yo."
+        "He said the Authority also resolved 3,507 complaints in 2024, with appropriate enforcement measures taken against erring HMOs and healthcare facilities.",
+        "Verified report tracked directly from official coverage on NHIA resolves 3,878 complaints, refunds N14.2m to enrol."
       ],
       "numbers": [
-        "12,998"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/17/profiling-ongoing-for-12998-mahamid-arab-migrants-yobe-govt/",
-      "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/77072899fcd4.jpg"
-    },
-    {
-      "id": "79653d68577c",
-      "title": "Middle Belt Forum Faults FG, Borno, Yobe Over Mahamid Arab Influx",
-      "summary": "The forum described the development as disturbing, particularly in view of allegations by the Nigerien government that members of the Mahamid community have links to terrorist groups.",
-      "bullets": [
-        "The forum described the development as disturbing, particularly in view of allegations by the Nigerien government that members of the Mahamid community have links to terrorist groups.",
-        "Verified report tracked directly from official coverage on Middle Belt Forum Faults FG, Borno, Yobe Over Mahamid A."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/17/middle-belt-forum-faults-fg-borno-yobe-over-mahamid-arab-influx/",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/79653d68577c.jpg"
-    },
-    {
-      "id": "6007f75e2a91",
-      "title": "Abiodun mobilises Nigerians for Tinubu-Shettima 2027 reelection as VP unveils crowdfunding App",
-      "summary": "According to the governor, Nigerians could contribute amounts ranging from ₦1,000, ₦5,000 and ₦10,000 to ₦100,000 and above, depending on their financial capacity.",
-      "bullets": [
-        "According to the governor, Nigerians could contribute amounts ranging from ₦1,000, ₦5,000 and ₦10,000 to ₦100,000 and above, depending on their financial capacity.",
-        "Verified report tracked directly from official coverage on Abiodun mobilises Nigerians for Tinubu-Shettima 2027 re."
-      ],
-      "numbers": [
-        "2027",
-        "₦1,000",
-        "₦5,000",
-        "₦10,000"
+        "3,878",
+        "14.2",
+        "2025",
+        "3,507"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/933199-abiodun-mobilises-nigerians-for-tinubu-shettima-2027-reelection-as-vp-unveils-crowdfunding-app.html",
+      "source_url": "https://www.premiumtimesng.com/health/health-news/933263-nhia-resolves-3878-complaints-refunds-n14-2m-to-enrollees-in-2025.html",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T16:59:48.106856+00:00",
-      "image": "images/6007f75e2a91.jpg"
+      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "image": "images/522ae6b7ff91.jpg"
     }
   ]
 }
