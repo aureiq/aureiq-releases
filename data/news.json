@@ -1,8 +1,112 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-18T12:09:33.894042+00:00",
-  "count": 40,
+  "updated_at": "2026-12-18T17:56:02.708361+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "b203fbf92f4d",
+      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+      "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+      "bullets": [
+        "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+        "Verified report tracked directly from official coverage on Afghanistan: ‘More and more children are going to die’ ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/b203fbf92f4d.jpg"
+    },
+    {
+      "id": "ac8d675fc794",
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+      "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+      "bullets": [
+        "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+        "Verified report tracked directly from official coverage on Anti-migrant sentiment growing worldwide: IOM chief."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/ac8d675fc794.jpg"
+    },
+    {
+      "id": "947c50a12a3d",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow...",
+      "bullets": [
+        "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan.",
+        "But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle."
+      ],
+      "numbers": [
+        "4,500",
+        "1948"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "region": "Middle East & Asia",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/947c50a12a3d.jpg"
+    },
+    {
+      "id": "822cd691d861",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "bullets": [
+        "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+        "Verified report tracked directly from official coverage on South Sudan: UN peacekeeping chief presses for aid acce."
+      ],
+      "numbers": [
+        "$1.9 billion",
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/822cd691d861.jpg"
+    },
+    {
+      "id": "e9a684ef6d9e",
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+      "bullets": [
+        "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone.",
+        "Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank."
+      ],
+      "numbers": [
+        "11",
+        "1974"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/e9a684ef6d9e.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +125,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +148,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +171,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +192,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,140 +213,173 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "fd760f26f736",
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
+      "id": "f72958179010",
+      "title": "Space Station Festivities",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec. 14, 2026. Image credit: NASA",
       "bullets": [
-        "Written by Alex Jones, Ph.D.",
-        "student at Imperial College London Dec."
+        "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec.",
+        "Verified report tracked directly from official coverage on Space Station Festivities."
       ],
       "numbers": [
-        "18",
-        "2026",
-        "2021"
+        "14",
+        "2026"
       ],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "source_url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/f72958179010.jpg"
+    },
+    {
+      "id": "50e5a67d29c5",
+      "title": "EIC: Earth Science Technology Office",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+      "bullets": [
+        "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.",
+        "Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/50e5a67d29c5.jpg"
+    },
+    {
+      "id": "b28fff6c303b",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]",
+      "bullets": [
+        "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]",
+        "Verified report tracked directly from official coverage on NASA Announces New Awards for 11 Innovative Aerospace C."
+      ],
+      "numbers": [
+        "11",
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/b28fff6c303b.jpg"
+    },
+    {
+      "id": "7206251da3cb",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]",
+      "bullets": [
+        "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
+        "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/7206251da3cb.jpg"
+    },
+    {
+      "id": "26c12c5ed7d9",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]",
+      "bullets": [
+        "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.",
+        "On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/26c12c5ed7d9.jpg"
+    },
+    {
+      "id": "8d6a656a0bfb",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "bullets": [
+        "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "Verified report tracked directly from official coverage on Ukraine strikes Russian bridge to Crimea, Russia says."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/8d6a656a0bfb.jpg"
+    },
+    {
+      "id": "d389b8e506e9",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "bullets": [
+        "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+        "Verified report tracked directly from official coverage on Justin Timberlake tells documentary he was abused as a ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/d389b8e506e9.jpg"
+    },
+    {
+      "id": "52de2086c0f5",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "bullets": [
+        "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "Verified report tracked directly from official coverage on German states back commission to assess possible ban on."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/fd760f26f736.jpg"
-    },
-    {
-      "id": "adcb30205713",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "18",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/adcb30205713.jpg"
-    },
-    {
-      "id": "4c73ffce3412",
-      "title": "A Gold View of the Blue Planet",
-      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "bullets": [
-        "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-        "Verified report tracked directly from official coverage on A Gold View of the Blue Planet."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/4c73ffce3412.jpg"
-    },
-    {
-      "id": "8e9b7288092d",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, [&#8230;]",
-      "bullets": [
-        "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m.",
-        "21, live from the agency’s Johnson Space Center in Houston."
-      ],
-      "numbers": [
-        "10",
-        "30",
-        "21",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/8e9b7288092d.jpg"
-    },
-    {
-      "id": "e83753b18df0",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-      "bullets": [
-        "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec.",
-        "11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter."
-      ],
-      "numbers": [
-        "5097",
-        "5103",
-        "11",
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/e83753b18df0.jpg"
-    },
-    {
-      "id": "dc9809542ce4",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "bullets": [
-        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-        "Verified report tracked directly from official coverage on Trump says he has 'nothing to hide' after Congress over."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/dc9809542ce4.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/52de2086c0f5.jpg"
     },
     {
       "id": "6e719bbaa538",
@@ -262,65 +399,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/6e719bbaa538.jpg"
     },
     {
-      "id": "a2fff603c4ef",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "id": "9697c6635971",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "bullets": [
-        "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-        "Verified report tracked directly from official coverage on Ukraine strikes Russian bridge to Crimea, Moscow-instal."
+        "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+        "Verified report tracked directly from official coverage on Elizabeth Holmes seeks to overturn fraud conviction say."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/a2fff603c4ef.jpg"
-    },
-    {
-      "id": "b4e07b8ddbee",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "bullets": [
-        "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-        "Verified report tracked directly from official coverage on Luigi Mangione faces up to life in prison at Friday sen."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/b4e07b8ddbee.jpg"
-    },
-    {
-      "id": "39ef7da908ef",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "bullets": [
-        "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-        "Verified report tracked directly from official coverage on We have never seen this many cyber-attacks. This is why."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/39ef7da908ef.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/9697c6635971.jpg"
     },
     {
       "id": "72a78afb6766",
@@ -338,8 +437,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/72a78afb6766.jpg"
+    },
+    {
+      "id": "1f2f9fdb24fc",
+      "title": "Arrests after nearly six million Kenyan coins stolen in UK",
+      "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+      "bullets": [
+        "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+        "Verified report tracked directly from official coverage on Arrests after nearly six million Kenyan coins stolen in."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/1f2f9fdb24fc.jpg"
+    },
+    {
+      "id": "e98ffaa27afd",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "bullets": [
+        "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+        "Verified report tracked directly from official coverage on Eight people die as floods hit Tanzania's main city."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/e98ffaa27afd.jpg"
     },
     {
       "id": "d24b31afa3ed",
@@ -357,398 +494,247 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
       "image": "images/d24b31afa3ed.jpg"
     },
     {
-      "id": "8e8450833f3d",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "id": "b5467f6b5f6c",
+      "title": "Superb England take charge of first Test in SA",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
       "bullets": [
-        "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-        "Verified report tracked directly from official coverage on South Africa criticises Nigeria and Kenya over silence ."
-      ],
-      "numbers": [
-        "20"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/8e8450833f3d.jpg"
-    },
-    {
-      "id": "882366c4752d",
-      "title": "Young Africans hired to play video games for Chinese players",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "bullets": [
-        "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-        "Verified report tracked directly from official coverage on Young Africans hired to play video games for Chinese pl."
+        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "Verified report tracked directly from official coverage on Superb England take charge of first Test in SA."
       ],
       "numbers": [],
       "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
       "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/882366c4752d.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/b5467f6b5f6c.jpg"
     },
     {
-      "id": "acd7b39b0e0d",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "id": "7b8224240094",
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
       "bullets": [
-        "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-        "Verified report tracked directly from official coverage on Five countries first to receive cash from UN loss and d."
-      ],
-      "numbers": [
-        "119"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/acd7b39b0e0d.jpg"
-    },
-    {
-      "id": "9ad54fa1b8de",
-      "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-      "summary": "UN Secretary-General Antonio Guterres said he would carry the suffering of people the UN could not protect.",
-      "bullets": [
-        "UN Secretary-General Antonio Guterres said he would carry the suffering of people the UN could not protect.",
-        "Verified report tracked directly from official coverage on Guterres admits UN failed to protect people in Gaza, Uk."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/9ad54fa1b8de.jpg"
-    },
-    {
-      "id": "a2d40dee9ae6",
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "summary": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
-      "bullets": [
-        "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress.",
-        "Verified report tracked directly from official coverage on From Trump to Reagan, Nixon to Roosevelt: a history of ."
-      ],
-      "numbers": [
-        "112"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/a2d40dee9ae6.jpg"
-    },
-    {
-      "id": "19d8c57370c8",
-      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-      "summary": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
-      "bullets": [
-        "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
-        "Verified report tracked directly from official coverage on Iraqi PM to visit former Kataib Hezbollah stronghold Ju."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/19d8c57370c8.jpg"
-    },
-    {
-      "id": "9aa2efd0d5b9",
-      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-      "summary": "Thousands flock to Doha&#039;s Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
-      "bullets": [
-        "Thousands flock to Doha&#039;s Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
-        "Verified report tracked directly from official coverage on Photos: Qatar marks National Day with patriotic pride a."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/9aa2efd0d5b9.jpg"
-    },
-    {
-      "id": "aab9419442e3",
-      "title": "1-month-old baby dies from extreme cold in Gaza",
-      "summary": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
-      "bullets": [
-        "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
-        "Verified report tracked directly from official coverage on 1-month-old baby dies from extreme cold in Gaza."
+        "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+        "Verified report tracked directly from official coverage on Jerusalem Daily: Gaza baby dies from extreme cold."
       ],
       "numbers": [
         "33"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/aab9419442e3.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/7b8224240094.jpg"
     },
     {
-      "id": "e115a81a80c6",
-      "title": "Supreme Court Dismisses Appeal Challenging NDC’s Registration",
-      "summary": "In a split decision of three to two, the apex court upheld a preliminary objection by the NDC, which argued that the appeal filed by Emmanuel Uzowuru, representing the PMP, was incompetent.",
+      "id": "7dc85fae70f8",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
       "bullets": [
-        "In a split decision of three to two, the apex court upheld a preliminary objection by the NDC, which argued that the appeal filed by Emmanuel Uzowuru, representing the PMP, was incompetent.",
-        "Verified report tracked directly from official coverage on Supreme Court Dismisses Appeal Challenging NDC’s Regist."
+        "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+        "Verified report tracked directly from official coverage on Belgian forgery investigators seize thousands of artwor."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/supreme-court-dismisses-appeal-challenging-ndcs-registration/",
-      "region": "Nigeria",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/e115a81a80c6.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/7dc85fae70f8.jpg"
     },
     {
-      "id": "df37c63df1d2",
-      "title": "Female Genital Cutting Shows Signs Of Resurgence In Kenya",
-      "summary": "Global efforts to combat the practice have been hit by a collapse in donor funding, according to NGOs, especially since the Trump administration shut its overseas aid agency USAID last year.",
+      "id": "95ef95d5011e",
+      "title": "Shootout in Glenville: Uncovered",
+      "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
       "bullets": [
-        "Global efforts to combat the practice have been hit by a collapse in donor funding, according to NGOs, especially since the Trump administration shut its overseas aid agency USAID last year.",
-        "Verified report tracked directly from official coverage on Female Genital Cutting Shows Signs Of Resurgence In Ken."
+        "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+        "Verified report tracked directly from official coverage on Shootout in Glenville: Uncovered."
+      ],
+      "numbers": [
+        "1968"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/95ef95d5011e.jpg"
+    },
+    {
+      "id": "d923b901a29f",
+      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "bullets": [
+        "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+        "Verified report tracked directly from official coverage on Israel returns Palestinian teenagers’ bodies after mont."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/female-genital-cutting-shows-signs-of-resurgence-in-kenya/",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/df37c63df1d2.jpg"
-    },
-    {
-      "id": "a59a6d8e55ed",
-      "title": "Appeal Court Declares Governor Aiyedatiwa Ineligible For Re-Election",
-      "summary": "The appellate court held that Sections 137(3) and 182(3) of the 1999 Constitution, as amended, foreclosed the governor from seeking re-election.",
-      "bullets": [
-        "The appellate court held that Sections 137(3) and 182(3) of the 1999 Constitution, as amended, foreclosed the governor from seeking re-election.",
-        "Verified report tracked directly from official coverage on Appeal Court Declares Governor Aiyedatiwa Ineligible Fo."
-      ],
-      "numbers": [
-        "137",
-        "182",
-        "1999"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/appeal-court-declares-governor-aiyedatiwa-ineligible-for-re-election/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/a59a6d8e55ed.jpg"
-    },
-    {
-      "id": "430f29ddf0a8",
-      "title": "EFCC Arrests Jide Omokore To Begin Seven-Year Jail Term For $1.6bn Oil Fraud",
-      "summary": "Omokore was among three defendants sentenced by the Court of Appeal on November 25, 2026, following the commission's successful appeal against an earlier judgment of the Federal High Court in Abuja.",
-      "bullets": [
-        "Omokore was among three defendants sentenced by the Court of Appeal on November 25, 2026, following the commission's successful appeal against an earlier judgment of the Federal High Court in Abuja.",
-        "Verified report tracked directly from official coverage on EFCC Arrests Jide Omokore To Begin Seven-Year Jail Term."
-      ],
-      "numbers": [
-        "$1.6",
-        "25",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/efcc-arrests-jide-omokore-to-begin-seven-year-jail-term-for-1-6bn-oil-fraud/",
-      "region": "Nigeria",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/430f29ddf0a8.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/d923b901a29f.jpg"
     },
     {
-      "id": "2e66484dd02d",
-      "title": "ADC Faults Ribadu’s 70% Security Success Claim, Demands Supporting Data",
-      "summary": "The ADC said the NSA’s assessment was detached from the realities confronting Nigerians, particularly communities recently affected by deadly attacks in Plateau State.",
+      "id": "a4322c86c647",
+      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
       "bullets": [
-        "The ADC said the NSA’s assessment was detached from the realities confronting Nigerians, particularly communities recently affected by deadly attacks in Plateau State.",
-        "Verified report tracked directly from official coverage on ADC Faults Ribadu’s 70% Security Success Claim, Demands."
+        "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+        "Verified report tracked directly from official coverage on UK mosques warned to stay vigilant after bomb threats: ."
       ],
-      "numbers": [
-        "70%"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/adc-faults-ribadus-70-security-success-claim-demands-supporting-data/",
-      "region": "Nigeria",
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/2e66484dd02d.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/a4322c86c647.jpg"
     },
     {
-      "id": "72aa0abf56be",
-      "title": "Buhari’s appointments were changed while he was president – Lai Mohammed",
-      "summary": "“For three or four years, I was forced to work with people I did not know. Yet, they would blame the president and the minister for the mix-up.",
+      "id": "add5b9a37154",
+      "title": "Ebonyi Assembly Lawmakers Pass Vote Of Confidence In Ije-Odunwa As Speaker",
+      "summary": "&#160; Members of the Ebonyi State House of Assembly have unanimously passed a vote of confidence in the Speaker, Moses Ije-Odunwa, reaffirming their collective backing [&#8230;]",
       "bullets": [
-        "“For three or four years, I was forced to work with people I did not know.",
-        "Yet, they would blame the president and the minister for the mix-up."
+        "&#160; Members of the Ebonyi State House of Assembly have unanimously passed a vote of confidence in the Speaker, Moses Ije-Odunwa, reaffirming their collective backing [&#8230;]",
+        "Verified report tracked directly from official coverage on Ebonyi Assembly Lawmakers Pass Vote Of Confidence In Ij."
       ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933350-buharis-appointments-were-changed-while-he-was-president-lai-mohammed.html",
+      "numbers": [
+        "160",
+        "8230"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/ebonyi-assembly-lawmakers-pass-vote-of-confidence-in-ije-odunwa-as-speaker/",
       "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/72aa0abf56be.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/add5b9a37154.jpg"
     },
     {
-      "id": "4b2cf6975e5e",
-      "title": "‘I’ll speak my truth in due time, embrace whatever comes afterwards’ – Pastor Bolaji’s accuser",
-      "summary": "“To live truly takes guts; it's either you find the courage to live truly…”",
+      "id": "5273647ed6d1",
+      "title": "Appeal Court Judgment: Aiyedatiwa Remains Focused, Undeterred, Says Ondo Govt",
+      "summary": "The government also urged those jubilating over the Court of Appeal judgment not to celebrate prematurely, as the final outcome had yet to be determined by the Supreme Court.",
       "bullets": [
-        "“To live truly takes guts; it's either you find the courage to live truly…”",
-        "Verified report tracked directly from official coverage on ‘I’ll speak my truth in due time, embrace whatever come."
+        "The government also urged those jubilating over the Court of Appeal judgment not to celebrate prematurely, as the final outcome had yet to be determined by the Supreme Court.",
+        "Verified report tracked directly from official coverage on Appeal Court Judgment: Aiyedatiwa Remains Focused, Unde."
       ],
       "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933346-ill-speak-my-truth-in-due-time-embrace-whatever-comes-afterwards-pastor-bolajis-accuser.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/appeal-court-judgment-aiyedatiwa-remains-focused-undeterred-says-ondo-govt/",
       "region": "Nigeria",
-      "category": "Alert",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/5273647ed6d1.jpg"
+    },
+    {
+      "id": "28013aa03b35",
+      "title": "UK PM Aims To Scrap House Of Lords In 10-year Plan For Britain",
+      "summary": "Burnham's Downing Street office said the move would lead to a \"fairer, stronger democracy\", since the current body is \"unelected and unaccountable\".",
+      "bullets": [
+        "Burnham's Downing Street office said the move would lead to a \"fairer, stronger democracy\", since the current body is \"unelected and unaccountable\".",
+        "Verified report tracked directly from official coverage on UK PM Aims To Scrap House Of Lords In 10-year Plan For ."
+      ],
+      "numbers": [
+        "10"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/uk-pm-aims-to-scrap-house-of-lords-in-10-year-plan-for-britain/",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/28013aa03b35.jpg"
+    },
+    {
+      "id": "4774a94052cf",
+      "title": "Fubara Pledges ₦100m For Welfare Of Rivers Legionnaires",
+      "summary": "He said the donation was in recognition of the sacrifices of former military personnel in defending the country's sovereignty and preserving national unity.",
+      "bullets": [
+        "He said the donation was in recognition of the sacrifices of former military personnel in defending the country's sovereignty and preserving national unity.",
+        "Verified report tracked directly from official coverage on Fubara Pledges ₦100m For Welfare Of Rivers Legionnaires."
+      ],
+      "numbers": [
+        "₦100"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/fubara-pledges-%e2%82%a6100m-for-welfare-of-rivers-legionnaires/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/4774a94052cf.jpg"
+    },
+    {
+      "id": "1d17791d026e",
+      "title": "Pochettino Eyes ‘Whole Package’ In January To Save Manchester United",
+      "summary": "United are only above bottom-place Crystal Palace on the Premier League table on goal difference and face the realistic prospect of slipping to the bottom for Christmas when they travel to Arsenal on Sunday.",
+      "bullets": [
+        "United are only above bottom-place Crystal Palace on the Premier League table on goal difference and face the realistic prospect of slipping to the bottom for Christmas when they travel to Arsenal on Sunday.",
+        "Verified report tracked directly from official coverage on Pochettino Eyes ‘Whole Package’ In January To Save Manc."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/pochettino-eyes-whole-package-in-january-to-save-manchester-united/",
+      "region": "Nigeria",
+      "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/4b2cf6975e5e.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/1d17791d026e.jpg"
     },
     {
-      "id": "df09b68e2ba2",
-      "title": "Tinubu’s Kano visit: Governor lists six projects for commissioning, BUK postpones exams",
-      "summary": "Kano State Governor Abba Yusuf has listed six major development projects to be commissioned by President Bola Tinubu during his visit to the state, according to the state government spokesperson, Sanusi Bature.",
+      "id": "4722743fc0d4",
+      "title": "Stakeholders seek curriculum reforms to revive indigenous languages",
+      "summary": "Ms Babalola said the decline also affects cultural practices embedded in names, praise poetry, proverbs, traditional greetings and family histories.",
       "bullets": [
-        "Kano State Governor Abba Yusuf has listed six major development projects to be commissioned by President Bola Tinubu during his visit to the state, according to the state government spokesperson, Sanusi Bature.",
-        "Verified report tracked directly from official coverage on Tinubu’s Kano visit: Governor lists six projects for co."
+        "Ms Babalola said the decline also affects cultural practices embedded in names, praise poetry, proverbs, traditional greetings and family histories.",
+        "Verified report tracked directly from official coverage on Stakeholders seek curriculum reforms to revive indigeno."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/nwest/933345-tinubus-kano-visit-governor-lists-six-projects-for-commissioning-buk-postpones-exams.html",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/933412-stakeholders-seek-curriculum-reforms-to-revive-indigenous-languages.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/df09b68e2ba2.jpg"
-    },
-    {
-      "id": "92dc298c4540",
-      "title": "How grassroots sports investment can tackle youth unemployment in Nigeria – Muideen Salami",
-      "summary": "Drawing on his years of experience living in the United States, Mr Salami advocated a structured community sports development model that connects young people to organised competitions, educational opportunities and professional careers",
-      "bullets": [
-        "Drawing on his years of experience living in the United States, Mr Salami advocated a structured community sports development model that connects young people to organised competitions, educational opportunities and professional careers",
-        "Verified report tracked directly from official coverage on How grassroots sports investment can tackle youth unemp."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/933339-how-grassroots-sports-investment-can-tackle-youth-unemployment-in-nigeria-muideen-salami.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/92dc298c4540.jpg"
-    },
-    {
-      "id": "93f60a18e44c",
-      "title": "InfraCredit announces leadership transition as pioneer MD/CEO completes 10-year tenure",
-      "summary": "InfraCredit-supported projects have contributed to over 100,000 direct and indirect jobs, including more than 1,600 permanent jobs for women, and improved infrastructure access for over 3,000 SMEs.",
-      "bullets": [
-        "InfraCredit-supported projects have contributed to over 100,000 direct and indirect jobs, including more than 1,600 permanent jobs for women, and improved infrastructure access for over 3,000 SMEs.",
-        "Verified report tracked directly from official coverage on InfraCredit announces leadership transition as pioneer ."
-      ],
-      "numbers": [
-        "10",
-        "100,000",
-        "1,600",
-        "3,000"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/933337-infracredit-announces-leadership-transition-as-pioneer-md-ceo-completes-10-year-tenure.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/93f60a18e44c.jpg"
-    },
-    {
-      "id": "fb7ddc6b1a70",
-      "title": "Ecobank mourns founding chairman, Asiodu",
-      "summary": "Ecobank Nigeria mourns founding chairman Chief Izoma Asiodu, who died on December 14, 2026, aged 92, praising his role in banking and nation-building. Read More: https://punchng.com/ecobank-mourns-founding-chairman-asiodu/",
-      "bullets": [
-        "Ecobank Nigeria mourns founding chairman Chief Izoma Asiodu, who died on December 14, 2026, aged 92, praising his role in banking and nation-building.",
-        "Read More: https://punchng.com/ecobank-mourns-founding-chairman-asiodu/"
-      ],
-      "numbers": [
-        "14",
-        "2026",
-        "92"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/ecobank-mourns-founding-chairman-asiodu/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T12:09:33.894042+00:00",
-      "image": "images/fb7ddc6b1a70.jpg"
+      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "image": "images/4722743fc0d4.jpg"
     }
   ]
 }
