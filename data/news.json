@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-17T20:58:52.192982+00:00",
-  "count": 45,
+  "updated_at": "2026-12-18T00:12:48.547772+00:00",
+  "count": 44,
   "stories": [
     {
       "id": "947c50a12a3d",
@@ -22,7 +22,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/947c50a12a3d.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/822cd691d861.jpg"
     },
     {
@@ -66,7 +66,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/e9a684ef6d9e.jpg"
     },
     {
@@ -85,7 +85,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/dfdc8e2c5c04.jpg"
     },
     {
@@ -108,7 +108,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/f446c6c1971f.jpg"
     },
     {
@@ -129,7 +129,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -152,7 +152,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -175,7 +175,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -196,7 +196,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -217,8 +217,56 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "8e9b7288092d",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, [&#8230;]",
+      "bullets": [
+        "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m.",
+        "21, live from the agency’s Johnson Space Center in Houston."
+      ],
+      "numbers": [
+        "10",
+        "30",
+        "21",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/8e9b7288092d.jpg"
+    },
+    {
+      "id": "e83753b18df0",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+      "bullets": [
+        "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec.",
+        "11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter."
+      ],
+      "numbers": [
+        "5097",
+        "5103",
+        "11",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/e83753b18df0.jpg"
     },
     {
       "id": "fa90d275da04",
@@ -241,7 +289,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/fa90d275da04.jpg"
     },
     {
@@ -262,7 +310,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/1d59eba21aae.jpg"
     },
     {
@@ -285,52 +333,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/0b0fd99e699e.jpg"
     },
     {
-      "id": "32d2695393a1",
-      "title": "Terra’s Parting Shot",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "id": "38d023e8094c",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "bullets": [
-        "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-        "Verified report tracked directly from official coverage on Terra’s Parting Shot."
+        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+        "Verified report tracked directly from official coverage on New Epstein files bill becomes law after US Congress ov."
       ],
-      "numbers": [
-        "27"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/32d2695393a1.jpg"
-    },
-    {
-      "id": "1dafd4c7b0db",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-      "bullets": [
-        "Written by Margaret Deahn, Ph.D.",
-        "candidate at Purdue University Dec."
-      ],
-      "numbers": [
-        "2026",
-        "2024",
-        "2020"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/1dafd4c7b0db.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/38d023e8094c.jpg"
     },
     {
       "id": "9b1e029df48d",
@@ -350,7 +373,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/9b1e029df48d.jpg"
     },
     {
@@ -371,69 +394,48 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/f80132215bca.jpg"
     },
     {
-      "id": "b1e89084123d",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "id": "acd7b39b0e0d",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "bullets": [
-        "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-        "Verified report tracked directly from official coverage on Lutnick faces calls to quit as he rejects blame for Nvi."
+        "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+        "Verified report tracked directly from official coverage on Five countries first to receive cash from UN loss and d."
+      ],
+      "numbers": [
+        "119"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/acd7b39b0e0d.jpg"
+    },
+    {
+      "id": "3ddb523600b5",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "bullets": [
+        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "Verified report tracked directly from official coverage on US commerce secretary rejects blame for Nvidia chips go."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/b1e89084123d.jpg"
-    },
-    {
-      "id": "21396938fbb9",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "bullets": [
-        "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-        "Verified report tracked directly from official coverage on Trump saying Ukraine doesn't want peace deal is 'nonsen."
-      ],
-      "numbers": [
-        "20"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/21396938fbb9.jpg"
-    },
-    {
-      "id": "dd4a522c3128",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "bullets": [
-        "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-        "Verified report tracked directly from official coverage on Sicily to offer €500 a month to stop young people leavi."
-      ],
-      "numbers": [
-        "€500"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/dd4a522c3128.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/3ddb523600b5.jpg"
     },
     {
       "id": "8e8450833f3d",
@@ -453,7 +455,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/8e8450833f3d.jpg"
     },
     {
@@ -472,7 +474,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/882366c4752d.jpg"
     },
     {
@@ -491,29 +493,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/1c1d1b40fe98.jpg"
-    },
-    {
-      "id": "acd7b39b0e0d",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "bullets": [
-        "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-        "Verified report tracked directly from official coverage on Five countries first to receive cash from UN loss and d."
-      ],
-      "numbers": [
-        "119"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/acd7b39b0e0d.jpg"
     },
     {
       "id": "36d471670bdd",
@@ -531,115 +512,122 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/36d471670bdd.jpg"
     },
     {
-      "id": "b066ee159788",
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "summary": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+      "id": "95c04c9b50b9",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
       "bullets": [
-        "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-        "Verified report tracked directly from official coverage on US ‘most likely’ broke war laws hiding troops in Gulf h."
+        "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+        "Verified report tracked directly from official coverage on Iran war live: Eight oil tankers hit in Hormuz in recor."
+      ],
+      "numbers": [
+        "24"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/95c04c9b50b9.jpg"
+    },
+    {
+      "id": "b65d9b4e94b0",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "bullets": [
+        "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+        "Verified report tracked directly from official coverage on New climate fund approves first tranche of $84m for fiv."
+      ],
+      "numbers": [
+        "$84",
+        "3 percent"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "region": "West Africa",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/b65d9b4e94b0.jpg"
+    },
+    {
+      "id": "7743ba2c2e3e",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
+      "bullets": [
+        "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
+        "Verified report tracked directly from official coverage on Canada’s Prime Minister Mark Carney urges preparedness ."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/b066ee159788.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/7743ba2c2e3e.jpg"
     },
     {
-      "id": "ff5f5ea403ad",
-      "title": "India and the EU sign landmark free trade agreement",
-      "summary": "Deal will eventually affect billions of dollars in goods.",
+      "id": "e4f332a19235",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
       "bullets": [
-        "Deal will eventually affect billions of dollars in goods.",
-        "Verified report tracked directly from official coverage on India and the EU sign landmark free trade agreement."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/ff5f5ea403ad.jpg"
-    },
-    {
-      "id": "cada00a764e4",
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "summary": "The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.",
-      "bullets": [
-        "The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.",
-        "Verified report tracked directly from official coverage on Congress overrides Trump’s Epstein files veto: What hap."
+        "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+        "Verified report tracked directly from official coverage on Tunisians march against Saied on Arab Spring’s 16th ann."
       ],
       "numbers": [
-        "039"
+        "16"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/cada00a764e4.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/e4f332a19235.jpg"
     },
     {
-      "id": "66455f51d3e5",
-      "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-      "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+      "id": "97fd3cb8096b",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
       "bullets": [
-        "Dune draws heavily on Islamic history and Middle Eastern culture.",
-        "But does the sci-fi franchise challenge colonialism?"
+        "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+        "Verified report tracked directly from official coverage on Al Jazeera film on Hind Rajab’s killing makes Oscars sh."
       ],
-      "numbers": [],
+      "numbers": [
+        "2024"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/66455f51d3e5.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/97fd3cb8096b.jpg"
     },
     {
-      "id": "fd3480f87f49",
-      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-      "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-      "bullets": [
-        "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-        "Verified report tracked directly from official coverage on ‘You’re hurting your country’: Lutnick grilled over Nvi."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/fd3480f87f49.jpg"
-    },
-    {
-      "id": "027fdafa0fc3",
-      "title": "US Congress Overrides Trump’s Epstein Veto",
+      "id": "5a495113c8fb",
+      "title": "US Congress Overrides Trump’s Veto On Bill For Release More Epstein Files",
       "summary": "It comes as a huge blow to Trump's authority and underscores his status for the remaining two years of his presidency following the huge Democratic victory in the US midterm elections.",
       "bullets": [
         "It comes as a huge blow to Trump's authority and underscores his status for the remaining two years of his presidency following the huge Democratic victory in the US midterm elections.",
-        "Verified report tracked directly from official coverage on US Congress Overrides Trump’s Epstein Veto."
+        "Verified report tracked directly from official coverage on US Congress Overrides Trump’s Veto On Bill For Release ."
       ],
       "numbers": [],
       "source": "Channels TV",
@@ -649,8 +637,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/027fdafa0fc3.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/5a495113c8fb.jpg"
     },
     {
       "id": "a8c7d4e604ad",
@@ -670,7 +658,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/a8c7d4e604ad.jpg"
     },
     {
@@ -691,16 +679,16 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/22db85e7690f.jpg"
     },
     {
-      "id": "e5e85c0f5bcb",
-      "title": "[UPDATED] National Peace Committee Warns Against Political Violence Ahead Of 2027 Elections",
-      "summary": "‎The engagement was aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
+      "id": "dcead0234f36",
+      "title": "National Peace Committee Warns Against Political Violence Ahead Of 2027 Elections",
+      "summary": "‎It called on security agencies to identify and investigate those responsible for violence and deal with them accordingly.",
       "bullets": [
-        "‎The engagement was aimed at strengthening commitments by political parties to ensure that the forthcoming elections are conducted in an atmosphere of peace and mutual respect.",
-        "Verified report tracked directly from official coverage on [UPDATED] National Peace Committee Warns Against Politi."
+        "‎It called on security agencies to identify and investigate those responsible for violence and deal with them accordingly.",
+        "Verified report tracked directly from official coverage on National Peace Committee Warns Against Political Violen."
       ],
       "numbers": [
         "2027"
@@ -712,8 +700,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/e5e85c0f5bcb.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/dcead0234f36.jpg"
     },
     {
       "id": "bda76039f0b0",
@@ -733,32 +721,48 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
       "image": "images/bda76039f0b0.jpg"
     },
     {
-      "id": "522ae6b7ff91",
-      "title": "NHIA resolves 3,878 complaints, refunds N14.2m to enrollees in 2025",
-      "summary": "He said the Authority also resolved 3,507 complaints in 2024, with appropriate enforcement measures taken against erring HMOs and healthcare facilities.",
+      "id": "7a8d8df7cc4b",
+      "title": "NCDMB introduces digital certificate downloads through NOGIC-JQS portal",
+      "summary": "The new feature on the Nigerian Oil and Gas Industry Content Joint Qualification System (NOGIC-JQS) portal, enables service companies to download their approved Nigerian Content certificates online.",
       "bullets": [
-        "He said the Authority also resolved 3,507 complaints in 2024, with appropriate enforcement measures taken against erring HMOs and healthcare facilities.",
-        "Verified report tracked directly from official coverage on NHIA resolves 3,878 complaints, refunds N14.2m to enrol."
+        "The new feature on the Nigerian Oil and Gas Industry Content Joint Qualification System (NOGIC-JQS) portal, enables service companies to download their approved Nigerian Content certificates online.",
+        "Verified report tracked directly from official coverage on NCDMB introduces digital certificate downloads through ."
       ],
-      "numbers": [
-        "3,878",
-        "14.2",
-        "2025",
-        "3,507"
-      ],
+      "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/933263-nhia-resolves-3878-complaints-refunds-n14-2m-to-enrollees-in-2025.html",
+      "source_url": "https://www.premiumtimesng.com/promoted/933271-ncdmb-introduces-digital-certificate-downloads-through-nogic-jqs-portal.html",
       "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-17T20:58:52.192982+00:00",
-      "image": "images/522ae6b7ff91.jpg"
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/7a8d8df7cc4b.jpg"
+    },
+    {
+      "id": "262e8303f9f6",
+      "title": "Is Barrow’s third term another African misadventure?, By Azu Ishiekwene",
+      "summary": "Is Barrow a good example? Partly. He deserves credit for ending dictatorship and opening the country to free speech. He loses marks for turning a promised short transition into a long stay, and for failing to deliver a constitution that would bind him and his successors&#8230; The best use of this third term would be [&#8230;]",
+      "bullets": [
+        "Is Barrow a good example?",
+        "He deserves credit for ending dictatorship and opening the country to free speech."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/933257-is-barrows-third-term-another-african-misadventure-by-azu-ishiekwene.html",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T00:12:48.547772+00:00",
+      "image": "images/262e8303f9f6.jpg"
     }
   ]
 }
