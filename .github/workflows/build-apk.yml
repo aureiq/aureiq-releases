@@ -1,0 +1,61 @@
+name: Build Quavra Beats APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Private Source Repo
+        uses: actions/checkout@v4
+        with:
+          repository: aureiq/quavra-beats-private-
+          token: ${{ secrets.RELEASE_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Initialize Capacitor & Generate Custom App Icon
+        run: |
+          mkdir -p www assets
+          cp index.html www/index.html
+          cp icon.png assets/icon.png
+          npm init -y
+          npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/assets
+          npx cap init "Quavra Beats" "com.quavra.beats" --web-dir www
+          npx cap add android
+          npx capacitor-assets generate --android
+
+      - name: Configure Permissions
+        run: |
+          MANIFEST="android/app/src/main/AndroidManifest.xml"
+          sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />\n    <application android:usesCleartextTraffic="true"|g' $MANIFEST
+
+      - name: Build APK
+        run: |
+          npx cap sync android
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+          mkdir -p ../release-out
+          cp app/build/outputs/apk/debug/app-debug.apk ../release-out/Quavra-Beats-v1.0.apk
+
+      - name: Publish APK to Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: quavra-beats-v1.0.${{ github.run_number }}
+          name: Quavra Beats v1.0.${{ github.run_number }}
+          body: |
+            Official Android APK for **Quavra Beats** — Free MIDI Packs, Stems & Tag-Free Instrumentals under Quavra Records.
+          files: release-out/Quavra-Beats-v1.0.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
