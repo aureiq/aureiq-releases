@@ -3,6 +3,9 @@ name: Build Quavra Beats APK
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-android-apk:
     runs-on: ubuntu-latest
@@ -58,4 +61,4 @@ jobs:
             Official Android APK for **Quavra Beats** — Free MIDI Packs, Stems & Tag-Free Instrumentals under Quavra Records.
           files: release-out/Quavra-Beats-v1.0.apk
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
