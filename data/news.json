@@ -1,112 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-18T17:56:02.708361+00:00",
-  "count": 45,
+  "updated_at": "2026-12-18T21:26:53.541565+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "b203fbf92f4d",
-      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-      "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-      "bullets": [
-        "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-        "Verified report tracked directly from official coverage on Afghanistan: ‘More and more children are going to die’ ."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/b203fbf92f4d.jpg"
-    },
-    {
-      "id": "ac8d675fc794",
-      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-      "bullets": [
-        "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-        "Verified report tracked directly from official coverage on Anti-migrant sentiment growing worldwide: IOM chief."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/ac8d675fc794.jpg"
-    },
-    {
-      "id": "947c50a12a3d",
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow...",
-      "bullets": [
-        "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan.",
-        "But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle."
-      ],
-      "numbers": [
-        "4,500",
-        "1948"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "region": "Middle East & Asia",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/947c50a12a3d.jpg"
-    },
-    {
-      "id": "822cd691d861",
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-      "bullets": [
-        "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-        "Verified report tracked directly from official coverage on South Sudan: UN peacekeeping chief presses for aid acce."
-      ],
-      "numbers": [
-        "$1.9 billion",
-        "2027"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/822cd691d861.jpg"
-    },
-    {
-      "id": "e9a684ef6d9e",
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
-      "bullets": [
-        "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone.",
-        "Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank."
-      ],
-      "numbers": [
-        "11",
-        "1974"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/e9a684ef6d9e.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -125,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -148,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -171,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -192,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -213,8 +109,51 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "00fac32ed732",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]",
+      "bullets": [
+        "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
+        "Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]"
+      ],
+      "numbers": [
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/00fac32ed732.jpg"
+    },
+    {
+      "id": "0ac13fac6620",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]",
+      "bullets": [
+        "researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+        "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/0ac13fac6620.jpg"
     },
     {
       "id": "f72958179010",
@@ -235,8 +174,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/f72958179010.jpg"
+    },
+    {
+      "id": "50ee5ba07278",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+      "bullets": [
+        "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
+        "The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/50ee5ba07278.jpg"
     },
     {
       "id": "50e5a67d29c5",
@@ -254,73 +212,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/50e5a67d29c5.jpg"
-    },
-    {
-      "id": "b28fff6c303b",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]",
-      "bullets": [
-        "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]",
-        "Verified report tracked directly from official coverage on NASA Announces New Awards for 11 Innovative Aerospace C."
-      ],
-      "numbers": [
-        "11",
-        "160",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/b28fff6c303b.jpg"
-    },
-    {
-      "id": "7206251da3cb",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]",
-      "bullets": [
-        "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
-        "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/7206251da3cb.jpg"
-    },
-    {
-      "id": "26c12c5ed7d9",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]",
-      "bullets": [
-        "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.",
-        "On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/26c12c5ed7d9.jpg"
     },
     {
       "id": "8d6a656a0bfb",
@@ -338,8 +231,70 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/8d6a656a0bfb.jpg"
+    },
+    {
+      "id": "bb9e42548b83",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "bullets": [
+        "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+        "Verified report tracked directly from official coverage on Chinese chef Liang Jie Cai, who was killed in subway at."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/bb9e42548b83.jpg"
+    },
+    {
+      "id": "2db743bb6576",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "bullets": [
+        "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+        "Verified report tracked directly from official coverage on Rihanna says her 'spirit just fell out of my body' duri."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/2db743bb6576.jpg"
+    },
+    {
+      "id": "1f5a88f02bc0",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "bullets": [
+        "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+        "Verified report tracked directly from official coverage on Chile firefighters and forestry workers get long jail t."
+      ],
+      "numbers": [
+        "20",
+        "38",
+        "138",
+        "2024"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/1f5a88f02bc0.jpg"
     },
     {
       "id": "d389b8e506e9",
@@ -357,69 +312,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/d389b8e506e9.jpg"
-    },
-    {
-      "id": "52de2086c0f5",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "bullets": [
-        "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-        "Verified report tracked directly from official coverage on German states back commission to assess possible ban on."
-      ],
-      "numbers": [
-        "16"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/52de2086c0f5.jpg"
-    },
-    {
-      "id": "6e719bbaa538",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "bullets": [
-        "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-        "Verified report tracked directly from official coverage on Extra counter-terror resources could not have prevented."
-      ],
-      "numbers": [
-        "15"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/6e719bbaa538.jpg"
-    },
-    {
-      "id": "9697c6635971",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "bullets": [
-        "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-        "Verified report tracked directly from official coverage on Elizabeth Holmes seeks to overturn fraud conviction say."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/9697c6635971.jpg"
     },
     {
       "id": "72a78afb6766",
@@ -437,7 +331,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/72a78afb6766.jpg"
     },
     {
@@ -456,7 +350,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
     },
     {
@@ -475,8 +369,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/e98ffaa27afd.jpg"
+    },
+    {
+      "id": "a9626794616d",
+      "title": "Fresh talks on future of Chagos Islands set for new year",
+      "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "bullets": [
+        "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+        "Verified report tracked directly from official coverage on Fresh talks on future of Chagos Islands set for new yea."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/a9626794616d.jpg"
     },
     {
       "id": "d24b31afa3ed",
@@ -494,247 +407,338 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
       "image": "images/d24b31afa3ed.jpg"
     },
     {
-      "id": "b5467f6b5f6c",
-      "title": "Superb England take charge of first Test in SA",
-      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "id": "08d35aaf93b6",
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "summary": "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
       "bullets": [
-        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-        "Verified report tracked directly from official coverage on Superb England take charge of first Test in SA."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/b5467f6b5f6c.jpg"
-    },
-    {
-      "id": "7b8224240094",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
-      "bullets": [
-        "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
-        "Verified report tracked directly from official coverage on Jerusalem Daily: Gaza baby dies from extreme cold."
+        "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
+        "Verified report tracked directly from official coverage on US adds 47 entities to trade blacklist, including Megas."
       ],
       "numbers": [
-        "33"
+        "47",
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/7b8224240094.jpg"
-    },
-    {
-      "id": "7dc85fae70f8",
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-      "bullets": [
-        "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-        "Verified report tracked directly from official coverage on Belgian forgery investigators seize thousands of artwor."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/7dc85fae70f8.jpg"
-    },
-    {
-      "id": "95ef95d5011e",
-      "title": "Shootout in Glenville: Uncovered",
-      "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-      "bullets": [
-        "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-        "Verified report tracked directly from official coverage on Shootout in Glenville: Uncovered."
-      ],
-      "numbers": [
-        "1968"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/95ef95d5011e.jpg"
-    },
-    {
-      "id": "d923b901a29f",
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-      "bullets": [
-        "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-        "Verified report tracked directly from official coverage on Israel returns Palestinian teenagers’ bodies after mont."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-      "region": "Middle East & Asia",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/d923b901a29f.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/08d35aaf93b6.jpg"
     },
     {
-      "id": "a4322c86c647",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "id": "47cadbd6bea5",
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
       "bullets": [
-        "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-        "Verified report tracked directly from official coverage on UK mosques warned to stay vigilant after bomb threats: ."
+        "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+        "Verified report tracked directly from official coverage on Drones, arms exports: What’s in Japan’s new national se."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/47cadbd6bea5.jpg"
+    },
+    {
+      "id": "82c2b02bcb3e",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "summary": "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
+      "bullets": [
+        "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
+        "Verified report tracked directly from official coverage on Aid needs rising in Chad as tens of thousands flee Suda."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/a4322c86c647.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/82c2b02bcb3e.jpg"
     },
     {
-      "id": "add5b9a37154",
-      "title": "Ebonyi Assembly Lawmakers Pass Vote Of Confidence In Ije-Odunwa As Speaker",
-      "summary": "&#160; Members of the Ebonyi State House of Assembly have unanimously passed a vote of confidence in the Speaker, Moses Ije-Odunwa, reaffirming their collective backing [&#8230;]",
+      "id": "c8560b780180",
+      "title": "How tricky will it be to scrap the House of Lords?",
+      "summary": "UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.",
       "bullets": [
-        "&#160; Members of the Ebonyi State House of Assembly have unanimously passed a vote of confidence in the Speaker, Moses Ije-Odunwa, reaffirming their collective backing [&#8230;]",
-        "Verified report tracked directly from official coverage on Ebonyi Assembly Lawmakers Pass Vote Of Confidence In Ij."
+        "UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.",
+        "Verified report tracked directly from official coverage on How tricky will it be to scrap the House of Lords?."
       ],
       "numbers": [
-        "160",
-        "8230"
+        "039"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/ebonyi-assembly-lawmakers-pass-vote-of-confidence-in-ije-odunwa-as-speaker/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/add5b9a37154.jpg"
-    },
-    {
-      "id": "5273647ed6d1",
-      "title": "Appeal Court Judgment: Aiyedatiwa Remains Focused, Undeterred, Says Ondo Govt",
-      "summary": "The government also urged those jubilating over the Court of Appeal judgment not to celebrate prematurely, as the final outcome had yet to be determined by the Supreme Court.",
-      "bullets": [
-        "The government also urged those jubilating over the Court of Appeal judgment not to celebrate prematurely, as the final outcome had yet to be determined by the Supreme Court.",
-        "Verified report tracked directly from official coverage on Appeal Court Judgment: Aiyedatiwa Remains Focused, Unde."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/appeal-court-judgment-aiyedatiwa-remains-focused-undeterred-says-ondo-govt/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/5273647ed6d1.jpg"
-    },
-    {
-      "id": "28013aa03b35",
-      "title": "UK PM Aims To Scrap House Of Lords In 10-year Plan For Britain",
-      "summary": "Burnham's Downing Street office said the move would lead to a \"fairer, stronger democracy\", since the current body is \"unelected and unaccountable\".",
-      "bullets": [
-        "Burnham's Downing Street office said the move would lead to a \"fairer, stronger democracy\", since the current body is \"unelected and unaccountable\".",
-        "Verified report tracked directly from official coverage on UK PM Aims To Scrap House Of Lords In 10-year Plan For ."
-      ],
-      "numbers": [
-        "10"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/uk-pm-aims-to-scrap-house-of-lords-in-10-year-plan-for-britain/",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
       "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/28013aa03b35.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/c8560b780180.jpg"
     },
     {
-      "id": "4774a94052cf",
-      "title": "Fubara Pledges ₦100m For Welfare Of Rivers Legionnaires",
-      "summary": "He said the donation was in recognition of the sacrifices of former military personnel in defending the country's sovereignty and preserving national unity.",
+      "id": "b81052a79b0a",
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
       "bullets": [
-        "He said the donation was in recognition of the sacrifices of former military personnel in defending the country's sovereignty and preserving national unity.",
-        "Verified report tracked directly from official coverage on Fubara Pledges ₦100m For Welfare Of Rivers Legionnaires."
+        "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+        "Verified report tracked directly from official coverage on Eisenkot: Israeli troops to stay in Gaza, vows to ‘dism."
       ],
-      "numbers": [
-        "₦100"
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/b81052a79b0a.jpg"
+    },
+    {
+      "id": "224179a6b4dd",
+      "title": "Detty December: ‘I’m Not Stopping Anytime Soon,’ Davido Thrills Fans At ORIADÉ Concert",
+      "summary": "Beyond the guest appearances, the grammy-nominated singer treated fans to a selection of songs from his catalogue.",
+      "bullets": [
+        "Beyond the guest appearances, the grammy-nominated singer treated fans to a selection of songs from his catalogue.",
+        "Verified report tracked directly from official coverage on Detty December: ‘I’m Not Stopping Anytime Soon,’ Davido."
       ],
+      "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/fubara-pledges-%e2%82%a6100m-for-welfare-of-rivers-legionnaires/",
+      "source_url": "https://www.channelstv.com/2026/12/18/detty-december-davido-thrills-fans-reunites-with-naeto-c-runtown-others-at-oriade-concert/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/4774a94052cf.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/224179a6b4dd.jpg"
     },
     {
-      "id": "1d17791d026e",
-      "title": "Pochettino Eyes ‘Whole Package’ In January To Save Manchester United",
-      "summary": "United are only above bottom-place Crystal Palace on the Premier League table on goal difference and face the realistic prospect of slipping to the bottom for Christmas when they travel to Arsenal on Sunday.",
+      "id": "d3fe57d94d00",
+      "title": "[VIDEO] 2027: Obi’s Visit To Lagos Has Unsettled APC — Buba Galadima",
+      "summary": "Galadima also boasted that 30 million young Nigerians will vote for the presidential candidate of the party, Obi, and his running mate, Rabiu Kwankwaso, in the 2027 general elections.",
       "bullets": [
-        "United are only above bottom-place Crystal Palace on the Premier League table on goal difference and face the realistic prospect of slipping to the bottom for Christmas when they travel to Arsenal on Sunday.",
-        "Verified report tracked directly from official coverage on Pochettino Eyes ‘Whole Package’ In January To Save Manc."
+        "Galadima also boasted that 30 million young Nigerians will vote for the presidential candidate of the party, Obi, and his running mate, Rabiu Kwankwaso, in the 2027 general elections.",
+        "Verified report tracked directly from official coverage on [VIDEO] 2027: Obi’s Visit To Lagos Has Unsettled APC — ."
       ],
-      "numbers": [],
+      "numbers": [
+        "2027",
+        "30 million"
+      ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/pochettino-eyes-whole-package-in-january-to-save-manchester-united/",
+      "source_url": "https://www.channelstv.com/2026/12/18/video-2027-obis-visit-to-lagos-has-unsettled-apc-buba-galadima/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/d3fe57d94d00.jpg"
+    },
+    {
+      "id": "f41d205734bd",
+      "title": "2027: Only God Can Stop Obi, Kwankwaso From Winning If There’s Semblance Of Election — Galadima",
+      "summary": "Buba Galadima, however, says he does not have confidence that the 2027 presidential election will be free and fair.",
+      "bullets": [
+        "Buba Galadima, however, says he does not have confidence that the 2027 presidential election will be free and fair.",
+        "Verified report tracked directly from official coverage on 2027: Only God Can Stop Obi, Kwankwaso From Winning If ."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/2027-only-god-can-stop-obi-kwankwaso-from-winning-if-theres-semblance-of-election-galadima/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/f41d205734bd.jpg"
+    },
+    {
+      "id": "6872526ea4d4",
+      "title": "2027 Presidential Election: 30 Million Young Nigerians Will Vote For Obi, Kwankwaso — Galadima",
+      "summary": "Buba Galadima said that supporters and crowds who gather at the campaign activities of Peter Obi and Rabiu Kwankwaso are organic and not rented.",
+      "bullets": [
+        "Buba Galadima said that supporters and crowds who gather at the campaign activities of Peter Obi and Rabiu Kwankwaso are organic and not rented.",
+        "Verified report tracked directly from official coverage on 2027 Presidential Election: 30 Million Young Nigerians ."
+      ],
+      "numbers": [
+        "2027",
+        "30 Million"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/2027-presidential-election-30-million-young-nigerians-will-vote-for-obi-kwankwaso-galadima/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/6872526ea4d4.jpg"
+    },
+    {
+      "id": "4d83b6a0a207",
+      "title": "What Epstein Files Transparency Act II Does",
+      "summary": "The Justice Department released more than three million files related to Epstein and his accomplice Ghislaine Maxwell following the passage of the original Epstein Files Transparency Act in 2025.",
+      "bullets": [
+        "The Justice Department released more than three million files related to Epstein and his accomplice Ghislaine Maxwell following the passage of the original Epstein Files Transparency Act in 2025.",
+        "Verified report tracked directly from official coverage on What Epstein Files Transparency Act II Does."
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/what-epstein-files-transparency-act-ii-does/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/4d83b6a0a207.jpg"
+    },
+    {
+      "id": "100f9cf24c2d",
+      "title": "Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention",
+      "summary": "Mr Pate said the government is also moving to strengthen comprehensive care for people living with sickle cell disease through savings from the BHCPF",
+      "bullets": [
+        "Mr Pate said the government is also moving to strengthen comprehensive care for people living with sickle cell disease through savings from the BHCPF",
+        "Verified report tracked directly from official coverage on Nigeria votes ₦40.76 bilion health fund, plans sickle c."
+      ],
+      "numbers": [
+        "₦40.76"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/health/health-news/933483-nigeria-votes-%e2%82%a640-76-bilion-health-fund-plans-sickle-cell-intervention.html",
       "region": "Nigeria",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/1d17791d026e.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/100f9cf24c2d.jpg"
     },
     {
-      "id": "4722743fc0d4",
-      "title": "Stakeholders seek curriculum reforms to revive indigenous languages",
-      "summary": "Ms Babalola said the decline also affects cultural practices embedded in names, praise poetry, proverbs, traditional greetings and family histories.",
+      "id": "f9c50df85e74",
+      "title": "WEC Nigeria unveils 12-point plan to advance affordable, reliable energy access",
+      "summary": "WEC Nigeria also plans to develop a renewable energy investment guide to provide investors with credible data, information and insights into the country’s investment environment",
       "bullets": [
-        "Ms Babalola said the decline also affects cultural practices embedded in names, praise poetry, proverbs, traditional greetings and family histories.",
-        "Verified report tracked directly from official coverage on Stakeholders seek curriculum reforms to revive indigeno."
+        "WEC Nigeria also plans to develop a renewable energy investment guide to provide investors with credible data, information and insights into the country’s investment environment",
+        "Verified report tracked directly from official coverage on WEC Nigeria unveils 12-point plan to advance affordable."
       ],
-      "numbers": [],
+      "numbers": [
+        "12"
+      ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933412-stakeholders-seek-curriculum-reforms-to-revive-indigenous-languages.html",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/933478-wec-nigeria-unveils-12-point-plan-to-advance-affordable-reliable-energy-access.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/f9c50df85e74.jpg"
+    },
+    {
+      "id": "403ccc424ad2",
+      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
+      "summary": "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured.",
+      "bullets": [
+        "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas.",
+        "He also issued a written address praying for the deceased and the recovery of those injured."
+      ],
+      "numbers": [
+        "34"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T17:56:02.708361+00:00",
-      "image": "images/4722743fc0d4.jpg"
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/403ccc424ad2.jpg"
+    },
+    {
+      "id": "e8697f795e74",
+      "title": "Tinubu returns from Trump’s America: Who trusted whom?, By Yushau A. Shuaib",
+      "summary": "In my earlier piece, \"Going to America: Should Tinubu Trust Trump?\", I argued that President Bola Tinubu should put strategic preparation ahead of personal trust when meeting President Donald Trump at the G20 summit in Miami. I said he needed tight diplomatic and public relations contingencies to manage Trump's unpredictable style and protect Nigeria's dignity. [&#8230;]",
+      "bullets": [
+        "In my earlier piece, \"Going to America: Should Tinubu Trust Trump?\", I argued that President Bola Tinubu should put strategic preparation ahead of personal trust when meeting President Donald Trump at the G20 summit in Miami.",
+        "I said he needed tight diplomatic and public relations contingencies to manage Trump's unpredictable style and protect Nigeria's dignity."
+      ],
+      "numbers": [
+        "20",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/933466-tinubu-returns-from-trumps-america-who-trusted-whom-by-yushau-a-shuaib.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/e8697f795e74.jpg"
+    },
+    {
+      "id": "4f923899dc14",
+      "title": "Court nullifies APC primary for Benue constituency, orders fresh election",
+      "summary": "The court gave reasons for not declaring a valid winner of the APC primary election in the federal constituency in Benue State.",
+      "bullets": [
+        "The court gave reasons for not declaring a valid winner of the APC primary election in the federal constituency in Benue State.",
+        "Verified report tracked directly from official coverage on Court nullifies APC primary for Benue constituency, ord."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/north-central/933464-court-nullifies-apc-primary-for-benue-constituency-orders-fresh-election.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/4f923899dc14.jpg"
+    },
+    {
+      "id": "c25d23da3901",
+      "title": "LG autonomy boosting development in Lagos – Council chair",
+      "summary": "Igbogbo/Bayeku LCDA chairman Hammed Aroyewun says local government autonomy is helping Lagos councils deliver healthcare, education and road projects. Read More: https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/",
+      "bullets": [
+        "Igbogbo/Bayeku LCDA chairman Hammed Aroyewun says local government autonomy is helping Lagos councils deliver healthcare, education and road projects.",
+        "Read More: https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "image": "images/c25d23da3901.jpg"
     }
   ]
 }
