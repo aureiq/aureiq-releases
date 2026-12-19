@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-18T21:26:53.541565+00:00",
+  "updated_at": "2026-12-19T00:57:25.095470+00:00",
   "count": 40,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +109,30 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "91287f7932a5",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+      "bullets": [
+        "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+        "Verified report tracked directly from official coverage on Space Technology Early Stage Innovations Smallsat Techn."
+      ],
+      "numbers": [
+        "26",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/91287f7932a5.jpg"
     },
     {
       "id": "00fac32ed732",
@@ -131,7 +153,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/00fac32ed732.jpg"
     },
     {
@@ -152,7 +174,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/0ac13fac6620.jpg"
     },
     {
@@ -174,7 +196,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/f72958179010.jpg"
     },
     {
@@ -193,27 +215,50 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/50ee5ba07278.jpg"
     },
     {
-      "id": "50e5a67d29c5",
-      "title": "EIC: Earth Science Technology Office",
-      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+      "id": "fdad695ebd17",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "bullets": [
-        "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.",
-        "Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems."
+        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "Verified report tracked directly from official coverage on Luigi Mangione sentenced to more than 35 years in priso."
       ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "numbers": [
+        "35"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/fdad695ebd17.jpg"
+    },
+    {
+      "id": "626a357d4646",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "bullets": [
+        "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "Verified report tracked directly from official coverage on US soldier found guilty of wire fraud in $400,000 bet o."
+      ],
+      "numbers": [
+        "$400,000"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/50e5a67d29c5.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/626a357d4646.jpg"
     },
     {
       "id": "8d6a656a0bfb",
@@ -231,7 +276,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/8d6a656a0bfb.jpg"
     },
     {
@@ -250,70 +295,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/bb9e42548b83.jpg"
     },
     {
-      "id": "2db743bb6576",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "id": "f9f9874b6b9a",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "bullets": [
-        "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-        "Verified report tracked directly from official coverage on Rihanna says her 'spirit just fell out of my body' duri."
+        "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+        "Verified report tracked directly from official coverage on 'Spirit just fell out of my body' - Rihanna details cra."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/2db743bb6576.jpg"
-    },
-    {
-      "id": "1f5a88f02bc0",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "bullets": [
-        "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-        "Verified report tracked directly from official coverage on Chile firefighters and forestry workers get long jail t."
-      ],
-      "numbers": [
-        "20",
-        "38",
-        "138",
-        "2024"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/1f5a88f02bc0.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/f9f9874b6b9a.jpg"
     },
     {
-      "id": "d389b8e506e9",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "id": "d21256a44f82",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
       "bullets": [
-        "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-        "Verified report tracked directly from official coverage on Justin Timberlake tells documentary he was abused as a ."
+        "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+        "Verified report tracked directly from official coverage on 'I feel like a beggar' - the financial burden cancer pa."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/d389b8e506e9.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/d21256a44f82.jpg"
     },
     {
       "id": "72a78afb6766",
@@ -331,7 +352,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/72a78afb6766.jpg"
     },
     {
@@ -350,7 +371,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
     },
     {
@@ -369,7 +390,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/e98ffaa27afd.jpg"
     },
     {
@@ -388,129 +409,130 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/a9626794616d.jpg"
     },
     {
-      "id": "d24b31afa3ed",
-      "title": "Nigeria hit by two nationwide blackouts in as many days after power grid collapses",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "id": "c3982aca3f26",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
       "bullets": [
-        "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-        "Verified report tracked directly from official coverage on Nigeria hit by two nationwide blackouts in as many days."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/d24b31afa3ed.jpg"
-    },
-    {
-      "id": "08d35aaf93b6",
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "summary": "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
-      "bullets": [
-        "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
-        "Verified report tracked directly from official coverage on US adds 47 entities to trade blacklist, including Megas."
+        "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+        "Verified report tracked directly from official coverage on Mangione sentenced to 35 years in killing of UnitedHeal."
       ],
       "numbers": [
-        "47",
+        "35"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/c3982aca3f26.jpg"
+    },
+    {
+      "id": "588141dcb8b5",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "summary": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "bullets": [
+        "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+        "Verified report tracked directly from official coverage on Iran war live: Tehran accuses US of arming dissidents, ."
+      ],
+      "numbers": [
+        "500"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/588141dcb8b5.jpg"
+    },
+    {
+      "id": "bd9d9037e036",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "summary": "A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.",
+      "bullets": [
+        "A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.",
+        "Verified report tracked directly from official coverage on Canada’s commitment to international law stops at Pales."
+      ],
+      "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/08d35aaf93b6.jpg"
-    },
-    {
-      "id": "47cadbd6bea5",
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-      "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
-      "bullets": [
-        "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
-        "Verified report tracked directly from official coverage on Drones, arms exports: What’s in Japan’s new national se."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/47cadbd6bea5.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/bd9d9037e036.jpg"
     },
     {
-      "id": "82c2b02bcb3e",
-      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-      "summary": "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
+      "id": "5709052b261a",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
       "bullets": [
-        "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
-        "Verified report tracked directly from official coverage on Aid needs rising in Chad as tens of thousands flee Suda."
+        "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+        "Verified report tracked directly from official coverage on Sara Duterte’s impeachment is no victory for Philippine."
       ],
       "numbers": [
-        "039"
+        "2028"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/5709052b261a.jpg"
+    },
+    {
+      "id": "360407680b33",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "bullets": [
+        "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+        "Verified report tracked directly from official coverage on Drones hit three ships off Romania, leaving one captain."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/82c2b02bcb3e.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/360407680b33.jpg"
     },
     {
-      "id": "c8560b780180",
-      "title": "How tricky will it be to scrap the House of Lords?",
-      "summary": "UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.",
+      "id": "1d0c4bbb9d78",
+      "title": "Roberto Martinez Set To Emerge As USA Coach: Reports",
+      "summary": "However, early reaction to news of Roberto Martinez's likely appointment was mixed.",
       "bullets": [
-        "UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.",
-        "Verified report tracked directly from official coverage on How tricky will it be to scrap the House of Lords?."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/c8560b780180.jpg"
-    },
-    {
-      "id": "b81052a79b0a",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-      "bullets": [
-        "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-        "Verified report tracked directly from official coverage on Eisenkot: Israeli troops to stay in Gaza, vows to ‘dism."
+        "However, early reaction to news of Roberto Martinez's likely appointment was mixed.",
+        "Verified report tracked directly from official coverage on Roberto Martinez Set To Emerge As USA Coach: Reports."
       ],
       "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/18/roberto-martinez-set-to-emerge-as-usa-coach-reports/",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/b81052a79b0a.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/1d0c4bbb9d78.jpg"
     },
     {
       "id": "224179a6b4dd",
@@ -528,7 +550,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/224179a6b4dd.jpg"
     },
     {
@@ -550,7 +572,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/d3fe57d94d00.jpg"
     },
     {
@@ -571,7 +593,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/f41d205734bd.jpg"
     },
     {
@@ -593,29 +615,76 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/6872526ea4d4.jpg"
     },
     {
-      "id": "4d83b6a0a207",
-      "title": "What Epstein Files Transparency Act II Does",
-      "summary": "The Justice Department released more than three million files related to Epstein and his accomplice Ghislaine Maxwell following the passage of the original Epstein Files Transparency Act in 2025.",
+      "id": "bfdb37b9b830",
+      "title": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
+      "summary": "\"While taking cognisance of the court’s decision, the governor maintains that the legal process is not yet concluded, as the final determination of the matter rests with the Supreme Court, the apex court in the country.\"",
       "bullets": [
-        "The Justice Department released more than three million files related to Epstein and his accomplice Ghislaine Maxwell following the passage of the original Epstein Files Transparency Act in 2025.",
-        "Verified report tracked directly from official coverage on What Epstein Files Transparency Act II Does."
+        "\"While taking cognisance of the court’s decision, the governor maintains that the legal process is not yet concluded, as the final determination of the matter rests with the Supreme Court, the apex court in the country.\"",
+        "Verified report tracked directly from official coverage on Ondo Governor Aiyedatiwa heads to Supreme Court over el."
       ],
       "numbers": [
-        "2025"
+        "2028"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/18/what-epstein-files-transparency-act-ii-does/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/933492-ondo-governor-aiyedatiwa-heads-to-supreme-court-over-eligibility-to-seek-reelection-in-2028.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/4d83b6a0a207.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/bfdb37b9b830.jpg"
+    },
+    {
+      "id": "fa67b1fe9506",
+      "title": "UBA Locale: 24 Hours to Go! Are you ready for three days and nights of maximum fun?",
+      "summary": "The three-day carnival will run round the clock, between Saturday, 19 December and Monday, 21 December 2026.",
+      "bullets": [
+        "The three-day carnival will run round the clock, between Saturday, 19 December and Monday, 21 December 2026.",
+        "Verified report tracked directly from official coverage on UBA Locale: 24 Hours to Go! Are you ready for three day."
+      ],
+      "numbers": [
+        "24",
+        "19",
+        "21",
+        "2026"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/933490-uba-locale-24-hours-to-go-are-you-ready-for-three-days-and-nights-of-maximum-fun.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/fa67b1fe9506.jpg"
+    },
+    {
+      "id": "81735058d742",
+      "title": "Ebonyi Assembly reinstates impeached speaker less than 24 hours",
+      "summary": "The Ebonyi State House of Assembly reversed the impeachment of its Speaker, Moses Odunwa, with a majority of members affirming during Friday's plenary that the House was united. Eighteen of 24 members had impeached Mr Odunwa on 17 December over alleged gross misconduct. However, less than 24 hours later, the House held a plenary, with [&#8230;]",
+      "bullets": [
+        "The Ebonyi State House of Assembly reversed the impeachment of its Speaker, Moses Odunwa, with a majority of members affirming during Friday's plenary that the House was united.",
+        "Eighteen of 24 members had impeached Mr Odunwa on 17 December over alleged gross misconduct."
+      ],
+      "numbers": [
+        "24",
+        "17",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/933488-ebonyi-assembly-reinstates-impeached-speaker-less-than-24-hours.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/81735058d742.jpg"
     },
     {
       "id": "100f9cf24c2d",
@@ -635,7 +704,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/100f9cf24c2d.jpg"
     },
     {
@@ -656,89 +725,29 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
       "image": "images/f9c50df85e74.jpg"
     },
     {
-      "id": "403ccc424ad2",
-      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
-      "summary": "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured.",
+      "id": "5a22258d6eb7",
+      "title": "Nollywood drama deepens as Abudu, FilmOne, Ogunmola, Blessing clash",
+      "summary": "A FilmOne post on The Four's N279m opening weekend sparked a row with Ted Abudu, as Bolaji Ogunmola and Nkechi Blessing also weighed in. Read More: https://punchng.com/nollywood-drama-deepens-as-abudu-filmone-ogunmola-blessing-clash/",
       "bullets": [
-        "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas.",
-        "He also issued a written address praying for the deceased and the recovery of those injured."
+        "A FilmOne post on The Four's N279m opening weekend sparked a row with Ted Abudu, as Bolaji Ogunmola and Nkechi Blessing also weighed in.",
+        "Read More: https://punchng.com/nollywood-drama-deepens-as-abudu-filmone-ogunmola-blessing-clash/"
       ],
       "numbers": [
-        "34"
+        "279"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/403ccc424ad2.jpg"
-    },
-    {
-      "id": "e8697f795e74",
-      "title": "Tinubu returns from Trump’s America: Who trusted whom?, By Yushau A. Shuaib",
-      "summary": "In my earlier piece, \"Going to America: Should Tinubu Trust Trump?\", I argued that President Bola Tinubu should put strategic preparation ahead of personal trust when meeting President Donald Trump at the G20 summit in Miami. I said he needed tight diplomatic and public relations contingencies to manage Trump's unpredictable style and protect Nigeria's dignity. [&#8230;]",
-      "bullets": [
-        "In my earlier piece, \"Going to America: Should Tinubu Trust Trump?\", I argued that President Bola Tinubu should put strategic preparation ahead of personal trust when meeting President Donald Trump at the G20 summit in Miami.",
-        "I said he needed tight diplomatic and public relations contingencies to manage Trump's unpredictable style and protect Nigeria's dignity."
-      ],
-      "numbers": [
-        "20",
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/933466-tinubu-returns-from-trumps-america-who-trusted-whom-by-yushau-a-shuaib.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/e8697f795e74.jpg"
-    },
-    {
-      "id": "4f923899dc14",
-      "title": "Court nullifies APC primary for Benue constituency, orders fresh election",
-      "summary": "The court gave reasons for not declaring a valid winner of the APC primary election in the federal constituency in Benue State.",
-      "bullets": [
-        "The court gave reasons for not declaring a valid winner of the APC primary election in the federal constituency in Benue State.",
-        "Verified report tracked directly from official coverage on Court nullifies APC primary for Benue constituency, ord."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/933464-court-nullifies-apc-primary-for-benue-constituency-orders-fresh-election.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/4f923899dc14.jpg"
-    },
-    {
-      "id": "c25d23da3901",
-      "title": "LG autonomy boosting development in Lagos – Council chair",
-      "summary": "Igbogbo/Bayeku LCDA chairman Hammed Aroyewun says local government autonomy is helping Lagos councils deliver healthcare, education and road projects. Read More: https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/",
-      "bullets": [
-        "Igbogbo/Bayeku LCDA chairman Hammed Aroyewun says local government autonomy is helping Lagos councils deliver healthcare, education and road projects.",
-        "Read More: https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/"
-      ],
-      "numbers": [],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/nollywood-drama-deepens-as-abudu-filmone-ogunmola-blessing-clash/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-18T21:26:53.541565+00:00",
-      "image": "images/c25d23da3901.jpg"
+      "published_at": "2026-12-19T00:57:25.095470+00:00",
+      "image": "images/5a22258d6eb7.jpg"
     }
   ]
 }
