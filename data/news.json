@@ -1,8 +1,108 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-20T13:55:41.438420+00:00",
-  "count": 40,
+  "updated_at": "2026-12-20T18:03:14.519249+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "e81dbf8e5869",
+      "title": "The courage to speak out and defend human rights",
+      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "bullets": [
+        "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+        "Verified report tracked directly from official coverage on The courage to speak out and defend human rights."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/e81dbf8e5869.jpg"
+    },
+    {
+      "id": "6c10a559b77a",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+      "bullets": [
+        "A schoolgirl in a sexually explicit photograph she never took.",
+        "Parents watching a video of a kidnapping that never happened."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/6c10a559b77a.jpg"
+    },
+    {
+      "id": "513c7cbd8158",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "bullets": [
+        "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+        "Verified report tracked directly from official coverage on Newborn dies from extreme cold as storms batter displac."
+      ],
+      "numbers": [
+        "11",
+        "10"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "region": "Middle East & Asia",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/513c7cbd8158.jpg"
+    },
+    {
+      "id": "e472c3443740",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "bullets": [
+        "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+        "Verified report tracked directly from official coverage on Lebanon warns of ‘vacuum we must avoid’ as UN peacekeep."
+      ],
+      "numbers": [
+        "1978"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/e472c3443740.jpg"
+    },
+    {
+      "id": "6f011d3dfc24",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+      "bullets": [
+        "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+        "Verified report tracked directly from official coverage on Internet Governance Forum closes with call for inclusiv."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/6f011d3dfc24.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +209,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -132,7 +232,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/e4ba65ba2a53.jpg"
     },
     {
@@ -155,7 +255,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/3aef706ce35a.jpg"
     },
     {
@@ -176,7 +276,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/ff9eeae4bfbb.jpg"
     },
     {
@@ -198,7 +298,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/91287f7932a5.jpg"
     },
     {
@@ -220,12 +320,50 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/00fac32ed732.jpg"
     },
     {
+      "id": "79e16731f75d",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "bullets": [
+        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "Verified report tracked directly from official coverage on Tens of thousands of Hezbollah supporters stage mass pr."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/79e16731f75d.jpg"
+    },
+    {
+      "id": "6a2fdca8c633",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "bullets": [
+        "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "Verified report tracked directly from official coverage on Fresh strikes on Putin's Crimean Bridge halt rail traff."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/6a2fdca8c633.jpg"
+    },
+    {
       "id": "5ec779a7443e",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "bullets": [
         "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
@@ -239,7 +377,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/5ec779a7443e.jpg"
     },
     {
@@ -260,48 +398,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/6b0a87e335b3.jpg"
-    },
-    {
-      "id": "e402e6e96f93",
-      "title": "Jordan executes three men over deadly church shooting",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "bullets": [
-        "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-        "Verified report tracked directly from official coverage on Jordan executes three men over deadly church shooting."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/e402e6e96f93.jpg"
-    },
-    {
-      "id": "7e01a8317ca2",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "bullets": [
-        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "Verified report tracked directly from official coverage on Vance calls out hecklers as he's booed at conservative ."
-      ],
-      "numbers": [
-        "2025"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/7e01a8317ca2.jpg"
     },
     {
       "id": "20345be63cbc",
@@ -321,7 +419,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/20345be63cbc.jpg"
     },
     {
@@ -340,7 +438,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/a3ed037523cf.jpg"
     },
     {
@@ -359,7 +457,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
@@ -378,7 +476,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/d21256a44f82.jpg"
     },
     {
@@ -397,7 +495,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
     },
     {
@@ -416,107 +514,188 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/e98ffaa27afd.jpg"
     },
     {
-      "id": "5ce8b7a51de8",
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
+      "id": "4ec280e932c2",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
       "bullets": [
-        "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-        "Verified report tracked directly from official coverage on US border security chief vows to ramp up ICE arrests ne."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/5ce8b7a51de8.jpg"
-    },
-    {
-      "id": "4ed3c3a47a4e",
-      "title": "Arsenal vs Manchester United LIVE: Premier League",
-      "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-      "bullets": [
-        "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-        "Verified report tracked directly from official coverage on Arsenal vs Manchester United LIVE: Premier League."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/4ed3c3a47a4e.jpg"
-    },
-    {
-      "id": "7578341965f5",
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-      "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-      "bullets": [
-        "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-        "Verified report tracked directly from official coverage on Trump admin moves to deport Somali refugees: Why has it."
+        "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+        "Verified report tracked directly from official coverage on Russia-Ukraine war spillover: Why ship attacks are surg."
       ],
       "numbers": [
-        "4,400"
+        "170"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-      "region": "West Africa",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/7578341965f5.jpg"
-    },
-    {
-      "id": "f739b29c5913",
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-      "bullets": [
-        "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-        "Verified report tracked directly from official coverage on Russian attacks on Zaporizhzhia kill 4; Ukraine attacks."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/f739b29c5913.jpg"
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/4ec280e932c2.jpg"
     },
     {
-      "id": "055fac6d701a",
-      "title": "India cricket board says funds recovered after bank cyberattack",
-      "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+      "id": "db6bb16452bd",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
       "bullets": [
-        "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
-        "Verified report tracked directly from official coverage on India cricket board says funds recovered after bank cyb."
+        "Jordan has executed nine people convicted of terrorism-related crimes.",
+        "Verified report tracked directly from official coverage on Jordan executes nine convicted of ‘terrorist’ crimes."
       ],
-      "numbers": [
-        "39.2 million"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/db6bb16452bd.jpg"
+    },
+    {
+      "id": "e8df2200d022",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "bullets": [
+        "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+        "Verified report tracked directly from official coverage on Israeli attacks kill 4 in Gaza as Eisenkot continues Ne."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/055fac6d701a.jpg"
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/e8df2200d022.jpg"
+    },
+    {
+      "id": "b21deb2ce0b5",
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "summary": "NGOs warn that Israel&#039;s obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "bullets": [
+        "NGOs warn that Israel&#039;s obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+        "Verified report tracked directly from official coverage on Fourth baby dies from severe cold in Gaza."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/b21deb2ce0b5.jpg"
+    },
+    {
+      "id": "1f2c7f6efdae",
+      "title": "Hidden In Plain Sight | True Crime Reports",
+      "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+      "bullets": [
+        "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+        "Verified report tracked directly from official coverage on Hidden In Plain Sight | True Crime Reports."
+      ],
+      "numbers": [
+        "32",
+        "20"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/1f2c7f6efdae.jpg"
+    },
+    {
+      "id": "8e63a1639d78",
+      "title": "LIVE: Hamzat, Alli, Adekanmbi Face Off In Oyo Governorship Debate",
+      "summary": "The event is taking place at the International Conference Centre, University of Ibadan.",
+      "bullets": [
+        "The event is taking place at the International Conference Centre, University of Ibadan.",
+        "Verified report tracked directly from official coverage on LIVE: Hamzat, Alli, Adekanmbi Face Off In Oyo Governors."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/live-hamzat-alli-adekanmbi-face-off-in-oyo-governorship-debate/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/8e63a1639d78.jpg"
+    },
+    {
+      "id": "4ee9462cb742",
+      "title": "Sanwo-Olu Appoints Oyeyemi Ayoola As Lagos SSG",
+      "summary": "Ayoola succeeds Mrs Abimbola Salu-Hundeyin, who resigned as SSG to contest the Lagos West Senatorial seat on the platform of the All Progressives Congress (APC).",
+      "bullets": [
+        "Ayoola succeeds Mrs Abimbola Salu-Hundeyin, who resigned as SSG to contest the Lagos West Senatorial seat on the platform of the All Progressives Congress (APC).",
+        "Verified report tracked directly from official coverage on Sanwo-Olu Appoints Oyeyemi Ayoola As Lagos SSG."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/sanwo-olu-appoints-oyeyemi-ayoola-as-lagos-ssg/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/4ee9462cb742.jpg"
+    },
+    {
+      "id": "e56719ca5fd1",
+      "title": "Sanwo-Olu Sympathises With Victims Of FESTAC Gas Station Explosion",
+      "summary": "According to Sanwo-Olu, available reports indicate that three residents and three first responders sustained injuries.",
+      "bullets": [
+        "According to Sanwo-Olu, available reports indicate that three residents and three first responders sustained injuries.",
+        "Verified report tracked directly from official coverage on Sanwo-Olu Sympathises With Victims Of FESTAC Gas Statio."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/sanwo-olu-sympathises-with-victims-of-festac-gas-station-explosion/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/e56719ca5fd1.jpg"
+    },
+    {
+      "id": "079fe10275db",
+      "title": "Obi, Duke, Kwankwaso Hold Private Meetings With Obasanjo In Abeokuta",
+      "summary": "The meeting comes about two weeks after Obasanjo publicly endorsed the Obi-Kwankwaso ticket for the 2027 presidential election.",
+      "bullets": [
+        "The meeting comes about two weeks after Obasanjo publicly endorsed the Obi-Kwankwaso ticket for the 2027 presidential election.",
+        "Verified report tracked directly from official coverage on Obi, Duke, Kwankwaso Hold Private Meetings With Obasanj."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/obi-duke-kwankwaso-hold-private-meetings-with-obasanjo-in-abeokuta/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/079fe10275db.jpg"
     },
     {
       "id": "0b5410244064",
@@ -537,215 +716,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
       "image": "images/0b5410244064.jpg"
     },
     {
-      "id": "bc47e59d5816",
-      "title": "WHO Chief Visits DR Congo Town Stricken By Ebola And Attacks",
-      "summary": "The WHO said that more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting.",
+      "id": "c7362eb0174f",
+      "title": "Sanwo-Olu appoints Ayoola new Lagos SSG",
+      "summary": "Mrs Salu-Hundeyin resigned as the SSG on 5 December to contest the Lagos West Senatorial District seat on the platform of the All Progressives Congress (APC).",
       "bullets": [
-        "The WHO said that more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting.",
-        "Verified report tracked directly from official coverage on WHO Chief Visits DR Congo Town Stricken By Ebola And At."
-      ],
-      "numbers": [
-        "1,000"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/20/who-chief-visits-dr-congo-town-stricken-by-ebola-and-attacks/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/bc47e59d5816.jpg"
-    },
-    {
-      "id": "b56b4a820743",
-      "title": "Iran Bans GTA VI Over Violence, Nudity- Gaming Regulator",
-      "summary": "The ban follows similar restrictions on previous instalments of the franchise in the Islamic Republic, also over their content.",
-      "bullets": [
-        "The ban follows similar restrictions on previous instalments of the franchise in the Islamic Republic, also over their content.",
-        "Verified report tracked directly from official coverage on Iran Bans GTA VI Over Violence, Nudity- Gaming Regulato."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/20/iran-bans-gta-vi-over-violence-nudity-gaming-regulator/",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/b56b4a820743.jpg"
-    },
-    {
-      "id": "db7dd410a2ca",
-      "title": "NDLEA Arrests Asia-Bound Businessman With 67 Wraps Of Cocaine At Enugu Airport",
-      "summary": "“A search of the bag revealed three parcels of a potent strain of cannabis known as Loud, weighing 1.40 kilograms, wrapped in multiple layers of polythene.",
-      "bullets": [
-        "“A search of the bag revealed three parcels of a potent strain of cannabis known as Loud, weighing 1.40 kilograms, wrapped in multiple layers of polythene.",
-        "Verified report tracked directly from official coverage on NDLEA Arrests Asia-Bound Businessman With 67 Wraps Of C."
-      ],
-      "numbers": [
-        "67",
-        "1.40"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/20/ndlea-arrests-asia-bound-businessman-with-67-wraps-of-cocaine-at-enugu-airport/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/db7dd410a2ca.jpg"
-    },
-    {
-      "id": "89b3db12341c",
-      "title": "Parents Of Zamfara Students In Cyprus Urge Gov Lawal To Settle ₦383.8m Tuition Debt",
-      "summary": "The association chairman recalled that the parents had previously raised the issue with the media in August 2024 and November 2025, appealing to the state government to intervene.",
-      "bullets": [
-        "The association chairman recalled that the parents had previously raised the issue with the media in August 2024 and November 2025, appealing to the state government to intervene.",
-        "Verified report tracked directly from official coverage on Parents Of Zamfara Students In Cyprus Urge Gov Lawal To."
-      ],
-      "numbers": [
-        "₦383.8",
-        "2024",
-        "2025"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/20/parents-of-zamfara-students-in-cyprus-urge-gov-lawal-to-settle-%e2%82%a6383-8m-tuition-debt/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/89b3db12341c.jpg"
-    },
-    {
-      "id": "cddc28521bfd",
-      "title": "PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings",
-      "summary": "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010.",
-      "bullets": [
-        "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010.",
-        "Verified report tracked directly from official coverage on PREMIUM TIMES challenges Peter Obi to publish his asset."
-      ],
-      "numbers": [
-        "2006",
-        "2010"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/cddc28521bfd.jpg"
-    },
-    {
-      "id": "f4e6353790b7",
-      "title": "Netanyahu’s supporters continue violent protest against Israel’s government",
-      "summary": "The Times of Israel described Saturday night as the \"largest and most violent\" protest against Mr Eisenkot so far.",
-      "bullets": [
-        "The Times of Israel described Saturday night as the \"largest and most violent\" protest against Mr Eisenkot so far.",
-        "Verified report tracked directly from official coverage on Netanyahu’s supporters continue violent protest against."
+        "Mrs Salu-Hundeyin resigned as the SSG on 5 December to contest the Lagos West Senatorial District seat on the platform of the All Progressives Congress (APC).",
+        "Verified report tracked directly from official coverage on Sanwo-Olu appoints Ayoola new Lagos SSG."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/foreign/933722-netanyahus-supporters-continue-violent-protest-against-israels-government.html",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/f4e6353790b7.jpg"
-    },
-    {
-      "id": "bc7eb308d6a4",
-      "title": "Why President Tinubu put the states at the centre of health reform, By Muhammad Ali Pate",
-      "summary": "Under the sector-wide approach, each state sets out its priorities in an annual health plan. Federal agencies and development partners indicate what they will fund. The governor can then see which services still need financing before submitting a budget to the state House of Assembly&#8230; Our Joint Annual Review in November showed that all 36 [&#8230;]",
-      "bullets": [
-        "Under the sector-wide approach, each state sets out its priorities in an annual health plan.",
-        "Federal agencies and development partners indicate what they will fund."
-      ],
-      "numbers": [
-        "8230",
-        "36"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/933714-why-president-tinubu-put-the-states-at-the-centre-of-health-reform-by-muhammad-ali-pate.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/bc7eb308d6a4.jpg"
-    },
-    {
-      "id": "c098a61417ef",
-      "title": "Jimmy Odukoya shows board’s approvals of ₦420 million church land sale",
-      "summary": "Mr Odukoya encouraged worshippers to photograph the presentation, saying allegations that he stole the proceeds had been used to ridicule him publicly",
-      "bullets": [
-        "Mr Odukoya encouraged worshippers to photograph the presentation, saying allegations that he stole the proceeds had been used to ridicule him publicly",
-        "Verified report tracked directly from official coverage on Jimmy Odukoya shows board’s approvals of ₦420 million c."
-      ],
-      "numbers": [
-        "₦420 million"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933717-jimmy-odukoya-shows-boards-approvals-of-%e2%82%a6420-million-church-land-sale.html",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/933788-sanwo-olu-appoints-ayoola-new-lagos-ssg.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/c098a61417ef.jpg"
-    },
-    {
-      "id": "a36f9d8e2d1c",
-      "title": "Nigerian indicted for citizenship fraud, multiple marriages in US",
-      "summary": "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time.",
-      "bullets": [
-        "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time.",
-        "Verified report tracked directly from official coverage on Nigerian indicted for citizenship fraud, multiple marri."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/a36f9d8e2d1c.jpg"
-    },
-    {
-      "id": "e013b3df8330",
-      "title": "Six Nigerian pastors who made headlines for controversy",
-      "summary": "From Bolaji Idowu to TB Joshua, see six Nigerian pastors embroiled in controversy over misconduct allegations, court cases and police investigations. Read More: https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/",
-      "bullets": [
-        "From Bolaji Idowu to TB Joshua, see six Nigerian pastors embroiled in controversy over misconduct allegations, court cases and police investigations.",
-        "Read More: https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T13:55:41.438420+00:00",
-      "image": "images/e013b3df8330.jpg"
+      "published_at": "2026-12-20T18:03:14.519249+00:00",
+      "image": "images/c7362eb0174f.jpg"
     }
   ]
 }
