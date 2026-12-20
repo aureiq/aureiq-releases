@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-20T07:19:10.879282+00:00",
+  "updated_at": "2026-12-20T13:55:41.438420+00:00",
   "count": 40,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -132,7 +132,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/e4ba65ba2a53.jpg"
     },
     {
@@ -155,7 +155,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/3aef706ce35a.jpg"
     },
     {
@@ -176,7 +176,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/ff9eeae4bfbb.jpg"
     },
     {
@@ -198,7 +198,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/91287f7932a5.jpg"
     },
     {
@@ -220,16 +220,16 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/00fac32ed732.jpg"
     },
     {
-      "id": "08bd987f69e4",
-      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "id": "5ec779a7443e",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "bullets": [
         "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-        "Verified report tracked directly from official coverage on Dozens injured as Israel anti-government protests turn ."
+        "Verified report tracked directly from official coverage on Israeli PM Eisenkot says government 'will not surrender."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -239,8 +239,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/08bd987f69e4.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/5ec779a7443e.jpg"
     },
     {
       "id": "6b0a87e335b3",
@@ -260,27 +260,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/6b0a87e335b3.jpg"
     },
     {
-      "id": "de2191c03641",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "id": "e402e6e96f93",
+      "title": "Jordan executes three men over deadly church shooting",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "bullets": [
-        "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-        "Verified report tracked directly from official coverage on Australia's Home Affairs department hit in latest wave ."
+        "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+        "Verified report tracked directly from official coverage on Jordan executes three men over deadly church shooting."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/de2191c03641.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/e402e6e96f93.jpg"
     },
     {
       "id": "7e01a8317ca2",
@@ -300,31 +300,48 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/7e01a8317ca2.jpg"
     },
     {
-      "id": "1db22a726f10",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "id": "20345be63cbc",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "bullets": [
-        "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-        "Verified report tracked directly from official coverage on Top Democrat 'outraged' by US plan to ship $6bn in arms."
+        "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+        "Verified report tracked directly from official coverage on Maldives says it has documents showing historic claim t."
       ],
       "numbers": [
-        "$6",
-        "$7.8",
-        "£6.1"
+        "16"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/1db22a726f10.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/20345be63cbc.jpg"
+    },
+    {
+      "id": "a3ed037523cf",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "bullets": [
+        "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+        "Verified report tracked directly from official coverage on Hiking boom draws more Kenyans to the mountains despite."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/a3ed037523cf.jpg"
     },
     {
       "id": "301ccc59c07f",
@@ -342,7 +359,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
@@ -361,7 +378,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/d21256a44f82.jpg"
     },
     {
@@ -380,27 +397,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
-    },
-    {
-      "id": "0494766da7dc",
-      "title": "Emotional Root leads England before Ackerman ton",
-      "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "bullets": [
-        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-        "Verified report tracked directly from official coverage on Emotional Root leads England before Ackerman ton."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/0494766da7dc.jpg"
     },
     {
       "id": "e98ffaa27afd",
@@ -418,321 +416,336 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
       "image": "images/e98ffaa27afd.jpg"
     },
     {
-      "id": "cbdcf0e97dea",
-      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-      "summary": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+      "id": "5ce8b7a51de8",
+      "title": "US border security chief vows to ramp up ICE arrests next year",
+      "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
       "bullets": [
-        "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
-        "Verified report tracked directly from official coverage on Raphinha brace helps 10-man Barcelona beat Sociedad and."
+        "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
+        "Verified report tracked directly from official coverage on US border security chief vows to ramp up ICE arrests ne."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/5ce8b7a51de8.jpg"
+    },
+    {
+      "id": "4ed3c3a47a4e",
+      "title": "Arsenal vs Manchester United LIVE: Premier League",
+      "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+      "bullets": [
+        "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+        "Verified report tracked directly from official coverage on Arsenal vs Manchester United LIVE: Premier League."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/4ed3c3a47a4e.jpg"
+    },
+    {
+      "id": "7578341965f5",
+      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+      "bullets": [
+        "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+        "Verified report tracked directly from official coverage on Trump admin moves to deport Somali refugees: Why has it."
       ],
       "numbers": [
-        "10",
-        "11"
+        "4,400"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/cbdcf0e97dea.jpg"
-    },
-    {
-      "id": "4652143fa0e3",
-      "title": "Africa is not poor, but much of its wealth goes uncounted",
-      "summary": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
-      "bullets": [
-        "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
-        "Verified report tracked directly from official coverage on Africa is not poor, but much of its wealth goes uncount."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/4652143fa0e3.jpg"
-    },
-    {
-      "id": "dd15ac65deaa",
-      "title": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "summary": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
-      "bullets": [
-        "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
-        "Verified report tracked directly from official coverage on Mexico’s Zapatistas join march for the country’s disapp."
-      ],
-      "numbers": [
-        "1,500"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/dd15ac65deaa.jpg"
-    },
-    {
-      "id": "da87dfd88e15",
-      "title": "Heavy rain triggers powerful mudslide in Ecuador",
-      "summary": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-      "bullets": [
-        "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-        "Verified report tracked directly from official coverage on Heavy rain triggers powerful mudslide in Ecuador."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/da87dfd88e15.jpg"
-    },
-    {
-      "id": "95773bada7e8",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "bullets": [
-        "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-        "Verified report tracked directly from official coverage on Virat Kohli, Shubman Gill tons guide India to ODI serie."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/95773bada7e8.jpg"
-    },
-    {
-      "id": "e0b0eb5bb118",
-      "title": "Como Snatch Point At Milan",
-      "summary": "Como remained fifth but drew level with Roma, two points behind Milan.",
-      "bullets": [
-        "Como remained fifth but drew level with Roma, two points behind Milan.",
-        "Verified report tracked directly from official coverage on Como Snatch Point At Milan."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/19/como-snatch-point-at-milan/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/e0b0eb5bb118.jpg"
-    },
-    {
-      "id": "eadb515e52d3",
-      "title": "Gakpo Fires Liverpool Up To Third As Tottenham Lose 2-1",
-      "summary": "The Reds closed the gap on Arsenal, who host struggling Manchester United on Sunday, at the top of the table to five points.",
-      "bullets": [
-        "The Reds closed the gap on Arsenal, who host struggling Manchester United on Sunday, at the top of the table to five points.",
-        "Verified report tracked directly from official coverage on Gakpo Fires Liverpool Up To Third As Tottenham Lose 2-1."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/19/gakpo-fires-liverpool-up-to-third-as-tottenham-lose-2-1/",
-      "region": "Nigeria",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+      "region": "West Africa",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/eadb515e52d3.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/7578341965f5.jpg"
     },
     {
-      "id": "6e0a8a10370a",
-      "title": "ADC Accuses Tinubu Of Using Harsh Weather As Excuse To Avoid Hostile Reception In Kano",
-      "summary": "It also challenged the President to announce another date for the rally if the cancellation was genuinely due to unfavourable weather.",
+      "id": "f739b29c5913",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
       "bullets": [
-        "It also challenged the President to announce another date for the rally if the cancellation was genuinely due to unfavourable weather.",
-        "Verified report tracked directly from official coverage on ADC Accuses Tinubu Of Using Harsh Weather As Excuse To ."
+        "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+        "Verified report tracked directly from official coverage on Russian attacks on Zaporizhzhia kill 4; Ukraine attacks."
       ],
       "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/f739b29c5913.jpg"
+    },
+    {
+      "id": "055fac6d701a",
+      "title": "India cricket board says funds recovered after bank cyberattack",
+      "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+      "bullets": [
+        "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+        "Verified report tracked directly from official coverage on India cricket board says funds recovered after bank cyb."
+      ],
+      "numbers": [
+        "39.2 million"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/055fac6d701a.jpg"
+    },
+    {
+      "id": "0b5410244064",
+      "title": "Troops Rescue Five Kidnap Victims, Neutralise Terrorist In Katsina, Zamfara",
+      "summary": "The rescued victims comprised two males and three females, aged between 14 and 70.",
+      "bullets": [
+        "The rescued victims comprised two males and three females, aged between 14 and 70.",
+        "Verified report tracked directly from official coverage on Troops Rescue Five Kidnap Victims, Neutralise Terrorist."
+      ],
+      "numbers": [
+        "14",
+        "70"
+      ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/19/adc-accuses-tinubu-of-using-harsh-weather-as-excuse-to-avoid-hostile-reception-in-kano/",
+      "source_url": "https://www.channelstv.com/2026/12/20/troops-rescue-five-kidnap-victims-neutralise-terrorist-in-katsina-zamfara/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/6e0a8a10370a.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/0b5410244064.jpg"
     },
     {
-      "id": "5ba6921630fb",
-      "title": "Haaland Double Helps Man City Overcome Hull",
-      "summary": "The prolific Norwegian striker has seven goals in his last six games and 19 in all competitions for City this season.",
+      "id": "bc47e59d5816",
+      "title": "WHO Chief Visits DR Congo Town Stricken By Ebola And Attacks",
+      "summary": "The WHO said that more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting.",
       "bullets": [
-        "The prolific Norwegian striker has seven goals in his last six games and 19 in all competitions for City this season.",
-        "Verified report tracked directly from official coverage on Haaland Double Helps Man City Overcome Hull."
+        "The WHO said that more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting.",
+        "Verified report tracked directly from official coverage on WHO Chief Visits DR Congo Town Stricken By Ebola And At."
       ],
       "numbers": [
-        "19"
+        "1,000"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/19/haaland-double-helps-man-city-overcome-hull/",
+      "source_url": "https://www.channelstv.com/2026/12/20/who-chief-visits-dr-congo-town-stricken-by-ebola-and-attacks/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/5ba6921630fb.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/bc47e59d5816.jpg"
     },
     {
-      "id": "cd62f2194523",
-      "title": "[PHOTOS] Detty December: Davido, Other Stars Light Up Lagos With Star-Studded ORIADÉ Concert",
-      "summary": "Davido also treated the audience to some of his biggest hits, including ‘Aye’, ‘Gobe’ and ‘Fia’, alongside songs from his sixth studio album, Oriadé.",
+      "id": "b56b4a820743",
+      "title": "Iran Bans GTA VI Over Violence, Nudity- Gaming Regulator",
+      "summary": "The ban follows similar restrictions on previous instalments of the franchise in the Islamic Republic, also over their content.",
       "bullets": [
-        "Davido also treated the audience to some of his biggest hits, including ‘Aye’, ‘Gobe’ and ‘Fia’, alongside songs from his sixth studio album, Oriadé.",
-        "Verified report tracked directly from official coverage on [PHOTOS] Detty December: Davido, Other Stars Light Up L."
+        "The ban follows similar restrictions on previous instalments of the franchise in the Islamic Republic, also over their content.",
+        "Verified report tracked directly from official coverage on Iran Bans GTA VI Over Violence, Nudity- Gaming Regulato."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/19/photos-detty-december-davido-odumodublvck-chike-young-jonn-others-wow-fans-at-oriade-concert/",
-      "region": "Nigeria",
+      "source_url": "https://www.channelstv.com/2026/12/20/iran-bans-gta-vi-over-violence-nudity-gaming-regulator/",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/cd62f2194523.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/b56b4a820743.jpg"
     },
     {
-      "id": "150217fa10b8",
-      "title": "NPFL: Biffo reveals why Enyimba struggle, targets goalscoring revival",
-      "summary": "Biffo, who took charge less than a month ago, acknowledged that Enyimba's recent results have affected the players' confidence. The former Sporting Lagos, Abia Warriors, and Kwara United manager has made restoring belief within the squad one of his immediate priorities",
+      "id": "db7dd410a2ca",
+      "title": "NDLEA Arrests Asia-Bound Businessman With 67 Wraps Of Cocaine At Enugu Airport",
+      "summary": "“A search of the bag revealed three parcels of a potent strain of cannabis known as Loud, weighing 1.40 kilograms, wrapped in multiple layers of polythene.",
       "bullets": [
-        "Biffo, who took charge less than a month ago, acknowledged that Enyimba's recent results have affected the players' confidence.",
-        "The former Sporting Lagos, Abia Warriors, and Kwara United manager has made restoring belief within the squad one of his immediate priorities"
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/933693-npfl-biffo-reveals-why-enyimba-struggle-targets-goalscoring-revival.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/150217fa10b8.jpg"
-    },
-    {
-      "id": "a1e1d839d9b4",
-      "title": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night",
-      "summary": "Over 100,000 guests register for the three-day festival while musical star, Davido is to headline Monday's grand finale",
-      "bullets": [
-        "Over 100,000 guests register for the three-day festival while musical star, Davido is to headline Monday's grand finale",
-        "Verified report tracked directly from official coverage on UBA Locale opens in Lagos to massive crowd as 2Baba hea."
+        "“A search of the bag revealed three parcels of a potent strain of cannabis known as Loud, weighing 1.40 kilograms, wrapped in multiple layers of polythene.",
+        "Verified report tracked directly from official coverage on NDLEA Arrests Asia-Bound Businessman With 67 Wraps Of C."
       ],
       "numbers": [
-        "100,000"
+        "67",
+        "1.40"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/933684-uba-locale-opens-in-lagos-to-massive-crowd-as-2baba-headlines-opening-night.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/ndlea-arrests-asia-bound-businessman-with-67-wraps-of-cocaine-at-enugu-airport/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/a1e1d839d9b4.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/db7dd410a2ca.jpg"
     },
     {
-      "id": "740f47fc4e0b",
-      "title": "Tinubu thanks Kano residents after cancelled visit; promises return",
-      "summary": "He pledged to visit Kano soon to personally express his appreciation, adding, \"Kano has always stood with me. I will always stand with Kano.\"",
+      "id": "89b3db12341c",
+      "title": "Parents Of Zamfara Students In Cyprus Urge Gov Lawal To Settle ₦383.8m Tuition Debt",
+      "summary": "The association chairman recalled that the parents had previously raised the issue with the media in August 2024 and November 2025, appealing to the state government to intervene.",
       "bullets": [
-        "He pledged to visit Kano soon to personally express his appreciation, adding, \"Kano has always stood with me.",
-        "I will always stand with Kano.\""
+        "The association chairman recalled that the parents had previously raised the issue with the media in August 2024 and November 2025, appealing to the state government to intervene.",
+        "Verified report tracked directly from official coverage on Parents Of Zamfara Students In Cyprus Urge Gov Lawal To."
       ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/nwest/933681-tinubu-thanks-kano-residents-after-cancelled-visit-promises-return.html",
+      "numbers": [
+        "₦383.8",
+        "2024",
+        "2025"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/20/parents-of-zamfara-students-in-cyprus-urge-gov-lawal-to-settle-%e2%82%a6383-8m-tuition-debt/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/740f47fc4e0b.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/89b3db12341c.jpg"
     },
     {
-      "id": "14fe26a83a45",
-      "title": "Arsenal vs Man United: Tiger Beer takes match-day events to Enugu, Owerri",
-      "summary": "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
+      "id": "cddc28521bfd",
+      "title": "PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings",
+      "summary": "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010.",
       "bullets": [
-        "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
-        "Verified report tracked directly from official coverage on Arsenal vs Man United: Tiger Beer takes match-day event."
+        "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010.",
+        "Verified report tracked directly from official coverage on PREMIUM TIMES challenges Peter Obi to publish his asset."
       ],
-      "numbers": [],
+      "numbers": [
+        "2006",
+        "2010"
+      ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/933678-arsenal-vs-man-united-tiger-beer-takes-match-day-events-to-enugu-owerri.html",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html",
       "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/14fe26a83a45.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/cddc28521bfd.jpg"
     },
     {
-      "id": "5f8bd7ecc84b",
-      "title": "PFN speaks on Pastor Bolaji Idowu controversy",
-      "summary": "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
+      "id": "f4e6353790b7",
+      "title": "Netanyahu’s supporters continue violent protest against Israel’s government",
+      "summary": "The Times of Israel described Saturday night as the \"largest and most violent\" protest against Mr Eisenkot so far.",
       "bullets": [
-        "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
-        "Verified report tracked directly from official coverage on PFN speaks on Pastor Bolaji Idowu controversy."
+        "The Times of Israel described Saturday night as the \"largest and most violent\" protest against Mr Eisenkot so far.",
+        "Verified report tracked directly from official coverage on Netanyahu’s supporters continue violent protest against."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933675-pfn-speaks-on-pastor-bolaji-idowu-controversy.html",
+      "source_url": "https://www.premiumtimesng.com/foreign/933722-netanyahus-supporters-continue-violent-protest-against-israels-government.html",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/f4e6353790b7.jpg"
+    },
+    {
+      "id": "bc7eb308d6a4",
+      "title": "Why President Tinubu put the states at the centre of health reform, By Muhammad Ali Pate",
+      "summary": "Under the sector-wide approach, each state sets out its priorities in an annual health plan. Federal agencies and development partners indicate what they will fund. The governor can then see which services still need financing before submitting a budget to the state House of Assembly&#8230; Our Joint Annual Review in November showed that all 36 [&#8230;]",
+      "bullets": [
+        "Under the sector-wide approach, each state sets out its priorities in an annual health plan.",
+        "Federal agencies and development partners indicate what they will fund."
+      ],
+      "numbers": [
+        "8230",
+        "36"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/933714-why-president-tinubu-put-the-states-at-the-centre-of-health-reform-by-muhammad-ali-pate.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/bc7eb308d6a4.jpg"
+    },
+    {
+      "id": "c098a61417ef",
+      "title": "Jimmy Odukoya shows board’s approvals of ₦420 million church land sale",
+      "summary": "Mr Odukoya encouraged worshippers to photograph the presentation, saying allegations that he stole the proceeds had been used to ridicule him publicly",
+      "bullets": [
+        "Mr Odukoya encouraged worshippers to photograph the presentation, saying allegations that he stole the proceeds had been used to ridicule him publicly",
+        "Verified report tracked directly from official coverage on Jimmy Odukoya shows board’s approvals of ₦420 million c."
+      ],
+      "numbers": [
+        "₦420 million"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933717-jimmy-odukoya-shows-boards-approvals-of-%e2%82%a6420-million-church-land-sale.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/5f8bd7ecc84b.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/c098a61417ef.jpg"
     },
     {
-      "id": "b9eea165e3fe",
-      "title": "Osimhen, Leão working hard to return from injury – Galatasaray coach",
-      "summary": "Galatasaray coach Okan Buruk says Victor Osimhen and Rafael Leão are working to return from injury, but neither player will be rushed back. Read More: https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/",
+      "id": "a36f9d8e2d1c",
+      "title": "Nigerian indicted for citizenship fraud, multiple marriages in US",
+      "summary": "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time.",
       "bullets": [
-        "Galatasaray coach Okan Buruk says Victor Osimhen and Rafael Leão are working to return from injury, but neither player will be rushed back.",
-        "Read More: https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/"
+        "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time.",
+        "Verified report tracked directly from official coverage on Nigerian indicted for citizenship fraud, multiple marri."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/a36f9d8e2d1c.jpg"
+    },
+    {
+      "id": "e013b3df8330",
+      "title": "Six Nigerian pastors who made headlines for controversy",
+      "summary": "From Bolaji Idowu to TB Joshua, see six Nigerian pastors embroiled in controversy over misconduct allegations, court cases and police investigations. Read More: https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/",
+      "bullets": [
+        "From Bolaji Idowu to TB Joshua, see six Nigerian pastors embroiled in controversy over misconduct allegations, court cases and police investigations.",
+        "Read More: https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/"
       ],
       "numbers": [],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://punchng.com/six-nigerian-pastors-who-made-headlines-for-controversy/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T07:19:10.879282+00:00",
-      "image": "images/b9eea165e3fe.jpg"
+      "published_at": "2026-12-20T13:55:41.438420+00:00",
+      "image": "images/e013b3df8330.jpg"
     }
   ]
 }
