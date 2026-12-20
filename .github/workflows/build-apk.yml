@@ -30,7 +30,7 @@ jobs:
       - name: Initialize Capacitor & Generate Custom App Icon
         run: |
           mkdir -p www assets
-          cp index.html www/index.html
+          cp beats.html www/index.html
           cp icon.png assets/icon.png
           npm init -y
           npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/assets
@@ -41,7 +41,7 @@ jobs:
       - name: Configure Permissions
         run: |
           MANIFEST="android/app/src/main/AndroidManifest.xml"
-          sed -i 's|<application|<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />\n    <application android:usesCleartextTraffic="true"|g' $MANIFEST
+          sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />\n    <application android:usesCleartextTraffic="true"|g' $MANIFEST
 
       - name: Build APK
         run: |
