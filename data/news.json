@@ -1,110 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-20T01:31:54.394900+00:00",
-  "count": 44,
+  "updated_at": "2026-12-20T07:19:10.879282+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "6c10a559b77a",
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-      "bullets": [
-        "A schoolgirl in a sexually explicit photograph she never took.",
-        "Parents watching a video of a kidnapping that never happened."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/6c10a559b77a.jpg"
-    },
-    {
-      "id": "513c7cbd8158",
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-      "bullets": [
-        "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-        "Verified report tracked directly from official coverage on Newborn dies from extreme cold as storms batter displac."
-      ],
-      "numbers": [
-        "11",
-        "10"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "region": "Middle East & Asia",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/513c7cbd8158.jpg"
-    },
-    {
-      "id": "e472c3443740",
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-      "bullets": [
-        "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-        "Verified report tracked directly from official coverage on Lebanon warns of ‘vacuum we must avoid’ as UN peacekeep."
-      ],
-      "numbers": [
-        "1978"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/e472c3443740.jpg"
-    },
-    {
-      "id": "6f011d3dfc24",
-      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-      "bullets": [
-        "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-        "Verified report tracked directly from official coverage on Internet Governance Forum closes with call for inclusiv."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/6f011d3dfc24.jpg"
-    },
-    {
-      "id": "a3e3f4f35dc7",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-      "bullets": [
-        "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-        "Verified report tracked directly from official coverage on Guterres urges continued UN reform as he presents final."
-      ],
-      "numbers": [
-        "80"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/a3e3f4f35dc7.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -123,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -146,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -169,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -190,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -211,8 +109,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "e4ba65ba2a53",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "20",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/e4ba65ba2a53.jpg"
     },
     {
       "id": "3aef706ce35a",
@@ -234,7 +155,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/3aef706ce35a.jpg"
     },
     {
@@ -255,7 +176,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/ff9eeae4bfbb.jpg"
     },
     {
@@ -277,7 +198,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/91287f7932a5.jpg"
     },
     {
@@ -299,48 +220,88 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/00fac32ed732.jpg"
     },
     {
-      "id": "0ac13fac6620",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]",
+      "id": "08bd987f69e4",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "bullets": [
-        "researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
-        "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/0ac13fac6620.jpg"
-    },
-    {
-      "id": "db7d0fd2d05e",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "bullets": [
-        "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-        "Verified report tracked directly from official coverage on Romania accuses Russia of attacking three cargo ships i."
+        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+        "Verified report tracked directly from official coverage on Dozens injured as Israel anti-government protests turn ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/08bd987f69e4.jpg"
+    },
+    {
+      "id": "6b0a87e335b3",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "bullets": [
+        "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+        "Verified report tracked directly from official coverage on Serbia seeks international help to investigate factory ."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/db7d0fd2d05e.jpg"
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/6b0a87e335b3.jpg"
+    },
+    {
+      "id": "de2191c03641",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "bullets": [
+        "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+        "Verified report tracked directly from official coverage on Australia's Home Affairs department hit in latest wave ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/de2191c03641.jpg"
+    },
+    {
+      "id": "7e01a8317ca2",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "bullets": [
+        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+        "Verified report tracked directly from official coverage on Vance calls out hecklers as he's booed at conservative ."
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/7e01a8317ca2.jpg"
     },
     {
       "id": "1db22a726f10",
@@ -362,48 +323,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/1db22a726f10.jpg"
-    },
-    {
-      "id": "7885ea0a95f7",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "bullets": [
-        "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-        "Verified report tracked directly from official coverage on Ukraine says it has identified suspect in Kyiv car bomb."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/7885ea0a95f7.jpg"
-    },
-    {
-      "id": "2f645286d3e5",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "bullets": [
-        "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-        "Verified report tracked directly from official coverage on Anglo American copper mine in Chile ordered to suspend ."
-      ],
-      "numbers": [
-        "10"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/2f645286d3e5.jpg"
     },
     {
       "id": "301ccc59c07f",
@@ -414,14 +335,14 @@
         "Verified report tracked directly from official coverage on US says thousands of Somali refugees could be deported."
       ],
       "numbers": [],
-      "source": "BBC World",
+      "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
       "region": "West Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
@@ -440,7 +361,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/d21256a44f82.jpg"
     },
     {
@@ -459,7 +380,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
     },
     {
@@ -478,7 +399,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/0494766da7dc.jpg"
     },
     {
@@ -497,103 +418,108 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/e98ffaa27afd.jpg"
     },
     {
-      "id": "17d5c338a423",
-      "title": "Iraqi militias protest government disarmament order",
-      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "id": "cbdcf0e97dea",
+      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+      "summary": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
       "bullets": [
-        "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-        "Verified report tracked directly from official coverage on Iraqi militias protest government disarmament order."
+        "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+        "Verified report tracked directly from official coverage on Raphinha brace helps 10-man Barcelona beat Sociedad and."
       ],
-      "numbers": [],
+      "numbers": [
+        "10",
+        "11"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/17d5c338a423.jpg"
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/cbdcf0e97dea.jpg"
     },
     {
-      "id": "acc05a144506",
-      "title": "Jordan to execute three men for deadly church attack, state media say",
-      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "id": "4652143fa0e3",
+      "title": "Africa is not poor, but much of its wealth goes uncounted",
+      "summary": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
       "bullets": [
-        "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-        "Verified report tracked directly from official coverage on Jordan to execute three men for deadly church attack, s."
+        "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
+        "Verified report tracked directly from official coverage on Africa is not poor, but much of its wealth goes uncount."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/acc05a144506.jpg"
-    },
-    {
-      "id": "798583d8605b",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "bullets": [
-        "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-        "Verified report tracked directly from official coverage on Cuban president warns of ‘Hell on Earth’ if US invades."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/798583d8605b.jpg"
-    },
-    {
-      "id": "c1c17cb04995",
-      "title": "Anti-govt protests erupt in Israel",
-      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-      "bullets": [
-        "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-        "Verified report tracked directly from official coverage on Anti-govt protests erupt in Israel."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/c1c17cb04995.jpg"
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/4652143fa0e3.jpg"
     },
     {
-      "id": "0a1d322b4b61",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "id": "dd15ac65deaa",
+      "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+      "summary": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
       "bullets": [
-        "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-        "Verified report tracked directly from official coverage on Iran war live: Tehran warns US of ‘greater’ risks if fi."
+        "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
+        "Verified report tracked directly from official coverage on Mexico’s Zapatistas join march for the country’s disapp."
+      ],
+      "numbers": [
+        "1,500"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/dd15ac65deaa.jpg"
+    },
+    {
+      "id": "da87dfd88e15",
+      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "summary": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+      "bullets": [
+        "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+        "Verified report tracked directly from official coverage on Heavy rain triggers powerful mudslide in Ecuador."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
-      "image": "images/0a1d322b4b61.jpg"
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/da87dfd88e15.jpg"
+    },
+    {
+      "id": "95773bada7e8",
+      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+      "bullets": [
+        "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+        "Verified report tracked directly from official coverage on Virat Kohli, Shubman Gill tons guide India to ODI serie."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/95773bada7e8.jpg"
     },
     {
       "id": "e0b0eb5bb118",
@@ -611,7 +537,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/e0b0eb5bb118.jpg"
     },
     {
@@ -630,7 +556,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/eadb515e52d3.jpg"
     },
     {
@@ -649,7 +575,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/6e0a8a10370a.jpg"
     },
     {
@@ -670,7 +596,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/5ba6921630fb.jpg"
     },
     {
@@ -689,8 +615,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/cd62f2194523.jpg"
+    },
+    {
+      "id": "150217fa10b8",
+      "title": "NPFL: Biffo reveals why Enyimba struggle, targets goalscoring revival",
+      "summary": "Biffo, who took charge less than a month ago, acknowledged that Enyimba's recent results have affected the players' confidence. The former Sporting Lagos, Abia Warriors, and Kwara United manager has made restoring belief within the squad one of his immediate priorities",
+      "bullets": [
+        "Biffo, who took charge less than a month ago, acknowledged that Enyimba's recent results have affected the players' confidence.",
+        "The former Sporting Lagos, Abia Warriors, and Kwara United manager has made restoring belief within the squad one of his immediate priorities"
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/sports/football/933693-npfl-biffo-reveals-why-enyimba-struggle-targets-goalscoring-revival.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/150217fa10b8.jpg"
     },
     {
       "id": "a1e1d839d9b4",
@@ -710,7 +655,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/a1e1d839d9b4.jpg"
     },
     {
@@ -729,8 +674,65 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
       "image": "images/740f47fc4e0b.jpg"
+    },
+    {
+      "id": "14fe26a83a45",
+      "title": "Arsenal vs Man United: Tiger Beer takes match-day events to Enugu, Owerri",
+      "summary": "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
+      "bullets": [
+        "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
+        "Verified report tracked directly from official coverage on Arsenal vs Man United: Tiger Beer takes match-day event."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/sports/football/933678-arsenal-vs-man-united-tiger-beer-takes-match-day-events-to-enugu-owerri.html",
+      "region": "Nigeria",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/14fe26a83a45.jpg"
+    },
+    {
+      "id": "5f8bd7ecc84b",
+      "title": "PFN speaks on Pastor Bolaji Idowu controversy",
+      "summary": "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
+      "bullets": [
+        "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
+        "Verified report tracked directly from official coverage on PFN speaks on Pastor Bolaji Idowu controversy."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933675-pfn-speaks-on-pastor-bolaji-idowu-controversy.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/5f8bd7ecc84b.jpg"
+    },
+    {
+      "id": "b9eea165e3fe",
+      "title": "Osimhen, Leão working hard to return from injury – Galatasaray coach",
+      "summary": "Galatasaray coach Okan Buruk says Victor Osimhen and Rafael Leão are working to return from injury, but neither player will be rushed back. Read More: https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/",
+      "bullets": [
+        "Galatasaray coach Okan Buruk says Victor Osimhen and Rafael Leão are working to return from injury, but neither player will be rushed back.",
+        "Read More: https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/osimhen-leao-working-hard-to-return-from-injury-galatasaray-coach/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T07:19:10.879282+00:00",
+      "image": "images/b9eea165e3fe.jpg"
     }
   ]
 }
