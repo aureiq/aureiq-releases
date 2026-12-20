@@ -1,8 +1,110 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-19T22:48:31.904019+00:00",
-  "count": 34,
+  "updated_at": "2026-12-20T01:31:54.394900+00:00",
+  "count": 44,
   "stories": [
+    {
+      "id": "6c10a559b77a",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+      "bullets": [
+        "A schoolgirl in a sexually explicit photograph she never took.",
+        "Parents watching a video of a kidnapping that never happened."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/6c10a559b77a.jpg"
+    },
+    {
+      "id": "513c7cbd8158",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "bullets": [
+        "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+        "Verified report tracked directly from official coverage on Newborn dies from extreme cold as storms batter displac."
+      ],
+      "numbers": [
+        "11",
+        "10"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "region": "Middle East & Asia",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/513c7cbd8158.jpg"
+    },
+    {
+      "id": "e472c3443740",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "bullets": [
+        "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+        "Verified report tracked directly from official coverage on Lebanon warns of ‘vacuum we must avoid’ as UN peacekeep."
+      ],
+      "numbers": [
+        "1978"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/e472c3443740.jpg"
+    },
+    {
+      "id": "6f011d3dfc24",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+      "bullets": [
+        "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+        "Verified report tracked directly from official coverage on Internet Governance Forum closes with call for inclusiv."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/6f011d3dfc24.jpg"
+    },
+    {
+      "id": "a3e3f4f35dc7",
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+      "bullets": [
+        "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+        "Verified report tracked directly from official coverage on Guterres urges continued UN reform as he presents final."
+      ],
+      "numbers": [
+        "80"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/a3e3f4f35dc7.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +123,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +146,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +169,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +190,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +211,117 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "3aef706ce35a",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "19",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/3aef706ce35a.jpg"
+    },
+    {
+      "id": "ff9eeae4bfbb",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
+      "bullets": [
+        "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+        "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/ff9eeae4bfbb.jpg"
+    },
+    {
+      "id": "91287f7932a5",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+      "bullets": [
+        "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+        "Verified report tracked directly from official coverage on Space Technology Early Stage Innovations Smallsat Techn."
+      ],
+      "numbers": [
+        "26",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/91287f7932a5.jpg"
+    },
+    {
+      "id": "00fac32ed732",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]",
+      "bullets": [
+        "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
+        "Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]"
+      ],
+      "numbers": [
+        "160",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/00fac32ed732.jpg"
+    },
+    {
+      "id": "0ac13fac6620",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]",
+      "bullets": [
+        "researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+        "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/0ac13fac6620.jpg"
     },
     {
       "id": "db7d0fd2d05e",
@@ -128,7 +339,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/db7d0fd2d05e.jpg"
     },
     {
@@ -151,7 +362,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/1db22a726f10.jpg"
     },
     {
@@ -170,7 +381,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/7885ea0a95f7.jpg"
     },
     {
@@ -191,7 +402,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/2f645286d3e5.jpg"
     },
     {
@@ -210,7 +421,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
@@ -229,7 +440,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/d21256a44f82.jpg"
     },
     {
@@ -248,7 +459,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/1f2f9fdb24fc.jpg"
     },
     {
@@ -267,7 +478,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/0494766da7dc.jpg"
     },
     {
@@ -286,105 +497,103 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/e98ffaa27afd.jpg"
     },
     {
-      "id": "77e6846c3c3d",
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+      "id": "17d5c338a423",
+      "title": "Iraqi militias protest government disarmament order",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
       "bullets": [
-        "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-        "Verified report tracked directly from official coverage on Arsenal vs Manchester United: Premier League – teams, p."
+        "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+        "Verified report tracked directly from official coverage on Iraqi militias protest government disarmament order."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/77e6846c3c3d.jpg"
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/17d5c338a423.jpg"
     },
     {
-      "id": "071345459ebf",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "id": "acc05a144506",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
       "bullets": [
-        "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-        "Verified report tracked directly from official coverage on Bangladeshi forces kill five and injure 61 at pro-Sheik."
-      ],
-      "numbers": [
-        "61"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/071345459ebf.jpg"
-    },
-    {
-      "id": "9aa7bd2dbaa7",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-      "bullets": [
-        "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-        "Verified report tracked directly from official coverage on Police fire tear gas as anti-government protests sweep ."
+        "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+        "Verified report tracked directly from official coverage on Jordan to execute three men for deadly church attack, s."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/9aa7bd2dbaa7.jpg"
-    },
-    {
-      "id": "ea1590784e92",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "bullets": [
-        "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-        "Verified report tracked directly from official coverage on Three survivors rescued after US boat strike in Pacific."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/ea1590784e92.jpg"
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/acc05a144506.jpg"
     },
     {
-      "id": "6fb89b89c28b",
-      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "id": "798583d8605b",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
       "bullets": [
-        "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-        "Verified report tracked directly from official coverage on Cuba’s leader warns of ‘hell on earth’ if attacked as t."
+        "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+        "Verified report tracked directly from official coverage on Cuban president warns of ‘Hell on Earth’ if US invades."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/6fb89b89c28b.jpg"
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/798583d8605b.jpg"
+    },
+    {
+      "id": "c1c17cb04995",
+      "title": "Anti-govt protests erupt in Israel",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "bullets": [
+        "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+        "Verified report tracked directly from official coverage on Anti-govt protests erupt in Israel."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/c1c17cb04995.jpg"
+    },
+    {
+      "id": "0a1d322b4b61",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "bullets": [
+        "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+        "Verified report tracked directly from official coverage on Iran war live: Tehran warns US of ‘greater’ risks if fi."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
+      "image": "images/0a1d322b4b61.jpg"
     },
     {
       "id": "e0b0eb5bb118",
@@ -402,7 +611,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/e0b0eb5bb118.jpg"
     },
     {
@@ -421,7 +630,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/eadb515e52d3.jpg"
     },
     {
@@ -440,7 +649,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/6e0a8a10370a.jpg"
     },
     {
@@ -461,7 +670,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/5ba6921630fb.jpg"
     },
     {
@@ -480,7 +689,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/cd62f2194523.jpg"
     },
     {
@@ -501,7 +710,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/a1e1d839d9b4.jpg"
     },
     {
@@ -520,169 +729,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
+      "published_at": "2026-12-20T01:31:54.394900+00:00",
       "image": "images/740f47fc4e0b.jpg"
-    },
-    {
-      "id": "14fe26a83a45",
-      "title": "Arsenal vs Man United: Tiger Beer takes match-day events to Enugu, Owerri",
-      "summary": "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
-      "bullets": [
-        "The brand will host football viewing events in the two south-eastern cities as part of its 'Uncage Your Tiger' campaign",
-        "Verified report tracked directly from official coverage on Arsenal vs Man United: Tiger Beer takes match-day event."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/933678-arsenal-vs-man-united-tiger-beer-takes-match-day-events-to-enugu-owerri.html",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/14fe26a83a45.jpg"
-    },
-    {
-      "id": "5f8bd7ecc84b",
-      "title": "PFN speaks on Pastor Bolaji Idowu controversy",
-      "summary": "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
-      "bullets": [
-        "Pastor Idowu has also remained silent publicly on the allegations but continues to carry out his pastoral duties",
-        "Verified report tracked directly from official coverage on PFN speaks on Pastor Bolaji Idowu controversy."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933675-pfn-speaks-on-pastor-bolaji-idowu-controversy.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/5f8bd7ecc84b.jpg"
-    },
-    {
-      "id": "7a1f6952ac19",
-      "title": "VP Shettima seeks Kano voters’ support in 2027",
-      "summary": "Represented by Vice President Kashim Shettima at the APC presidential campaign rally in Kano on Saturday, Mr Tinubu said Kano people were known for keeping their promises and supporting governments that delivered tangible progress",
-      "bullets": [
-        "Represented by Vice President Kashim Shettima at the APC presidential campaign rally in Kano on Saturday, Mr Tinubu said Kano people were known for keeping their promises and supporting governments that delivered tangible progress",
-        "Verified report tracked directly from official coverage on VP Shettima seeks Kano voters’ support in 2027."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/nwest/933666-vp-shettima-seeks-kano-voters-support-in-2027.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/7a1f6952ac19.jpg"
-    },
-    {
-      "id": "683e6695f76d",
-      "title": "Six police injured at protests against new Israeli govt",
-      "summary": "Six Israeli police officers were wounded as Netanyahu supporters rallied in Tel Aviv against new prime minister Gadi Eisenkot's coalition government. Read More: https://punchng.com/six-police-injured-at-protests-against-new-israeli-govt/",
-      "bullets": [
-        "Six Israeli police officers were wounded as Netanyahu supporters rallied in Tel Aviv against new prime minister Gadi Eisenkot's coalition government.",
-        "Read More: https://punchng.com/six-police-injured-at-protests-against-new-israeli-govt/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/six-police-injured-at-protests-against-new-israeli-govt/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/683e6695f76d.jpg"
-    },
-    {
-      "id": "a8405e5f2f8a",
-      "title": "EPL: Haaland matches Shearer’s Premier League record with 150 goal involvements",
-      "summary": "Erling Haaland matches Alan Shearer's Premier League record with 150 goal involvements in 148 appearances, scoring twice in Man City's 2-1 win over Hull. Read More: https://punchng.com/epl-haaland-matches-shearers-premier-league-record-with-150-goal-involvements/",
-      "bullets": [
-        "Erling Haaland matches Alan Shearer's Premier League record with 150 goal involvements in 148 appearances, scoring twice in Man City's 2-1 win over Hull.",
-        "Read More: https://punchng.com/epl-haaland-matches-shearers-premier-league-record-with-150-goal-involvements/"
-      ],
-      "numbers": [
-        "150",
-        "148"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/epl-haaland-matches-shearers-premier-league-record-with-150-goal-involvements/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/a8405e5f2f8a.jpg"
-    },
-    {
-      "id": "f875266c402e",
-      "title": "Set boundaries on social media, Soludo’s wife tells students",
-      "summary": "Anambra First Lady Nonye Soludo urges students to set social media boundaries and speak up against cyberbullying at the maiden schools debate in Awka. Read More: https://punchng.com/set-boundaries-on-social-media-soludos-wife-tells-students/",
-      "bullets": [
-        "Anambra First Lady Nonye Soludo urges students to set social media boundaries and speak up against cyberbullying at the maiden schools debate in Awka.",
-        "Read More: https://punchng.com/set-boundaries-on-social-media-soludos-wife-tells-students/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/set-boundaries-on-social-media-soludos-wife-tells-students/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/f875266c402e.jpg"
-    },
-    {
-      "id": "065d7a131861",
-      "title": "Suspected cattle rustlers steal 43 cows in Osun, police recover 28",
-      "summary": "Osun police say they recovered 28 of 43 cows stolen by suspected cattle rustlers at a farm in Omi Obu village, as the search for the remaining 15 continues Read More: https://punchng.com/suspected-cattle-rustlers-steal-43-cows-in-osun-police-recover-28/",
-      "bullets": [
-        "Osun police say they recovered 28 of 43 cows stolen by suspected cattle rustlers at a farm in Omi Obu village, as the search for the remaining 15 continues Read More: https://punchng.com/suspected-cattle-rustlers-steal-43-cows-in-osun-police-recover-28/",
-        "Verified report tracked directly from official coverage on Suspected cattle rustlers steal 43 cows in Osun, police."
-      ],
-      "numbers": [
-        "43",
-        "28",
-        "15"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/suspected-cattle-rustlers-steal-43-cows-in-osun-police-recover-28/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/065d7a131861.jpg"
-    },
-    {
-      "id": "f622bfdcbcfb",
-      "title": "Lagos warns petrol stations against overcharging, under-dispensing fuel",
-      "summary": "Lagos State warns petrol stations and gas retailers against overcharging and under-dispensing fuel, urging consumers to report cases to LASCOPA. Read More: https://punchng.com/lagos-warns-petrol-stations-against-overcharging-under-dispensing-fuel/",
-      "bullets": [
-        "Lagos State warns petrol stations and gas retailers against overcharging and under-dispensing fuel, urging consumers to report cases to LASCOPA.",
-        "Read More: https://punchng.com/lagos-warns-petrol-stations-against-overcharging-under-dispensing-fuel/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/lagos-warns-petrol-stations-against-overcharging-under-dispensing-fuel/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-19T22:48:31.904019+00:00",
-      "image": "images/f622bfdcbcfb.jpg"
     }
   ]
 }
