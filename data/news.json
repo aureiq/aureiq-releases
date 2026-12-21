@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-20T21:59:39.313925+00:00",
-  "count": 44,
+  "updated_at": "2026-12-21T00:57:05.572515+00:00",
+  "count": 39,
   "stories": [
     {
       "id": "e81dbf8e5869",
@@ -19,7 +19,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/e81dbf8e5869.jpg"
     },
     {
@@ -38,7 +38,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/6c10a559b77a.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/513c7cbd8158.jpg"
     },
     {
@@ -81,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/e472c3443740.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/6f011d3dfc24.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,119 +209,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/860d21cf8ac1.jpg"
-    },
-    {
-      "id": "e4ba65ba2a53",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "20",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/e4ba65ba2a53.jpg"
-    },
-    {
-      "id": "3aef706ce35a",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "19",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/3aef706ce35a.jpg"
-    },
-    {
-      "id": "ff9eeae4bfbb",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
-      "bullets": [
-        "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
-        "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/ff9eeae4bfbb.jpg"
-    },
-    {
-      "id": "91287f7932a5",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-      "bullets": [
-        "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-        "Verified report tracked directly from official coverage on Space Technology Early Stage Innovations Smallsat Techn."
-      ],
-      "numbers": [
-        "26",
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/91287f7932a5.jpg"
-    },
-    {
-      "id": "00fac32ed732",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]",
-      "bullets": [
-        "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months.",
-        "Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]"
-      ],
-      "numbers": [
-        "160",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/00fac32ed732.jpg"
     },
     {
       "id": "79e16731f75d",
@@ -339,7 +228,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/79e16731f75d.jpg"
     },
     {
@@ -358,7 +247,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/6a2fdca8c633.jpg"
     },
     {
@@ -377,7 +266,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/5ec779a7443e.jpg"
     },
     {
@@ -398,7 +287,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/6b0a87e335b3.jpg"
     },
     {
@@ -419,7 +308,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/20345be63cbc.jpg"
     },
     {
@@ -438,7 +327,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/a3ed037523cf.jpg"
     },
     {
@@ -457,7 +346,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
@@ -476,7 +365,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/d21256a44f82.jpg"
     },
     {
@@ -495,110 +384,107 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/eccd1784289e.jpg"
     },
     {
-      "id": "0c37c445d988",
-      "title": "What will the end of the UN mission in Lebanon mean?",
-      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "id": "d6e3840776b8",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "summary": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
       "bullets": [
-        "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-        "Verified report tracked directly from official coverage on What will the end of the UN mission in Lebanon mean?."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/0c37c445d988.jpg"
-    },
-    {
-      "id": "74c3b6a58833",
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-      "bullets": [
-        "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-        "Verified report tracked directly from official coverage on Jerusalem’s Latin Patriarch leads pre-Christmas Mass in."
+        "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
+        "Verified report tracked directly from official coverage on Cyberattack targets Libya’s government websites, disrup."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/d6e3840776b8.jpg"
+    },
+    {
+      "id": "23eee6ac7141",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "bullets": [
+        "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+        "Verified report tracked directly from official coverage on Why Mahamid Arabs are fleeing Niger for Nigeria."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/23eee6ac7141.jpg"
+    },
+    {
+      "id": "0c75e50c6cf1",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "summary": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "bullets": [
+        "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+        "Verified report tracked directly from official coverage on Iran war live: Araghchi says Iranians will not kneel de."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/74c3b6a58833.jpg"
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/0c75e50c6cf1.jpg"
     },
     {
-      "id": "7008b7f3d78f",
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "id": "51bcca5873a1",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
       "bullets": [
-        "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-        "Verified report tracked directly from official coverage on Local New York governments sue Trump over Lake Ontario ."
+        "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+        "Verified report tracked directly from official coverage on Students narrowly escape university fire in Hama, Syria."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/7008b7f3d78f.jpg"
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/51bcca5873a1.jpg"
     },
     {
-      "id": "c0604fb52947",
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "summary": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "id": "ce9f71640030",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
       "bullets": [
-        "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-        "Verified report tracked directly from official coverage on Who is Iran’s new oil minister, Hamid Bovard?."
+        "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+        "Verified report tracked directly from official coverage on Lebanon’s PM reacts after shooting death at Hezbollah p."
       ],
-      "numbers": [
-        "039"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/c0604fb52947.jpg"
-    },
-    {
-      "id": "f12064a64ddf",
-      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-      "bullets": [
-        "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-        "Verified report tracked directly from official coverage on US Senate fails to pass defence policy budget maybe bre."
-      ],
-      "numbers": [
-        "65",
-        "$1.15 trillion"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
       "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
-      "image": "images/f12064a64ddf.jpg"
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/ce9f71640030.jpg"
     },
     {
       "id": "dba0b7f907c3",
@@ -618,7 +504,7 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/dba0b7f907c3.jpg"
     },
     {
@@ -639,7 +525,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/ed43e0097101.jpg"
     },
     {
@@ -658,7 +544,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/a26b8faf45f7.jpg"
     },
     {
@@ -679,7 +565,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/142ea32755c2.jpg"
     },
     {
@@ -700,7 +586,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/3a734db534be.jpg"
     },
     {
@@ -719,7 +605,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/082729948689.jpg"
     },
     {
@@ -743,8 +629,107 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-20T21:59:39.313925+00:00",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
       "image": "images/5506004e4eaa.jpg"
+    },
+    {
+      "id": "3ba6e595b2ee",
+      "title": "NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win",
+      "summary": "Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers.",
+      "bullets": [
+        "Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers.",
+        "Verified report tracked directly from official coverage on NPFL: Rivers United overtake Rangers as Pillars shake u."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/933805-npfl-rivers-united-overtake-rangers-as-pillars-shake-up-title-race-with-away-win.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/3ba6e595b2ee.jpg"
+    },
+    {
+      "id": "ec45fd7d1e09",
+      "title": "‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo",
+      "summary": "A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story. He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional [&#8230;]",
+      "bullets": [
+        "A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story.",
+        "He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional [&#8230;]"
+      ],
+      "numbers": [
+        "30",
+        "2021",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/933802-opposition-columnist-as-a-goat-in-the-lions-den-by-festus-adedayo.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/ec45fd7d1e09.jpg"
+    },
+    {
+      "id": "71e1f1702b0a",
+      "title": "Sanwo-Olu orders probe into FESTAC gas explosion",
+      "summary": "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support.",
+      "bullets": [
+        "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support.",
+        "Verified report tracked directly from official coverage on Sanwo-Olu orders probe into FESTAC gas explosion."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/71e1f1702b0a.jpg"
+    },
+    {
+      "id": "544db7179aaf",
+      "title": "OK Movement founder, NDC camp clash over leadership",
+      "summary": "OK Movement founder John Ughulu threatens legal action against the NDC and Obi supporters over alleged impersonation in a widening leadership crisis. Read More: https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/",
+      "bullets": [
+        "OK Movement founder John Ughulu threatens legal action against the NDC and Obi supporters over alleged impersonation in a widening leadership crisis.",
+        "Read More: https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/544db7179aaf.jpg"
+    },
+    {
+      "id": "69a5b488510a",
+      "title": "Obi’s camp demands Tinubu’s financial records over account row",
+      "summary": "The camp of the Nigeria Democratic Congress presidential candidate, Peter Obi, has challenged President Bola Tinubu to disclose his financial records and sources of wealth amid allegations that the… Read More: https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/",
+      "bullets": [
+        "The camp of the Nigeria Democratic Congress presidential candidate, Peter Obi, has challenged President Bola Tinubu to disclose his financial records and sources of wealth amid allegations that the… Read More: https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/",
+        "Verified report tracked directly from official coverage on Obi’s camp demands Tinubu’s financial records over acco."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "image": "images/69a5b488510a.jpg"
     }
   ]
 }
