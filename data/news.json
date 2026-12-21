@@ -1,8 +1,108 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-21T16:25:46.409960+00:00",
-  "count": 40,
+  "updated_at": "2026-12-21T23:21:28.764185+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "4a89e6a40836",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+      "bullets": [
+        "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+        "Verified report tracked directly from official coverage on World News in Brief: Deadly attacks on Zaporizhzhia, dr."
+      ],
+      "numbers": [
+        "10",
+        "70"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/4a89e6a40836.jpg"
+    },
+    {
+      "id": "6705ff9051b6",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+      "bullets": [
+        "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+        "Verified report tracked directly from official coverage on Security Council recommends Catherine Pollard as Careta."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/6705ff9051b6.jpg"
+    },
+    {
+      "id": "a663b7ae79b7",
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+      "bullets": [
+        "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+        "Verified report tracked directly from official coverage on ‘Real’ risk of security vacuum as UN peacekeepers prepa."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/a663b7ae79b7.jpg"
+    },
+    {
+      "id": "a6ed57d01550",
+      "title": "Famine projected in three areas of South Sudan by March",
+      "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+      "bullets": [
+        "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+        "Verified report tracked directly from official coverage on Famine projected in three areas of South Sudan by March."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/a6ed57d01550.jpg"
+    },
+    {
+      "id": "133bfb8de397",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+      "bullets": [
+        "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising.",
+        "The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/133bfb8de397.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,217 +209,205 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "5487159ac27c",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "id": "43a1920e4020",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]",
       "bullets": [
-        "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-        "Verified report tracked directly from official coverage on NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’."
+        "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+        "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]"
       ],
-      "numbers": [],
+      "numbers": [
+        "$160 million",
+        "8230"
+      ],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/5487159ac27c.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/43a1920e4020.jpg"
     },
     {
-      "id": "d5cf2582bc30",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]",
+      "id": "6e1154825caa",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
+        "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]"
       ],
       "numbers": [
-        "2026",
-        "21",
-        "1365",
         "8230"
       ],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/d5cf2582bc30.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/6e1154825caa.jpg"
     },
     {
-      "id": "e4ba65ba2a53",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+      "id": "67b763e776bd",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+        "Verified report tracked directly from official coverage on NASA Looks Ahead to Moon Base Mission Control."
       ],
-      "numbers": [
-        "2026",
-        "20",
-        "8230"
-      ],
+      "numbers": [],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/e4ba65ba2a53.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/67b763e776bd.jpg"
     },
     {
-      "id": "3aef706ce35a",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "id": "7291c75b6499",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+        "Verified report tracked directly from official coverage on NASA Learned How to Fly Spacecraft for Decades on Singl."
       ],
-      "numbers": [
-        "2026",
-        "19",
-        "8230"
-      ],
+      "numbers": [],
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/3aef706ce35a.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/7291c75b6499.jpg"
     },
     {
-      "id": "ff9eeae4bfbb",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
+      "id": "e19155fbff4e",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
       "bullets": [
-        "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
-        "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]"
+        "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it.",
+        "Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all."
       ],
       "numbers": [
-        "8230"
+        "2026"
       ],
       "source": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "source_url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
       "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/ff9eeae4bfbb.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/e19155fbff4e.jpg"
     },
     {
-      "id": "9b1a8fd6ecc4",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "id": "611c21b4bf8c",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "bullets": [
-        "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "Verified report tracked directly from official coverage on China vows measures against US laws to restrict AI chip."
+        "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "Verified report tracked directly from official coverage on US Congress passes AI chip export restrictions in wake ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/9b1a8fd6ecc4.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/611c21b4bf8c.jpg"
     },
     {
-      "id": "80a1bd5691ce",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "id": "a382b78ff544",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
       "bullets": [
-        "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-        "Verified report tracked directly from official coverage on Four Seasons singer Frankie Valli dies aged 92."
+        "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+        "Verified report tracked directly from official coverage on Ukrainians in 'tormented city' see life upended by Russ."
       ],
-      "numbers": [
-        "92",
-        "60",
-        "70"
-      ],
+      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/a382b78ff544.jpg"
+    },
+    {
+      "id": "9b52dfeba50d",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "bullets": [
+        "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "Verified report tracked directly from official coverage on Large mosaic unearthed at school where Aristotle taught."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/80a1bd5691ce.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/9b52dfeba50d.jpg"
     },
     {
-      "id": "e488c4b736f2",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "id": "d228d6b96ec8",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "bullets": [
-        "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-        "Verified report tracked directly from official coverage on European investigators to help Serbia establish cause o."
+        "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+        "Verified report tracked directly from official coverage on Israeli strikes in Gaza kill seven, health officials sa."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/e488c4b736f2.jpg"
-    },
-    {
-      "id": "33dd0cd022c9",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "bullets": [
-        "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "Verified report tracked directly from official coverage on Ukraine says strikes on Putin's Crimean Bridge halted r."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/33dd0cd022c9.jpg"
-    },
-    {
-      "id": "adfff7a31d4f",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "bullets": [
-        "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-        "Verified report tracked directly from official coverage on Drug-carrying drones leave India's Punjab gripped by fe."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/adfff7a31d4f.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/d228d6b96ec8.jpg"
+    },
+    {
+      "id": "7cd72bdee72b",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "bullets": [
+        "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+        "Verified report tracked directly from official coverage on Two polar bears killed in Iceland after rare sighting i."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/7cd72bdee72b.jpg"
     },
     {
       "id": "1e13654fda9b",
@@ -337,7 +425,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/1e13654fda9b.jpg"
     },
     {
@@ -356,7 +444,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/06493c725b25.jpg"
     },
     {
@@ -375,7 +463,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/a3ed037523cf.jpg"
     },
     {
@@ -396,7 +484,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/20345be63cbc.jpg"
     },
     {
@@ -415,329 +503,225 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
-      "id": "e788a39f3bfe",
-      "title": "Serbian police arrest former PM and eight others over corruption",
-      "summary": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+      "id": "a77314662ead",
+      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
       "bullets": [
-        "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
-        "Verified report tracked directly from official coverage on Serbian police arrest former PM and eight others over c."
+        "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+        "Verified report tracked directly from official coverage on Boat carrying ‘over a dozen migrants’ reaches San Diego."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
       "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/e788a39f3bfe.jpg"
-    },
-    {
-      "id": "6fc9f053a6c5",
-      "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-      "summary": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
-      "bullets": [
-        "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
-        "Verified report tracked directly from official coverage on Netanyahu says Israel must strike Iran ‘with or without."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/6fc9f053a6c5.jpg"
-    },
-    {
-      "id": "e58c270f77ea",
-      "title": "Is UK PM Andy Burnham on track to end homelessness?",
-      "summary": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
-      "bullets": [
-        "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
-        "Verified report tracked directly from official coverage on Is UK PM Andy Burnham on track to end homelessness?."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
-      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/e58c270f77ea.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/a77314662ead.jpg"
     },
     {
-      "id": "bc737785ee63",
-      "title": "At least three killed after Israel shells UNRWA building in Gaza",
-      "summary": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+      "id": "4130749e02cd",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
       "bullets": [
-        "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-        "Verified report tracked directly from official coverage on At least three killed after Israel shells UNRWA buildin."
+        "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+        "Verified report tracked directly from official coverage on US House votes to tighten AI chip exports to China amid."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/bc737785ee63.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/4130749e02cd.jpg"
     },
     {
-      "id": "057b2075d501",
-      "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
-      "summary": "Government faces uphill struggle to fulfil PM&#039;s pledge to get rough sleepers off the streets in time for Christmas.",
+      "id": "64955e80ffb2",
+      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
       "bullets": [
-        "Government faces uphill struggle to fulfil PM&#039;s pledge to get rough sleepers off the streets in time for Christmas.",
-        "Verified report tracked directly from official coverage on ‘We often work through a lot of trauma’: Homelessness r."
+        "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+        "Verified report tracked directly from official coverage on Famine threatens South Sudan as millions face worsening."
       ],
       "numbers": [
-        "039"
+        "2027"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/64955e80ffb2.jpg"
+    },
+    {
+      "id": "4359503cd266",
+      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+      "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+      "bullets": [
+        "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+        "Verified report tracked directly from official coverage on Venezuela’s jailed dissidents absent from Christmas cel."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/057b2075d501.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/4359503cd266.jpg"
     },
     {
-      "id": "da1e2e6f9aed",
-      "title": "Osun LG Dispute: Police Urge Calm, Warn Politicians Against Violence",
-      "summary": "The police urged all parties to channel their grievances to appropriate quarters or legal means to resolve the issue amicably.",
+      "id": "be146c8d9349",
+      "title": "Manchester United go rock bottom of the Premier League",
+      "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
       "bullets": [
-        "The police urged all parties to channel their grievances to appropriate quarters or legal means to resolve the issue amicably.",
-        "Verified report tracked directly from official coverage on Osun LG Dispute: Police Urge Calm, Warn Politicians Aga."
+        "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
+        "Verified report tracked directly from official coverage on Manchester United go rock bottom of the Premier League."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/be146c8d9349.jpg"
+    },
+    {
+      "id": "de7a6008454c",
+      "title": "Army Redeploys Senior Officers To Strengthen Security Operations",
+      "summary": "The appointments affect General Officers Commanding (GOCs), Theatre Commanders, commandants and brigade commanders, among other senior positions.",
+      "bullets": [
+        "The appointments affect General Officers Commanding (GOCs), Theatre Commanders, commandants and brigade commanders, among other senior positions.",
+        "Verified report tracked directly from official coverage on Army Redeploys Senior Officers To Strengthen Security O."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/osun-lg-dispute-police-urge-calm-warn-politicians-against-violence/",
+      "source_url": "https://www.channelstv.com/2026/12/21/nigerian-army-reshuffles-senior-officers-to-strengthen-security-operations/",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/da1e2e6f9aed.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/de7a6008454c.jpg"
     },
     {
-      "id": "754356e3968c",
-      "title": "Barkin Ladi Killings: Plateau Elders Demand Prosecution Of Attackers, Enforcement of Anti-Land Grabbing Law",
-      "summary": "The attacks claimed the lives of over 100 people, while scores of homes were razed.",
+      "id": "60edb04f7a81",
+      "title": "Nigeria 2027: Opposition & Coalition Tracker",
+      "summary": "The central question remains whether the opposition can move beyond cooperation on electoral credibility and democratic reform to an agreement on presidential representation.",
       "bullets": [
-        "The attacks claimed the lives of over 100 people, while scores of homes were razed.",
-        "Verified report tracked directly from official coverage on Barkin Ladi Killings: Plateau Elders Demand Prosecution."
-      ],
-      "numbers": [
-        "100"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/barkin-ladi-killings-plateau-elders-demand-prosecution-of-attackers-enforcement-of-anti-land-grabbing-law/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/754356e3968c.jpg"
-    },
-    {
-      "id": "deb19dd90b13",
-      "title": "2027: ‘Atiku, Obi Have No Path To Victory,’ APC Campaign Council Faults Bloomberg Report",
-      "summary": "The report examined possible outcomes of the 2027 election, including scenarios involving the participation of former Vice President Atiku Abubakar and former Anambra State Governor, Peter Obi.",
-      "bullets": [
-        "The report examined possible outcomes of the 2027 election, including scenarios involving the participation of former Vice President Atiku Abubakar and former Anambra State Governor, Peter Obi.",
-        "Verified report tracked directly from official coverage on 2027: ‘Atiku, Obi Have No Path To Victory,’ APC Campaig."
+        "The central question remains whether the opposition can move beyond cooperation on electoral credibility and democratic reform to an agreement on presidential representation.",
+        "Verified report tracked directly from official coverage on Nigeria 2027: Opposition & Coalition Tracker."
       ],
       "numbers": [
         "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/2027-atiku-obi-have-no-path-to-victory-apc-apc-campaign-faults-bloomberg-report/",
+      "source_url": "https://www.channelstv.com/2026/12/21/nigeria-2027-opposition-coalition-tracker/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/60edb04f7a81.jpg"
+    },
+    {
+      "id": "5da663770f35",
+      "title": "2027 Elections: ‘Lies Upon Lies,’ Tinubu Dismisses Opposition Criticisms",
+      "summary": "President Bola Tinubu ​also dismissed past rumours suggesting his administration intended to relocate the nation's capital from Abuja to Lagos, calling the claims false.",
+      "bullets": [
+        "President Bola Tinubu ​also dismissed past rumours suggesting his administration intended to relocate the nation's capital from Abuja to Lagos, calling the claims false.",
+        "Verified report tracked directly from official coverage on 2027 Elections: ‘Lies Upon Lies,’ Tinubu Dismisses Oppo."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/21/2027-elections-lies-upon-lies-tinubu-dismisses-opposition-criticism/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/5da663770f35.jpg"
+    },
+    {
+      "id": "48792f386145",
+      "title": "2027: Only Atiku Can Rescue The North From Tinubu — Dele Momodu",
+      "summary": "Momodu predicted that ethnicity would significantly influence the election, with candidates expected to draw substantial support from their respective regions.",
+      "bullets": [
+        "Momodu predicted that ethnicity would significantly influence the election, with candidates expected to draw substantial support from their respective regions.",
+        "Verified report tracked directly from official coverage on 2027: Only Atiku Can Rescue The North From Tinubu — Del."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/21/2027-only-atiku-can-rescue-the-north-from-tinubu-dele-momodu/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/48792f386145.jpg"
+    },
+    {
+      "id": "e2342e3eae26",
+      "title": "Shettima Hails Tinubu’s FCT Transformation, Urges Abuja Residents To Support APC",
+      "summary": "Vice President Kashim Shettima also dismissed criticisms surrounding President Bola Tinubu’s absence at the party’s rally in Kano last Saturday.",
+      "bullets": [
+        "Vice President Kashim Shettima also dismissed criticisms surrounding President Bola Tinubu’s absence at the party’s rally in Kano last Saturday.",
+        "Verified report tracked directly from official coverage on Shettima Hails Tinubu’s FCT Transformation, Urges Abuja."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/21/shettima-hails-tinubus-fct-transformation-urges-abuja-residents-to-support-apc/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/e2342e3eae26.jpg"
+    },
+    {
+      "id": "0c31b1331c79",
+      "title": "Abducted Borno students, teacher beg Tinubu, Zulum for rescue in new videos",
+      "summary": "The students and a teacher appealed to the government to rescue them from “soldiers of the khilafa (caliphate).”",
+      "bullets": [
+        "The students and a teacher appealed to the government to rescue them from “soldiers of the khilafa (caliphate).”",
+        "Verified report tracked directly from official coverage on Abducted Borno students, teacher beg Tinubu, Zulum for ."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/934016-abducted-borno-students-teacher-beg-tinubu-zulum-for-rescue-in-new-videos.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/deb19dd90b13.jpg"
-    },
-    {
-      "id": "3218d28326e1",
-      "title": "I Would Rather Die Than Have My Election Stolen — Bala Mohammed",
-      "summary": "He also expressed concern over alleged plans to deploy federal might or other forms of influence to manipulate the electoral process and take control of the state.",
-      "bullets": [
-        "He also expressed concern over alleged plans to deploy federal might or other forms of influence to manipulate the electoral process and take control of the state.",
-        "Verified report tracked directly from official coverage on I Would Rather Die Than Have My Election Stolen — Bala ."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/i-would-rather-die-than-have-my-election-stolen-bala-mohammed/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/3218d28326e1.jpg"
-    },
-    {
-      "id": "a4b80c08eb4a",
-      "title": "Police Announce Rescue Of All Seven Kidnapped Victims Of Osun Attack",
-      "summary": "&#160; The Osun State Police Command has announced that all seven kidnapped victims abducted along the Sekona area of the State have been rescued unhurt [&#8230;]",
-      "bullets": [
-        "&#160; The Osun State Police Command has announced that all seven kidnapped victims abducted along the Sekona area of the State have been rescued unhurt [&#8230;]",
-        "Verified report tracked directly from official coverage on Police Announce Rescue Of All Seven Kidnapped Victims O."
-      ],
-      "numbers": [
-        "160",
-        "8230"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/osun-police-announce-rescue-of-all-seven-kidnapped-victims-of-sekona-attack/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/a4b80c08eb4a.jpg"
-    },
-    {
-      "id": "92a629937858",
-      "title": "Oyo 2027: Adekanmbi, Otegbeye clash over local government autonomy, security during governorship debate",
-      "summary": "APM’s Adekanmbi and NDP’s Otegbeye faced questions on their plans to govern Oyo State.",
-      "bullets": [
-        "APM’s Adekanmbi and NDP’s Otegbeye faced questions on their plans to govern Oyo State.",
-        "Verified report tracked directly from official coverage on Oyo 2027: Adekanmbi, Otegbeye clash over local governme."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933936-oyo-2027-adekanmbi-otegbeye-clash-over-local-government-autonomy-security-during-governorship-debate.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/92a629937858.jpg"
-    },
-    {
-      "id": "f983f480cb27",
-      "title": "Opposition coalition postpones Kano rally over security concerns",
-      "summary": "The coalition says consultations are ongoing among presidential candidates and participating party leaders to determine the next course of action.",
-      "bullets": [
-        "The coalition says consultations are ongoing among presidential candidates and participating party leaders to determine the next course of action.",
-        "Verified report tracked directly from official coverage on Opposition coalition postpones Kano rally over security."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/nwest/933934-opposition-coalition-postpones-kano-rally-over-security-concerns.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/f983f480cb27.jpg"
-    },
-    {
-      "id": "bfb690fa0c89",
-      "title": "PT State of the 2027 Race: Can opposition parties put politics aside",
-      "summary": "With their presidential candidates still pursuing separate political ambitions, questions remain about how far the parties can put aside their differences and sustain a common front.",
-      "bullets": [
-        "With their presidential candidates still pursuing separate political ambitions, questions remain about how far the parties can put aside their differences and sustain a common front.",
-        "Verified report tracked directly from official coverage on PT State of the 2027 Race: Can opposition parties put p."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/933929-pt-state-of-the-2027-race-can-opposition-parties-put-politics-aside.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/bfb690fa0c89.jpg"
-    },
-    {
-      "id": "16b728ec5fc1",
-      "title": "Boxing: Joshua, Dubois, Ajagba, Itauma feature in The Ring’s heavyweight top 10",
-      "summary": "AJ, as he’s fondly called, is one of four boxers of Nigerian origin occupying places in the top 10, with compatriots Daniel Dubois, Efe Ajagba, and Moses Itauma also featuring prominently",
-      "bullets": [
-        "AJ, as he’s fondly called, is one of four boxers of Nigerian origin occupying places in the top 10, with compatriots Daniel Dubois, Efe Ajagba, and Moses Itauma also featuring prominently",
-        "Verified report tracked directly from official coverage on Boxing: Joshua, Dubois, Ajagba, Itauma feature in The R."
-      ],
-      "numbers": [
-        "10"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/933919-boxing-joshua-dubois-ajagba-itauma-feature-in-the-rings-heavyweight-top-10.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/16b728ec5fc1.jpg"
-    },
-    {
-      "id": "626e6a3eed5c",
-      "title": "Paul University suspends law dean after PREMIUM TIMES report",
-      "summary": "Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments",
-      "bullets": [
-        "Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments",
-        "Verified report tracked directly from official coverage on Paul University suspends law dean after PREMIUM TIMES r."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/investigationspecial-reports/933916-paul-university-suspends-law-dean-after-premium-times-report.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/626e6a3eed5c.jpg"
-    },
-    {
-      "id": "ba9926eca1dc",
-      "title": "US appoint Martínez as head coach through 2030 World Cup",
-      "summary": "U.S. Soccer has named former Portugal and Belgium boss Roberto Martínez men's national team head coach through the 2030 World Cup, with a development role. Read More: https://punchng.com/us-appoint-martinez-as-head-coach-through-2030-world-cup/",
-      "bullets": [
-        "Soccer has named former Portugal and Belgium boss Roberto Martínez men's national team head coach through the 2030 World Cup, with a development role.",
-        "Read More: https://punchng.com/us-appoint-martinez-as-head-coach-through-2030-world-cup/"
-      ],
-      "numbers": [
-        "2030"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/us-appoint-martinez-as-head-coach-through-2030-world-cup/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T16:25:46.409960+00:00",
-      "image": "images/ba9926eca1dc.jpg"
+      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "image": "images/0c31b1331c79.jpg"
     }
   ]
 }
