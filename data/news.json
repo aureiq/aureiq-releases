@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-21T00:57:05.572515+00:00",
-  "count": 39,
+  "updated_at": "2026-12-21T06:43:59.664516+00:00",
+  "count": 45,
   "stories": [
     {
       "id": "e81dbf8e5869",
@@ -19,7 +19,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/e81dbf8e5869.jpg"
     },
     {
@@ -38,7 +38,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/6c10a559b77a.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/513c7cbd8158.jpg"
     },
     {
@@ -81,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/e472c3443740.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/6f011d3dfc24.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,27 +209,121 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "79e16731f75d",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "id": "d5cf2582bc30",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]",
       "bullets": [
-        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "Verified report tracked directly from official coverage on Tens of thousands of Hezbollah supporters stage mass pr."
+        "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
       ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "numbers": [
+        "2026",
+        "21",
+        "1365",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/79e16731f75d.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/d5cf2582bc30.jpg"
+    },
+    {
+      "id": "e4ba65ba2a53",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "20",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/e4ba65ba2a53.jpg"
+    },
+    {
+      "id": "3aef706ce35a",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "19",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/3aef706ce35a.jpg"
+    },
+    {
+      "id": "ff9eeae4bfbb",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
+      "bullets": [
+        "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+        "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/ff9eeae4bfbb.jpg"
+    },
+    {
+      "id": "91287f7932a5",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+      "bullets": [
+        "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+        "Verified report tracked directly from official coverage on Space Technology Early Stage Innovations Smallsat Techn."
+      ],
+      "numbers": [
+        "26",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/91287f7932a5.jpg"
     },
     {
       "id": "6a2fdca8c633",
@@ -247,69 +341,122 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/6a2fdca8c633.jpg"
     },
     {
-      "id": "5ec779a7443e",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "id": "79e16731f75d",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "bullets": [
-        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-        "Verified report tracked directly from official coverage on Israeli PM Eisenkot says government 'will not surrender."
+        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "Verified report tracked directly from official coverage on Tens of thousands of Hezbollah supporters stage mass pr."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/5ec779a7443e.jpg"
-    },
-    {
-      "id": "6b0a87e335b3",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "bullets": [
-        "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-        "Verified report tracked directly from official coverage on Serbia seeks international help to investigate factory ."
-      ],
-      "numbers": [
-        "16"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/6b0a87e335b3.jpg"
-    },
-    {
-      "id": "20345be63cbc",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "bullets": [
-        "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "Verified report tracked directly from official coverage on Maldives says it has documents showing historic claim t."
-      ],
-      "numbers": [
-        "16"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/20345be63cbc.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/79e16731f75d.jpg"
+    },
+    {
+      "id": "3639946b34fc",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "bullets": [
+        "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+        "Verified report tracked directly from official coverage on Stanford student charged with rape is back in class - m."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/3639946b34fc.jpg"
+    },
+    {
+      "id": "31fca417b2f8",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "bullets": [
+        "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+        "Verified report tracked directly from official coverage on US braces for storm that could bring Christmas travel d."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/31fca417b2f8.jpg"
+    },
+    {
+      "id": "f145b7f1360d",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "bullets": [
+        "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "Verified report tracked directly from official coverage on UK warns Saudi Arabia that diplomats must obey law afte."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/f145b7f1360d.jpg"
+    },
+    {
+      "id": "1e13654fda9b",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "bullets": [
+        "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+        "Verified report tracked directly from official coverage on Equatorial Guinea president's son freed after repaying ."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/1e13654fda9b.jpg"
+    },
+    {
+      "id": "06493c725b25",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "bullets": [
+        "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+        "Verified report tracked directly from official coverage on Burundi dismisses rebel claims over drone attacks in ea."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/06493c725b25.jpg"
     },
     {
       "id": "a3ed037523cf",
@@ -327,8 +474,29 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/a3ed037523cf.jpg"
+    },
+    {
+      "id": "20345be63cbc",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "bullets": [
+        "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+        "Verified report tracked directly from official coverage on Maldives says it has documents showing historic claim t."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/20345be63cbc.jpg"
     },
     {
       "id": "301ccc59c07f",
@@ -346,145 +514,111 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/301ccc59c07f.jpg"
     },
     {
-      "id": "d21256a44f82",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "id": "f471434b3959",
+      "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+      "summary": "For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.",
       "bullets": [
-        "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-        "Verified report tracked directly from official coverage on 'I feel like a beggar' - the financial burden cancer pa."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/d21256a44f82.jpg"
-    },
-    {
-      "id": "eccd1784289e",
-      "title": "England begin Fleming era with statement win in SA",
-      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-      "bullets": [
-        "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "Verified report tracked directly from official coverage on England begin Fleming era with statement win in SA."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/eccd1784289e.jpg"
-    },
-    {
-      "id": "d6e3840776b8",
-      "title": "Cyberattack targets Libya’s government websites, disrupts services",
-      "summary": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
-      "bullets": [
-        "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
-        "Verified report tracked directly from official coverage on Cyberattack targets Libya’s government websites, disrup."
+        "For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.",
+        "Verified report tracked directly from official coverage on Kashmir’s papier-mache Christmas craft caught in crossf."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/d6e3840776b8.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/f471434b3959.jpg"
     },
     {
-      "id": "23eee6ac7141",
-      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "id": "9f0714c0bfd9",
+      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+      "summary": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
       "bullets": [
-        "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-        "Verified report tracked directly from official coverage on Why Mahamid Arabs are fleeing Niger for Nigeria."
+        "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
+        "Verified report tracked directly from official coverage on Chat GPT-6.3 Astra: Has AI killed privacy forever?."
       ],
-      "numbers": [],
+      "numbers": [
+        "6.3"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-      "region": "Nigeria",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/9f0714c0bfd9.jpg"
+    },
+    {
+      "id": "706811be6857",
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+      "bullets": [
+        "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+        "Verified report tracked directly from official coverage on Judge gets emotional freeing man wrongly jailed for 16 ."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/23eee6ac7141.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/706811be6857.jpg"
     },
     {
-      "id": "0c75e50c6cf1",
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "summary": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "id": "dea5de6a84eb",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
       "bullets": [
-        "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-        "Verified report tracked directly from official coverage on Iran war live: Araghchi says Iranians will not kneel de."
+        "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+        "Verified report tracked directly from official coverage on Death toll rises to 19 in Ecuador floods linked to El N."
       ],
       "numbers": [
-        "039"
+        "19"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/dea5de6a84eb.jpg"
+    },
+    {
+      "id": "6bd9888485b1",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "bullets": [
+        "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+        "Verified report tracked directly from official coverage on Israel suspected in Iranian scientist assassination."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/0c75e50c6cf1.jpg"
-    },
-    {
-      "id": "51bcca5873a1",
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "bullets": [
-        "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-        "Verified report tracked directly from official coverage on Students narrowly escape university fire in Hama, Syria."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/51bcca5873a1.jpg"
-    },
-    {
-      "id": "ce9f71640030",
-      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-      "bullets": [
-        "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-        "Verified report tracked directly from official coverage on Lebanon’s PM reacts after shooting death at Hezbollah p."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/ce9f71640030.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/6bd9888485b1.jpg"
     },
     {
       "id": "dba0b7f907c3",
@@ -504,7 +638,7 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/dba0b7f907c3.jpg"
     },
     {
@@ -525,7 +659,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/ed43e0097101.jpg"
     },
     {
@@ -544,7 +678,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/a26b8faf45f7.jpg"
     },
     {
@@ -565,7 +699,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/142ea32755c2.jpg"
     },
     {
@@ -586,150 +720,30 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
       "image": "images/3a734db534be.jpg"
     },
     {
-      "id": "082729948689",
-      "title": "Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents",
-      "summary": "The governor said the initiative was informed by his engagements with stakeholders across Ogun East, during which he listened to their needs and identified areas where government intervention could improve their businesses and livelihoods.",
+      "id": "36a6219dc5a3",
+      "title": "INEC promotes 5,022 staff members",
+      "summary": "At the directorate level, Mrs Eta-Messi said that 15 deputy directors were promoted to the rank of director.",
       "bullets": [
-        "The governor said the initiative was informed by his engagements with stakeholders across Ogun East, during which he listened to their needs and identified areas where government intervention could improve their businesses and livelihoods.",
-        "Verified report tracked directly from official coverage on Ogun East: Abiodun rolls out cash grants, vehicles, equ."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/933809-ogun-east-abiodun-rolls-out-cash-grants-vehicles-equipment-for-constituents.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/082729948689.jpg"
-    },
-    {
-      "id": "5506004e4eaa",
-      "title": "Post-abortion care could cost Nigeria N302 billion annually – Ipas",
-      "summary": "Presenting the organisation’s 2025 estimates, Mr Okpechi said the projected annual cost was based on 1.2 million post-abortion care treatment cases, with an average treatment cost of $182 per woman.",
-      "bullets": [
-        "Presenting the organisation’s 2025 estimates, Mr Okpechi said the projected annual cost was based on 1.2 million post-abortion care treatment cases, with an average treatment cost of $182 per woman.",
-        "Verified report tracked directly from official coverage on Post-abortion care could cost Nigeria N302 billion annu."
+        "At the directorate level, Mrs Eta-Messi said that 15 deputy directors were promoted to the rank of director.",
+        "Verified report tracked directly from official coverage on INEC promotes 5,022 staff members."
       ],
       "numbers": [
-        "302 billion",
-        "2025",
-        "1.2 million",
-        "$182"
+        "5,022",
+        "15"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/933821-post-abortion-care-could-cost-nigeria-n302-billion-annually-ipas.html",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/933842-inec-promotes-5022-staff-members.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/5506004e4eaa.jpg"
-    },
-    {
-      "id": "3ba6e595b2ee",
-      "title": "NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win",
-      "summary": "Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers.",
-      "bullets": [
-        "Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers.",
-        "Verified report tracked directly from official coverage on NPFL: Rivers United overtake Rangers as Pillars shake u."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/933805-npfl-rivers-united-overtake-rangers-as-pillars-shake-up-title-race-with-away-win.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/3ba6e595b2ee.jpg"
-    },
-    {
-      "id": "ec45fd7d1e09",
-      "title": "‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo",
-      "summary": "A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story. He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional [&#8230;]",
-      "bullets": [
-        "A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story.",
-        "He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional [&#8230;]"
-      ],
-      "numbers": [
-        "30",
-        "2021",
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/933802-opposition-columnist-as-a-goat-in-the-lions-den-by-festus-adedayo.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/ec45fd7d1e09.jpg"
-    },
-    {
-      "id": "71e1f1702b0a",
-      "title": "Sanwo-Olu orders probe into FESTAC gas explosion",
-      "summary": "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support.",
-      "bullets": [
-        "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support.",
-        "Verified report tracked directly from official coverage on Sanwo-Olu orders probe into FESTAC gas explosion."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/71e1f1702b0a.jpg"
-    },
-    {
-      "id": "544db7179aaf",
-      "title": "OK Movement founder, NDC camp clash over leadership",
-      "summary": "OK Movement founder John Ughulu threatens legal action against the NDC and Obi supporters over alleged impersonation in a widening leadership crisis. Read More: https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/",
-      "bullets": [
-        "OK Movement founder John Ughulu threatens legal action against the NDC and Obi supporters over alleged impersonation in a widening leadership crisis.",
-        "Read More: https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/544db7179aaf.jpg"
-    },
-    {
-      "id": "69a5b488510a",
-      "title": "Obi’s camp demands Tinubu’s financial records over account row",
-      "summary": "The camp of the Nigeria Democratic Congress presidential candidate, Peter Obi, has challenged President Bola Tinubu to disclose his financial records and sources of wealth amid allegations that the… Read More: https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/",
-      "bullets": [
-        "The camp of the Nigeria Democratic Congress presidential candidate, Peter Obi, has challenged President Bola Tinubu to disclose his financial records and sources of wealth amid allegations that the… Read More: https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/",
-        "Verified report tracked directly from official coverage on Obi’s camp demands Tinubu’s financial records over acco."
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T00:57:05.572515+00:00",
-      "image": "images/69a5b488510a.jpg"
+      "published_at": "2026-12-21T06:43:59.664516+00:00",
+      "image": "images/36a6219dc5a3.jpg"
     }
   ]
 }
