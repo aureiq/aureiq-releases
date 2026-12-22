@@ -1,8 +1,52 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-22T12:17:35.075968+00:00",
-  "count": 45,
+  "updated_at": "2026-12-22T19:43:52.395980+00:00",
+  "count": 40,
   "stories": [
+    {
+      "id": "21c1e77fe4f3",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "bullets": [
+        "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+        "Verified report tracked directly from official coverage on Worsening conditions in Gaza, West Bank require $4.6 bi."
+      ],
+      "numbers": [
+        "$4.6 billion",
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/21c1e77fe4f3.jpg"
+    },
+    {
+      "id": "dd61dff9dfe8",
+      "title": "As super El Niño peaks, impact will last through 2027",
+      "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+      "bullets": [
+        "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+        "Verified report tracked directly from official coverage on As super El Niño peaks, impact will last through 2027."
+      ],
+      "numbers": [
+        "2027",
+        "2026"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/dd61dff9dfe8.jpg"
+    },
     {
       "id": "4a89e6a40836",
       "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
@@ -22,7 +66,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/4a89e6a40836.jpg"
     },
     {
@@ -41,7 +85,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/6705ff9051b6.jpg"
     },
     {
@@ -60,157 +104,31 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/a663b7ae79b7.jpg"
     },
     {
-      "id": "a6ed57d01550",
-      "title": "Famine projected in three areas of South Sudan by March",
-      "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+      "id": "da5220073ac6",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [&#8230;]",
       "bullets": [
-        "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-        "Verified report tracked directly from official coverage on Famine projected in three areas of South Sudan by March."
+        "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
+        "The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers."
       ],
       "numbers": [
-        "2027"
+        "2026",
+        "10",
+        "8230"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/a6ed57d01550.jpg"
-    },
-    {
-      "id": "133bfb8de397",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-      "bullets": [
-        "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising.",
-        "The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/133bfb8de397.jpg"
-    },
-    {
-      "id": "035f3afae74f",
-      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-      "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package. The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action. Too many countries still lack...",
-      "bullets": [
-        "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
-        "The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action."
-      ],
-      "numbers": [
-        "19"
-      ],
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/035f3afae74f.jpg"
-    },
-    {
-      "id": "832f7b55c7c0",
-      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-      "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey. The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding. The survey was published ahead of...",
-      "bullets": [
-        "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
-        "The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding."
-      ],
-      "numbers": [
-        "19",
-        "93%",
-        "130"
-      ],
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/832f7b55c7c0.jpg"
-    },
-    {
-      "id": "7b5c74634c14",
-      "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
-      "summary": "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
-      "bullets": [
-        "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
-        "Verified report tracked directly from official coverage on Global partnership to make available 120 million afford."
-      ],
-      "numbers": [
-        "120 million",
-        "19",
-        "$50 million"
-      ],
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/7b5c74634c14.jpg"
-    },
-    {
-      "id": "eb172d94a3ec",
-      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
-      "summary": "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected. At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic.",
-      "bullets": [
-        "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected.",
-        "At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic."
-      ],
-      "numbers": [
-        "19"
-      ],
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/eb172d94a3ec.jpg"
-    },
-    {
-      "id": "860d21cf8ac1",
-      "title": "WHO’s three messages for UNGA75",
-      "summary": "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
-      "bullets": [
-        "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
-        "Verified report tracked directly from official coverage on WHO’s three messages for UNGA75."
-      ],
-      "numbers": [
-        "75"
-      ],
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/15-09-2020-who-s-three-messages-for-unga75",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/860d21cf8ac1.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/da5220073ac6.jpg"
     },
     {
       "id": "20fa202f7e33",
@@ -232,7 +150,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/20fa202f7e33.jpg"
     },
     {
@@ -256,7 +174,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/19e4623a86bc.jpg"
     },
     {
@@ -278,7 +196,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/43a1920e4020.jpg"
     },
     {
@@ -299,35 +217,75 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/6e1154825caa.jpg"
     },
     {
-      "id": "67b763e776bd",
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "id": "22c6b911ed7e",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
       "bullets": [
-        "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-        "Verified report tracked directly from official coverage on NASA Looks Ahead to Moon Base Mission Control."
+        "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "Verified report tracked directly from official coverage on Russia and Ukraine step up attacks on bridges ahead of ."
       ],
       "numbers": [],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/67b763e776bd.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/22c6b911ed7e.jpg"
     },
     {
-      "id": "611c21b4bf8c",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "id": "7f6bbd6dd824",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "bullets": [
-        "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-        "Verified report tracked directly from official coverage on US Congress passes AI chip export restrictions in wake ."
+        "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "Verified report tracked directly from official coverage on Six members of Maradona's medical team guilty of contri."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/7f6bbd6dd824.jpg"
+    },
+    {
+      "id": "f7de692c0c55",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "bullets": [
+        "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "Verified report tracked directly from official coverage on Serbia blast death toll rises to 20 as Russia continues."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/f7de692c0c55.jpg"
+    },
+    {
+      "id": "61cf584b1c4c",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "bullets": [
+        "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+        "Verified report tracked directly from official coverage on China and EU criticise US move to restrict AI chip expo."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -337,84 +295,48 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/611c21b4bf8c.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/61cf584b1c4c.jpg"
     },
     {
-      "id": "b32074ecb5f4",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "id": "dc098260ea08",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "bullets": [
-        "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-        "Verified report tracked directly from official coverage on 'They want to traumatise a generation': Iranians tell o."
+        "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "Verified report tracked directly from official coverage on New Israeli PM Eisenkot to meet Trump for first time, w."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/b32074ecb5f4.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/dc098260ea08.jpg"
     },
     {
-      "id": "a382b78ff544",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "id": "df3547ac4d12",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
       "bullets": [
-        "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-        "Verified report tracked directly from official coverage on Ukrainians in 'tormented city' see life upended by Russ."
+        "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+        "Verified report tracked directly from official coverage on Johannesburg mayor cuts services to Nigerian diplomatic."
       ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/a382b78ff544.jpg"
-    },
-    {
-      "id": "3b77bf378235",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "bullets": [
-        "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-        "Verified report tracked directly from official coverage on India bans foreigners from joining anti-government prot."
+      "numbers": [
+        "14"
       ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/3b77bf378235.jpg"
-    },
-    {
-      "id": "d730bbcded2c",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "bullets": [
-        "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-        "Verified report tracked directly from official coverage on Singapore jails man who punched passenger for reclining."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/d730bbcded2c.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/df3547ac4d12.jpg"
     },
     {
       "id": "9416303ebeb1",
@@ -434,7 +356,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
@@ -453,7 +375,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/1bb7fdb57c11.jpg"
     },
     {
@@ -472,7 +394,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/d8827760e5e9.jpg"
     },
     {
@@ -491,251 +413,332 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
       "image": "images/a760f630d91f.jpg"
     },
     {
-      "id": "1e13654fda9b",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "id": "45261402475c",
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
       "bullets": [
-        "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-        "Verified report tracked directly from official coverage on Equatorial Guinea president's son freed after repaying ."
+        "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+        "Verified report tracked directly from official coverage on Israeli student says he’d rather be a Nazi than an Arab."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/1e13654fda9b.jpg"
-    },
-    {
-      "id": "bc7d54f90bac",
-      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "summary": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-      "bullets": [
-        "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-        "Verified report tracked directly from official coverage on India vs Sri Lanka LIVE: First T20 cricket internationa."
-      ],
-      "numbers": [
-        "20"
-      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/bc7d54f90bac.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/45261402475c.jpg"
     },
     {
-      "id": "8ee0c0dc44f7",
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
+      "id": "a8840ba6d4f4",
+      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
       "bullets": [
-        "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
-        "Verified report tracked directly from official coverage on Iran blames US for Iraq strike that killed three Irania."
+        "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+        "Verified report tracked directly from official coverage on US FCC appeals a court ruling in Disney licence renewal."
       ],
-      "numbers": [
-        "039"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/8ee0c0dc44f7.jpg"
-    },
-    {
-      "id": "891b91338d90",
-      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-      "bullets": [
-        "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-        "Verified report tracked directly from official coverage on Is Japan’s $410bn defence overhaul aimed at countering ."
-      ],
-      "numbers": [
-        "$410"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/891b91338d90.jpg"
-    },
-    {
-      "id": "b93215f03929",
-      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "summary": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-      "bullets": [
-        "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-        "Verified report tracked directly from official coverage on Iran to refer UAE to UN Security Council over official’."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/b93215f03929.jpg"
-    },
-    {
-      "id": "5121773cd239",
-      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "bullets": [
-        "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-        "Verified report tracked directly from official coverage on Argentina court to announce verdict in trial over Marad."
-      ],
-      "numbers": [
-        "2020"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/5121773cd239.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/a8840ba6d4f4.jpg"
     },
     {
-      "id": "b92843de60b5",
-      "title": "El Nino To Intensify In January, UN Warns",
-      "summary": "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+      "id": "75a60c3f6747",
+      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
       "bullets": [
-        "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
-        "Verified report tracked directly from official coverage on El Nino To Intensify In January, UN Warns."
+        "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
+        "Verified report tracked directly from official coverage on Top ICC official says states must act ‘now’ to protect ."
       ],
       "numbers": [
-        "2023",
-        "2024"
+        "039"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/el-nino-to-intensify-in-january-un-warns/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/b92843de60b5.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/75a60c3f6747.jpg"
     },
     {
-      "id": "f99600790315",
-      "title": "EU Delegates Meet INEC For Briefing Ahead Of 2027 Elections",
-      "summary": "According to the EU Ambassador, Gautier Mignot, who is leading the delegation, the team of four will stay up till February and will spearhead the pre- and post-election reports by the EU at the end of the whole exercise.",
+      "id": "ae6f9805c516",
+      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+      "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
       "bullets": [
-        "According to the EU Ambassador, Gautier Mignot, who is leading the delegation, the team of four will stay up till February and will spearhead the pre- and post-election reports by the EU at the end of the whole exercise.",
-        "Verified report tracked directly from official coverage on EU Delegates Meet INEC For Briefing Ahead Of 2027 Elect."
+        "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
+        "Verified report tracked directly from official coverage on Sixth man jailed for sexual abuse of British woman in P."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/ae6f9805c516.jpg"
+    },
+    {
+      "id": "96b60e995619",
+      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
+      "bullets": [
+        "The former president has suggested he could be arrested too after several of his allies were detained.",
+        "Verified report tracked directly from official coverage on Serbian ex-PM arrested for alleged corruption: Could Vu."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/96b60e995619.jpg"
+    },
+    {
+      "id": "68bfd050d31b",
+      "title": "Nigeria Sanctions Committee Names Seven Individuals, Four Firms Over Terrorism Financing",
+      "summary": "The committee said the action was taken under the Terrorism (Prevention and Prohibition) Act, 2022, as part of efforts to disrupt the financial and logistical structures sustaining terrorist organisations.",
+      "bullets": [
+        "The committee said the action was taken under the Terrorism (Prevention and Prohibition) Act, 2022, as part of efforts to disrupt the financial and logistical structures sustaining terrorist organisations.",
+        "Verified report tracked directly from official coverage on Nigeria Sanctions Committee Names Seven Individuals, Fo."
+      ],
+      "numbers": [
+        "2022"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/nigeria-sanctions-committee-names-seven-individuals-four-firms-over-terrorism-financing/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/68bfd050d31b.jpg"
+    },
+    {
+      "id": "92c71c53074a",
+      "title": "2027 Election: Court Fixes Thursday For Hearing Of Zamfara APC Senatorial Ticket Dispute",
+      "summary": "The dispute centres on the APC's fresh primary election held on November 2, following earlier court judgments nullifying the party's initial exercise in the senatorial district.",
+      "bullets": [
+        "The dispute centres on the APC's fresh primary election held on November 2, following earlier court judgments nullifying the party's initial exercise in the senatorial district.",
+        "Verified report tracked directly from official coverage on 2027 Election: Court Fixes Thursday For Hearing Of Zamf."
       ],
       "numbers": [
         "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/eu-delegates-meet-inec-for-briefing-ahead-of-2027-elections/",
-      "region": "US & Europe",
+      "source_url": "https://www.channelstv.com/2026/12/22/2027-election-court-fixes-thursday-for-hearing-of-zamfara-apc-senatorial-ticket-dispute/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/92c71c53074a.jpg"
+    },
+    {
+      "id": "1f94d38a3aa4",
+      "title": "Governor Otu Suspends Campaign, Visits Accident Victims In Ikom",
+      "summary": "Otu visited the injured victims at Bakor Clinic, Nde, Ikom, on Tuesday, where he received updates on their condition and expressed concern over the incident.",
+      "bullets": [
+        "Otu visited the injured victims at Bakor Clinic, Nde, Ikom, on Tuesday, where he received updates on their condition and expressed concern over the incident.",
+        "Verified report tracked directly from official coverage on Governor Otu Suspends Campaign, Visits Accident Victims."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/governor-otu-suspends-campaign-visits-accident-victims-in-ikom/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/1f94d38a3aa4.jpg"
+    },
+    {
+      "id": "ff1181072462",
+      "title": "Gunmen Abduct Widow, Two Others In Ondo Community",
+      "summary": "The three victims were reportedly kidnapped on Monday evening shortly after returning from their shop at Oba-Ile.",
+      "bullets": [
+        "The three victims were reportedly kidnapped on Monday evening shortly after returning from their shop at Oba-Ile.",
+        "Verified report tracked directly from official coverage on Gunmen Abduct Widow, Two Others In Ondo Community."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/gunmen-abduct-widow-two-others-in-ondo-community/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/ff1181072462.jpg"
+    },
+    {
+      "id": "e1e264d757c3",
+      "title": "Australia Digs Coal And Pumps Gas After ‘COP Flop’",
+      "summary": "Mining superpower Australia urged the world to shift towards cleaner electricity as it led negotiations for this year's UN climate summit in Turkey.",
+      "bullets": [
+        "Mining superpower Australia urged the world to shift towards cleaner electricity as it led negotiations for this year's UN climate summit in Turkey.",
+        "Verified report tracked directly from official coverage on Australia Digs Coal And Pumps Gas After ‘COP Flop’."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/australia-digs-coal-and-pumps-gas-after-cop-flop/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/e1e264d757c3.jpg"
+    },
+    {
+      "id": "dd1a6b83c294",
+      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
+      "summary": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol.",
+      "bullets": [
+        "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol.",
+        "Verified report tracked directly from official coverage on Navy dismantles another 5 illegal refining sites in Riv."
+      ],
+      "numbers": [
+        "149,000"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/dd1a6b83c294.jpg"
+    },
+    {
+      "id": "a0f578cec39a",
+      "title": "Uzodimma presents ₦1.3 trn 2027 Appropriation Bill to Imo Assembly",
+      "summary": "The budget proposal sets ₦1.09 trillion aside for capital expenditure, representing 82 per cent of the budget outlay.",
+      "bullets": [
+        "The budget proposal sets ₦1.09 trillion aside for capital expenditure, representing 82 per cent of the budget outlay.",
+        "Verified report tracked directly from official coverage on Uzodimma presents ₦1.3 trn 2027 Appropriation Bill to I."
+      ],
+      "numbers": [
+        "₦1.3",
+        "2027",
+        "₦1.09 trillion",
+        "82"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/934257-uzodimma-presents-%e2%82%a61-3-trn-2027-appropriation-bill-to-imo-assembly.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/a0f578cec39a.jpg"
+    },
+    {
+      "id": "88dd9d014c27",
+      "title": "Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised",
+      "summary": "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies.",
+      "bullets": [
+        "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies.",
+        "Verified report tracked directly from official coverage on Peter Obi’s spokesperson reacts to PREMIUM TIMES findin."
+      ],
+      "numbers": [
+        "12"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934256-peter-obis-spokesperson-reacts-to-premium-times-findings-but-dodges-issues-raised.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/88dd9d014c27.jpg"
+    },
+    {
+      "id": "18f43ea36552",
+      "title": "The man who went to carry money and the empty granary of 2050, By Mohammed Dahiru Aminu",
+      "summary": "The Nigerian sociologist Peter Ekeh saw this clearly in 1975. In his celebrated essay, “Colonialism and the Two Publics in Africa”, he argued that the African elite lives between two moral worlds.",
+      "bullets": [
+        "The Nigerian sociologist Peter Ekeh saw this clearly in 1975.",
+        "In his celebrated essay, “Colonialism and the Two Publics in Africa”, he argued that the African elite lives between two moral worlds."
+      ],
+      "numbers": [
+        "2050",
+        "1975"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/934251-the-man-who-went-to-carry-money-and-the-empty-granary-of-2050-by-mohammed-dahiru-aminu.html",
+      "region": "Nigeria",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/f99600790315.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/18f43ea36552.jpg"
     },
     {
-      "id": "e2c72cef67b1",
-      "title": "Peter Obi Is Challenging Tinubu To An Open Debate — NDC Spokesperson",
-      "summary": "The Party's spokesperson, Constance Ikokwu made this remark during her appearance on Channels Television's The Morning Brief programme on Tuesday, where she discussed some of the challenges facing the NDC and internal struggles within political parties.",
+      "id": "0cb5a82ffd92",
+      "title": "Intergenerational dialogue explores pioneer journalist Plaatje’s evidentiary approach",
+      "summary": "SABC’s Keith Sayster tells viewers: “Sol Plaatje was a journalist, linguist, writer, intellectual, translator and a tireless advocate for human dignity and equality.”",
       "bullets": [
-        "The Party's spokesperson, Constance Ikokwu made this remark during her appearance on Channels Television's The Morning Brief programme on Tuesday, where she discussed some of the challenges facing the NDC and internal struggles within political parties.",
-        "Verified report tracked directly from official coverage on Peter Obi Is Challenging Tinubu To An Open Debate — NDC."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/peter-obi-is-challenging-tinubu-to-an-open-debate-ndc-spokesperson/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/e2c72cef67b1.jpg"
-    },
-    {
-      "id": "a1b6d97f2fdb",
-      "title": "Stranded Mount Fuji Climbers Face Hefty Helicopter Rescue Fees",
-      "summary": "The increase is part of an effort by central Japan's Yamanashi region to prevent \"reckless\" trekking up Mount Fuji, an active volcano and Japan's highest peak, which is covered by snow for much of the year.",
-      "bullets": [
-        "The increase is part of an effort by central Japan's Yamanashi region to prevent \"reckless\" trekking up Mount Fuji, an active volcano and Japan's highest peak, which is covered by snow for much of the year.",
-        "Verified report tracked directly from official coverage on Stranded Mount Fuji Climbers Face Hefty Helicopter Resc."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees/",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/a1b6d97f2fdb.jpg"
-    },
-    {
-      "id": "df3b3aeccf4e",
-      "title": "‘Into The Unknown’: German Climber Attempts First Everest Winter Climb",
-      "summary": "The West Ridge is a steep and technically demanding route to the world's highest peak that few have even attempted, with extreme winds and brutal temperatures at their worst in winter.",
-      "bullets": [
-        "The West Ridge is a steep and technically demanding route to the world's highest peak that few have even attempted, with extreme winds and brutal temperatures at their worst in winter.",
-        "Verified report tracked directly from official coverage on ‘Into The Unknown’: German Climber Attempts First Evere."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/into-the-unknown-german-climber-attempts-first-everest-winter-climb/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/df3b3aeccf4e.jpg"
-    },
-    {
-      "id": "d8b5fc256639",
-      "title": "‘I can no longer take personal jobs for security reasons’ — Callistus Obinna",
-      "summary": "Mr Obinna denied losing work after the Pastor Bolaji Idowu controversy, saying his family had stopped speaking to him and that he had appealed for paid brand collaborations",
-      "bullets": [
-        "Mr Obinna denied losing work after the Pastor Bolaji Idowu controversy, saying his family had stopped speaking to him and that he had appealed for paid brand collaborations",
-        "Verified report tracked directly from official coverage on ‘I can no longer take personal jobs for security reason."
+        "SABC’s Keith Sayster tells viewers: “Sol Plaatje was a journalist, linguist, writer, intellectual, translator and a tireless advocate for human dignity and equality.”",
+        "Verified report tracked directly from official coverage on Intergenerational dialogue explores pioneer journalist ."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934140-i-can-no-longer-take-personal-jobs-for-security-reasons-callistus-obinna.html",
+      "source_url": "https://www.premiumtimesng.com/opinion/934241-intergenerational-dialogue-explores-pioneer-journalist-plaatjes-evidentiary-approach.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T12:17:35.075968+00:00",
-      "image": "images/d8b5fc256639.jpg"
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/0cb5a82ffd92.jpg"
+    },
+    {
+      "id": "de035aa0eb31",
+      "title": "US holds military drills near Cuba as tensions grow",
+      "summary": "US military drills near Cuba, including around Guantanamo Bay, come as Washington piles pressure on Havana and Diaz-Canel warns of 'hell on Earth' for inva Read More: https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/",
+      "bullets": [
+        "US military drills near Cuba, including around Guantanamo Bay, come as Washington piles pressure on Havana and Diaz-Canel warns of 'hell on Earth' for inva Read More: https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/",
+        "Verified report tracked directly from official coverage on US holds military drills near Cuba as tensions grow."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "image": "images/de035aa0eb31.jpg"
     }
   ]
 }
