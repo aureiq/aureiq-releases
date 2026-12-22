@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-22T04:42:45.984691+00:00",
+  "updated_at": "2026-12-22T12:17:35.075968+00:00",
   "count": 45,
   "stories": [
     {
@@ -22,7 +22,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/4a89e6a40836.jpg"
     },
     {
@@ -39,9 +39,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/6705ff9051b6.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/a663b7ae79b7.jpg"
     },
     {
@@ -81,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/a6ed57d01550.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/133bfb8de397.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,8 +209,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "20fa202f7e33",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "22",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/20fa202f7e33.jpg"
     },
     {
       "id": "19e4623a86bc",
@@ -233,7 +256,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/19e4623a86bc.jpg"
     },
     {
@@ -255,7 +278,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/43a1920e4020.jpg"
     },
     {
@@ -276,7 +299,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/6e1154825caa.jpg"
     },
     {
@@ -295,46 +318,46 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/67b763e776bd.jpg"
-    },
-    {
-      "id": "7291c75b6499",
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-      "bullets": [
-        "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-        "Verified report tracked directly from official coverage on NASA Learned How to Fly Spacecraft for Decades on Singl."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/7291c75b6499.jpg"
     },
     {
       "id": "611c21b4bf8c",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "bullets": [
-        "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+        "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
         "Verified report tracked directly from official coverage on US Congress passes AI chip export restrictions in wake ."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/611c21b4bf8c.jpg"
+    },
+    {
+      "id": "b32074ecb5f4",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "bullets": [
+        "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+        "Verified report tracked directly from official coverage on 'They want to traumatise a generation': Iranians tell o."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/b32074ecb5f4.jpg"
     },
     {
       "id": "a382b78ff544",
@@ -352,65 +375,67 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/a382b78ff544.jpg"
     },
     {
-      "id": "9b52dfeba50d",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "id": "3b77bf378235",
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
       "bullets": [
-        "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-        "Verified report tracked directly from official coverage on Large mosaic unearthed at school where Aristotle taught."
+        "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "Verified report tracked directly from official coverage on India bans foreigners from joining anti-government prot."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/9b52dfeba50d.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/3b77bf378235.jpg"
     },
     {
-      "id": "d228d6b96ec8",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "id": "d730bbcded2c",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
       "bullets": [
-        "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-        "Verified report tracked directly from official coverage on Israeli strikes in Gaza kill seven, health officials sa."
+        "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+        "Verified report tracked directly from official coverage on Singapore jails man who punched passenger for reclining."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/d228d6b96ec8.jpg"
-    },
-    {
-      "id": "7cd72bdee72b",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "bullets": [
-        "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-        "Verified report tracked directly from official coverage on Two polar bears killed in Iceland after rare sighting i."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Alert",
+      "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/7cd72bdee72b.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/d730bbcded2c.jpg"
+    },
+    {
+      "id": "9416303ebeb1",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "bullets": [
+        "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+        "Verified report tracked directly from official coverage on Nigeria shuts border crossings after influx of Arabs ex."
+      ],
+      "numbers": [
+        "13,000"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/9416303ebeb1.jpg"
     },
     {
       "id": "1bb7fdb57c11",
@@ -428,8 +453,46 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/1bb7fdb57c11.jpg"
+    },
+    {
+      "id": "d8827760e5e9",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "bullets": [
+        "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+        "Verified report tracked directly from official coverage on Inside the fight to stop Ebola spreading in DR Congo."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/d8827760e5e9.jpg"
+    },
+    {
+      "id": "a760f630d91f",
+      "title": "Buzz off! Swarm of bees stops game in Benin",
+      "summary": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
+      "bullets": [
+        "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
+        "Verified report tracked directly from official coverage on Buzz off! Swarm of bees stops game in Benin."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/a760f630d91f.jpg"
     },
     {
       "id": "1e13654fda9b",
@@ -447,285 +510,232 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
       "image": "images/1e13654fda9b.jpg"
     },
     {
-      "id": "06493c725b25",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "id": "bc7d54f90bac",
+      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+      "summary": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
       "bullets": [
-        "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-        "Verified report tracked directly from official coverage on Burundi dismisses rebel claims over drone attacks in ea."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/06493c725b25.jpg"
-    },
-    {
-      "id": "a3ed037523cf",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "bullets": [
-        "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-        "Verified report tracked directly from official coverage on Hiking boom draws more Kenyans to the mountains despite."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/a3ed037523cf.jpg"
-    },
-    {
-      "id": "20345be63cbc",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "bullets": [
-        "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "Verified report tracked directly from official coverage on Maldives says it has documents showing historic claim t."
+        "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+        "Verified report tracked directly from official coverage on India vs Sri Lanka LIVE: First T20 cricket internationa."
       ],
       "numbers": [
-        "16"
+        "20"
       ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/20345be63cbc.jpg"
-    },
-    {
-      "id": "ebcabef7722d",
-      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-      "bullets": [
-        "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-        "Verified report tracked directly from official coverage on Australia’s spy agency blames ‘opportunistic’ criminals."
-      ],
-      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/ebcabef7722d.jpg"
-    },
-    {
-      "id": "ba8412e820fb",
-      "title": "Palestinian man saves puppy after Israeli demolition",
-      "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
-      "bullets": [
-        "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
-        "Verified report tracked directly from official coverage on Palestinian man saves puppy after Israeli demolition."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/ba8412e820fb.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/bc7d54f90bac.jpg"
     },
     {
-      "id": "26bb51aa8e8b",
-      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-      "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+      "id": "8ee0c0dc44f7",
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
       "bullets": [
-        "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-        "Verified report tracked directly from official coverage on New York mass shooter convicted of hate crimes, may fac."
+        "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
+        "Verified report tracked directly from official coverage on Iran blames US for Iraq strike that killed three Irania."
       ],
       "numbers": [
-        "10",
-        "2022"
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/26bb51aa8e8b.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/8ee0c0dc44f7.jpg"
     },
     {
-      "id": "4567c893a17f",
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "summary": "Revised document sets out rules for Claude when working with other AI systems.",
+      "id": "891b91338d90",
+      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
       "bullets": [
-        "Revised document sets out rules for Claude when working with other AI systems.",
-        "Verified report tracked directly from official coverage on Anthropic updates Claude ‘constitution’ to curb AI misu."
+        "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+        "Verified report tracked directly from official coverage on Is Japan’s $410bn defence overhaul aimed at countering ."
       ],
-      "numbers": [],
+      "numbers": [
+        "$410"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/4567c893a17f.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/891b91338d90.jpg"
     },
     {
-      "id": "fbc78ea8f048",
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+      "id": "b93215f03929",
+      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+      "summary": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
       "bullets": [
-        "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-        "Verified report tracked directly from official coverage on UN Security Council recommends Catherine Pollard as int."
+        "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+        "Verified report tracked directly from official coverage on Iran to refer UAE to UN Security Council over official’."
       ],
-      "numbers": [],
+      "numbers": [
+        "039"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/b93215f03929.jpg"
+    },
+    {
+      "id": "5121773cd239",
+      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+      "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+      "bullets": [
+        "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+        "Verified report tracked directly from official coverage on Argentina court to announce verdict in trial over Marad."
+      ],
+      "numbers": [
+        "2020"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/fbc78ea8f048.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/5121773cd239.jpg"
     },
     {
-      "id": "de7a6008454c",
-      "title": "Army Redeploys Senior Officers To Strengthen Security Operations",
-      "summary": "The appointments affect General Officers Commanding (GOCs), Theatre Commanders, commandants and brigade commanders, among other senior positions.",
+      "id": "b92843de60b5",
+      "title": "El Nino To Intensify In January, UN Warns",
+      "summary": "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
       "bullets": [
-        "The appointments affect General Officers Commanding (GOCs), Theatre Commanders, commandants and brigade commanders, among other senior positions.",
-        "Verified report tracked directly from official coverage on Army Redeploys Senior Officers To Strengthen Security O."
+        "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+        "Verified report tracked directly from official coverage on El Nino To Intensify In January, UN Warns."
+      ],
+      "numbers": [
+        "2023",
+        "2024"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/el-nino-to-intensify-in-january-un-warns/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/b92843de60b5.jpg"
+    },
+    {
+      "id": "f99600790315",
+      "title": "EU Delegates Meet INEC For Briefing Ahead Of 2027 Elections",
+      "summary": "According to the EU Ambassador, Gautier Mignot, who is leading the delegation, the team of four will stay up till February and will spearhead the pre- and post-election reports by the EU at the end of the whole exercise.",
+      "bullets": [
+        "According to the EU Ambassador, Gautier Mignot, who is leading the delegation, the team of four will stay up till February and will spearhead the pre- and post-election reports by the EU at the end of the whole exercise.",
+        "Verified report tracked directly from official coverage on EU Delegates Meet INEC For Briefing Ahead Of 2027 Elect."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/eu-delegates-meet-inec-for-briefing-ahead-of-2027-elections/",
+      "region": "US & Europe",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/f99600790315.jpg"
+    },
+    {
+      "id": "e2c72cef67b1",
+      "title": "Peter Obi Is Challenging Tinubu To An Open Debate — NDC Spokesperson",
+      "summary": "The Party's spokesperson, Constance Ikokwu made this remark during her appearance on Channels Television's The Morning Brief programme on Tuesday, where she discussed some of the challenges facing the NDC and internal struggles within political parties.",
+      "bullets": [
+        "The Party's spokesperson, Constance Ikokwu made this remark during her appearance on Channels Television's The Morning Brief programme on Tuesday, where she discussed some of the challenges facing the NDC and internal struggles within political parties.",
+        "Verified report tracked directly from official coverage on Peter Obi Is Challenging Tinubu To An Open Debate — NDC."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/nigerian-army-reshuffles-senior-officers-to-strengthen-security-operations/",
+      "source_url": "https://www.channelstv.com/2026/12/22/peter-obi-is-challenging-tinubu-to-an-open-debate-ndc-spokesperson/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/de7a6008454c.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/e2c72cef67b1.jpg"
     },
     {
-      "id": "60edb04f7a81",
-      "title": "Nigeria 2027: Opposition & Coalition Tracker",
-      "summary": "The central question remains whether the opposition can move beyond cooperation on electoral credibility and democratic reform to an agreement on presidential representation.",
+      "id": "a1b6d97f2fdb",
+      "title": "Stranded Mount Fuji Climbers Face Hefty Helicopter Rescue Fees",
+      "summary": "The increase is part of an effort by central Japan's Yamanashi region to prevent \"reckless\" trekking up Mount Fuji, an active volcano and Japan's highest peak, which is covered by snow for much of the year.",
       "bullets": [
-        "The central question remains whether the opposition can move beyond cooperation on electoral credibility and democratic reform to an agreement on presidential representation.",
-        "Verified report tracked directly from official coverage on Nigeria 2027: Opposition & Coalition Tracker."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/nigeria-2027-opposition-coalition-tracker/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/60edb04f7a81.jpg"
-    },
-    {
-      "id": "5da663770f35",
-      "title": "2027 Elections: ‘Lies Upon Lies,’ Tinubu Dismisses Opposition Criticisms",
-      "summary": "President Bola Tinubu ​also dismissed past rumours suggesting his administration intended to relocate the nation's capital from Abuja to Lagos, calling the claims false.",
-      "bullets": [
-        "President Bola Tinubu ​also dismissed past rumours suggesting his administration intended to relocate the nation's capital from Abuja to Lagos, calling the claims false.",
-        "Verified report tracked directly from official coverage on 2027 Elections: ‘Lies Upon Lies,’ Tinubu Dismisses Oppo."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/2027-elections-lies-upon-lies-tinubu-dismisses-opposition-criticism/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/5da663770f35.jpg"
-    },
-    {
-      "id": "48792f386145",
-      "title": "2027: Only Atiku Can Rescue The North From Tinubu — Dele Momodu",
-      "summary": "Momodu predicted that ethnicity would significantly influence the election, with candidates expected to draw substantial support from their respective regions.",
-      "bullets": [
-        "Momodu predicted that ethnicity would significantly influence the election, with candidates expected to draw substantial support from their respective regions.",
-        "Verified report tracked directly from official coverage on 2027: Only Atiku Can Rescue The North From Tinubu — Del."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/2027-only-atiku-can-rescue-the-north-from-tinubu-dele-momodu/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/48792f386145.jpg"
-    },
-    {
-      "id": "e2342e3eae26",
-      "title": "Shettima Hails Tinubu’s FCT Transformation, Urges Abuja Residents To Support APC",
-      "summary": "Vice President Kashim Shettima also dismissed criticisms surrounding President Bola Tinubu’s absence at the party’s rally in Kano last Saturday.",
-      "bullets": [
-        "Vice President Kashim Shettima also dismissed criticisms surrounding President Bola Tinubu’s absence at the party’s rally in Kano last Saturday.",
-        "Verified report tracked directly from official coverage on Shettima Hails Tinubu’s FCT Transformation, Urges Abuja."
+        "The increase is part of an effort by central Japan's Yamanashi region to prevent \"reckless\" trekking up Mount Fuji, an active volcano and Japan's highest peak, which is covered by snow for much of the year.",
+        "Verified report tracked directly from official coverage on Stranded Mount Fuji Climbers Face Hefty Helicopter Resc."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/21/shettima-hails-tinubus-fct-transformation-urges-abuja-residents-to-support-apc/",
+      "source_url": "https://www.channelstv.com/2026/12/22/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees/",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/a1b6d97f2fdb.jpg"
+    },
+    {
+      "id": "df3b3aeccf4e",
+      "title": "‘Into The Unknown’: German Climber Attempts First Everest Winter Climb",
+      "summary": "The West Ridge is a steep and technically demanding route to the world's highest peak that few have even attempted, with extreme winds and brutal temperatures at their worst in winter.",
+      "bullets": [
+        "The West Ridge is a steep and technically demanding route to the world's highest peak that few have even attempted, with extreme winds and brutal temperatures at their worst in winter.",
+        "Verified report tracked directly from official coverage on ‘Into The Unknown’: German Climber Attempts First Evere."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/into-the-unknown-german-climber-attempts-first-everest-winter-climb/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/e2342e3eae26.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/df3b3aeccf4e.jpg"
     },
     {
-      "id": "f9ca5f45a9ea",
-      "title": "Tinubu hails Wike’s transformative leadership in FCT, calls minister ‘supreme leader’",
-      "summary": "The president said Mr Wike and his team had shown commitment to transforming Abuja through ongoing development projects and measures to improve residents' living conditions.",
+      "id": "d8b5fc256639",
+      "title": "‘I can no longer take personal jobs for security reasons’ — Callistus Obinna",
+      "summary": "Mr Obinna denied losing work after the Pastor Bolaji Idowu controversy, saying his family had stopped speaking to him and that he had appealed for paid brand collaborations",
       "bullets": [
-        "The president said Mr Wike and his team had shown commitment to transforming Abuja through ongoing development projects and measures to improve residents' living conditions.",
-        "Verified report tracked directly from official coverage on Tinubu hails Wike’s transformative leadership in FCT, c."
+        "Mr Obinna denied losing work after the Pastor Bolaji Idowu controversy, saying his family had stopped speaking to him and that he had appealed for paid brand collaborations",
+        "Verified report tracked directly from official coverage on ‘I can no longer take personal jobs for security reason."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934045-tinubu-hails-wikes-transformative-leadership-in-fct-calls-minister-supreme-leader.html",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934140-i-can-no-longer-take-personal-jobs-for-security-reasons-callistus-obinna.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T04:42:45.984691+00:00",
-      "image": "images/f9ca5f45a9ea.jpg"
+      "published_at": "2026-12-22T12:17:35.075968+00:00",
+      "image": "images/d8b5fc256639.jpg"
     }
   ]
 }
