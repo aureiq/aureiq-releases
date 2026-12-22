@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-21T23:21:28.764185+00:00",
+  "updated_at": "2026-12-22T04:42:45.984691+00:00",
   "count": 45,
   "stories": [
     {
@@ -22,7 +22,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/4a89e6a40836.jpg"
     },
     {
@@ -39,9 +39,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/6705ff9051b6.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/a663b7ae79b7.jpg"
     },
     {
@@ -79,9 +79,9 @@
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/a6ed57d01550.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/133bfb8de397.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,8 +209,32 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "19e4623a86bc",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+      "bullets": [
+        "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
+        "18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater."
+      ],
+      "numbers": [
+        "5104",
+        "5110",
+        "18",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/19e4623a86bc.jpg"
     },
     {
       "id": "43a1920e4020",
@@ -231,7 +255,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/43a1920e4020.jpg"
     },
     {
@@ -252,7 +276,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/6e1154825caa.jpg"
     },
     {
@@ -271,7 +295,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/67b763e776bd.jpg"
     },
     {
@@ -290,47 +314,26 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/7291c75b6499.jpg"
-    },
-    {
-      "id": "e19155fbff4e",
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-      "bullets": [
-        "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it.",
-        "Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all."
-      ],
-      "numbers": [
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/e19155fbff4e.jpg"
     },
     {
       "id": "611c21b4bf8c",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
       "bullets": [
-        "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
         "Verified report tracked directly from official coverage on US Congress passes AI chip export restrictions in wake ."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
+      "region": "US & Europe",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/611c21b4bf8c.jpg"
     },
     {
@@ -349,7 +352,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/a382b78ff544.jpg"
     },
     {
@@ -368,7 +371,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/9b52dfeba50d.jpg"
     },
     {
@@ -387,7 +390,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/d228d6b96ec8.jpg"
     },
     {
@@ -406,8 +409,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/7cd72bdee72b.jpg"
+    },
+    {
+      "id": "1bb7fdb57c11",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+      "bullets": [
+        "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+        "Verified report tracked directly from official coverage on 'I outgrew Canada': Some Africans are moving back home ."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/1bb7fdb57c11.jpg"
     },
     {
       "id": "1e13654fda9b",
@@ -425,7 +447,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/1e13654fda9b.jpg"
     },
     {
@@ -444,7 +466,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/06493c725b25.jpg"
     },
     {
@@ -463,7 +485,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/a3ed037523cf.jpg"
     },
     {
@@ -484,124 +506,106 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/20345be63cbc.jpg"
     },
     {
-      "id": "301ccc59c07f",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "id": "ebcabef7722d",
+      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
       "bullets": [
-        "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-        "Verified report tracked directly from official coverage on US says thousands of Somali refugees could be deported."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/301ccc59c07f.jpg"
-    },
-    {
-      "id": "a77314662ead",
-      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-      "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-      "bullets": [
-        "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-        "Verified report tracked directly from official coverage on Boat carrying ‘over a dozen migrants’ reaches San Diego."
+        "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+        "Verified report tracked directly from official coverage on Australia’s spy agency blames ‘opportunistic’ criminals."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/a77314662ead.jpg"
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/ebcabef7722d.jpg"
     },
     {
-      "id": "4130749e02cd",
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "id": "ba8412e820fb",
+      "title": "Palestinian man saves puppy after Israeli demolition",
+      "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
       "bullets": [
-        "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-        "Verified report tracked directly from official coverage on US House votes to tighten AI chip exports to China amid."
+        "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+        "Verified report tracked directly from official coverage on Palestinian man saves puppy after Israeli demolition."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
       "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/ba8412e820fb.jpg"
+    },
+    {
+      "id": "26bb51aa8e8b",
+      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+      "bullets": [
+        "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+        "Verified report tracked directly from official coverage on New York mass shooter convicted of hate crimes, may fac."
+      ],
+      "numbers": [
+        "10",
+        "2022"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/26bb51aa8e8b.jpg"
+    },
+    {
+      "id": "4567c893a17f",
+      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "summary": "Revised document sets out rules for Claude when working with other AI systems.",
+      "bullets": [
+        "Revised document sets out rules for Claude when working with other AI systems.",
+        "Verified report tracked directly from official coverage on Anthropic updates Claude ‘constitution’ to curb AI misu."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/4130749e02cd.jpg"
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/4567c893a17f.jpg"
     },
     {
-      "id": "64955e80ffb2",
-      "title": "Famine threatens South Sudan as millions face worsening hunger",
-      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+      "id": "fbc78ea8f048",
+      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
       "bullets": [
-        "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-        "Verified report tracked directly from official coverage on Famine threatens South Sudan as millions face worsening."
+        "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+        "Verified report tracked directly from official coverage on UN Security Council recommends Catherine Pollard as int."
       ],
-      "numbers": [
-        "2027"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/64955e80ffb2.jpg"
-    },
-    {
-      "id": "4359503cd266",
-      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-      "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-      "bullets": [
-        "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-        "Verified report tracked directly from official coverage on Venezuela’s jailed dissidents absent from Christmas cel."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/4359503cd266.jpg"
-    },
-    {
-      "id": "be146c8d9349",
-      "title": "Manchester United go rock bottom of the Premier League",
-      "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-      "bullets": [
-        "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-        "Verified report tracked directly from official coverage on Manchester United go rock bottom of the Premier League."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/be146c8d9349.jpg"
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/fbc78ea8f048.jpg"
     },
     {
       "id": "de7a6008454c",
@@ -619,7 +623,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/de7a6008454c.jpg"
     },
     {
@@ -640,7 +644,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/60edb04f7a81.jpg"
     },
     {
@@ -661,7 +665,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/5da663770f35.jpg"
     },
     {
@@ -682,7 +686,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/48792f386145.jpg"
     },
     {
@@ -701,27 +705,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
       "image": "images/e2342e3eae26.jpg"
     },
     {
-      "id": "0c31b1331c79",
-      "title": "Abducted Borno students, teacher beg Tinubu, Zulum for rescue in new videos",
-      "summary": "The students and a teacher appealed to the government to rescue them from “soldiers of the khilafa (caliphate).”",
+      "id": "f9ca5f45a9ea",
+      "title": "Tinubu hails Wike’s transformative leadership in FCT, calls minister ‘supreme leader’",
+      "summary": "The president said Mr Wike and his team had shown commitment to transforming Abuja through ongoing development projects and measures to improve residents' living conditions.",
       "bullets": [
-        "The students and a teacher appealed to the government to rescue them from “soldiers of the khilafa (caliphate).”",
-        "Verified report tracked directly from official coverage on Abducted Borno students, teacher beg Tinubu, Zulum for ."
+        "The president said Mr Wike and his team had shown commitment to transforming Abuja through ongoing development projects and measures to improve residents' living conditions.",
+        "Verified report tracked directly from official coverage on Tinubu hails Wike’s transformative leadership in FCT, c."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/934016-abducted-borno-students-teacher-beg-tinubu-zulum-for-rescue-in-new-videos.html",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934045-tinubu-hails-wikes-transformative-leadership-in-fct-calls-minister-supreme-leader.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-21T23:21:28.764185+00:00",
-      "image": "images/0c31b1331c79.jpg"
+      "published_at": "2026-12-22T04:42:45.984691+00:00",
+      "image": "images/f9ca5f45a9ea.jpg"
     }
   ]
 }
