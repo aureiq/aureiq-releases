@@ -1,111 +1,76 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-22T19:43:52.395980+00:00",
-  "count": 40,
+  "updated_at": "2026-12-23T00:01:35.101053+00:00",
+  "count": 35,
   "stories": [
     {
-      "id": "21c1e77fe4f3",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "id": "b1677598317a",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]",
       "bullets": [
-        "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-        "Verified report tracked directly from official coverage on Worsening conditions in Gaza, West Bank require $4.6 bi."
+        "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+        "The agency is targeting no earlier than 6 a.m."
       ],
       "numbers": [
-        "$4.6 billion",
-        "2027"
+        "39",
+        "28",
+        "8230"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "region": "Middle East & Asia",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/21c1e77fe4f3.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/b1677598317a.jpg"
     },
     {
-      "id": "dd61dff9dfe8",
-      "title": "As super El Niño peaks, impact will last through 2027",
-      "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+      "id": "e31ce02e2024",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage [&#8230;]",
       "bullets": [
-        "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
-        "Verified report tracked directly from official coverage on As super El Niño peaks, impact will last through 2027."
+        "NASA will provide coverage of a series of U.S.",
+        "spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec."
       ],
       "numbers": [
-        "2027",
-        "2026"
+        "21",
+        "24",
+        "8230"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/dd61dff9dfe8.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/e31ce02e2024.jpg"
     },
     {
-      "id": "4a89e6a40836",
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+      "id": "c66955b8a6e3",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]",
       "bullets": [
-        "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-        "Verified report tracked directly from official coverage on World News in Brief: Deadly attacks on Zaporizhzhia, dr."
+        "2026 was a historic year for NASA.",
+        "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning."
       ],
       "numbers": [
-        "10",
-        "70"
+        "2026",
+        "50",
+        "8230"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/4a89e6a40836.jpg"
-    },
-    {
-      "id": "6705ff9051b6",
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-      "bullets": [
-        "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-        "Verified report tracked directly from official coverage on Security Council recommends Catherine Pollard as Careta."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/6705ff9051b6.jpg"
-    },
-    {
-      "id": "a663b7ae79b7",
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-      "bullets": [
-        "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-        "Verified report tracked directly from official coverage on ‘Real’ risk of security vacuum as UN peacekeepers prepa."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/a663b7ae79b7.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/c66955b8a6e3.jpg"
     },
     {
       "id": "da5220073ac6",
@@ -127,7 +92,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/da5220073ac6.jpg"
     },
     {
@@ -150,75 +115,69 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/20fa202f7e33.jpg"
     },
     {
-      "id": "19e4623a86bc",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+      "id": "f216989c875b",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "bullets": [
-        "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
-        "18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater."
+        "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "Verified report tracked directly from official coverage on Trump confirms deal to sell historic building near Whit."
       ],
       "numbers": [
-        "5104",
-        "5110",
-        "18",
-        "2026"
+        "$25"
       ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/19e4623a86bc.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/f216989c875b.jpg"
     },
     {
-      "id": "43a1920e4020",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]",
+      "id": "7676bb65de6c",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
       "bullets": [
-        "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-        "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]"
+        "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "Verified report tracked directly from official coverage on SpaceX makes historic double catch of Starship rocket."
       ],
       "numbers": [
-        "$160 million",
-        "8230"
+        "16"
       ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/43a1920e4020.jpg"
-    },
-    {
-      "id": "6e1154825caa",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]",
-      "bullets": [
-        "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
-        "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/6e1154825caa.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/7676bb65de6c.jpg"
+    },
+    {
+      "id": "dc0461e98f71",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "bullets": [
+        "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "Verified report tracked directly from official coverage on What we know about Ukraine's new ballistic missile."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/dc0461e98f71.jpg"
     },
     {
       "id": "22c6b911ed7e",
@@ -236,7 +195,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/22c6b911ed7e.jpg"
     },
     {
@@ -255,67 +214,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/7f6bbd6dd824.jpg"
-    },
-    {
-      "id": "f7de692c0c55",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "bullets": [
-        "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-        "Verified report tracked directly from official coverage on Serbia blast death toll rises to 20 as Russia continues."
-      ],
-      "numbers": [
-        "20"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/f7de692c0c55.jpg"
-    },
-    {
-      "id": "61cf584b1c4c",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "bullets": [
-        "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-        "Verified report tracked directly from official coverage on China and EU criticise US move to restrict AI chip expo."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/61cf584b1c4c.jpg"
-    },
-    {
-      "id": "dc098260ea08",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "bullets": [
-        "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-        "Verified report tracked directly from official coverage on New Israeli PM Eisenkot to meet Trump for first time, w."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/dc098260ea08.jpg"
     },
     {
       "id": "df3547ac4d12",
@@ -335,7 +235,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/df3547ac4d12.jpg"
     },
     {
@@ -356,7 +256,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
@@ -375,7 +275,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/1bb7fdb57c11.jpg"
     },
     {
@@ -394,7 +294,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/d8827760e5e9.jpg"
     },
     {
@@ -413,107 +313,170 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/a760f630d91f.jpg"
     },
     {
-      "id": "45261402475c",
-      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "id": "d24e52feb8b6",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
       "bullets": [
-        "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
-        "Verified report tracked directly from official coverage on Israeli student says he’d rather be a Nazi than an Arab."
+        "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+        "Verified report tracked directly from official coverage on Eisenkot arrives at Mar-a-Lago for first meeting with T."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/45261402475c.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/d24e52feb8b6.jpg"
     },
     {
-      "id": "a8840ba6d4f4",
-      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "id": "d1afc7e42edc",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
       "bullets": [
-        "The appeal marks the latest jab in a broader battle over press freedom in the US.",
-        "Verified report tracked directly from official coverage on US FCC appeals a court ruling in Disney licence renewal."
+        "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+        "Verified report tracked directly from official coverage on US approves $12bn ballistic warning system for Saudi Ar."
+      ],
+      "numbers": [
+        "$12"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/d1afc7e42edc.jpg"
+    },
+    {
+      "id": "3000f1088ae8",
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
+      "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+      "bullets": [
+        "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+        "Verified report tracked directly from official coverage on Crane falls onto six-storey apartment building in Istan."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/a8840ba6d4f4.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/3000f1088ae8.jpg"
     },
     {
-      "id": "75a60c3f6747",
-      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-      "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
+      "id": "164647671b37",
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
       "bullets": [
-        "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
-        "Verified report tracked directly from official coverage on Top ICC official says states must act ‘now’ to protect ."
+        "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+        "Verified report tracked directly from official coverage on Mexico’s president condemns death of another Mexican in."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/164647671b37.jpg"
+    },
+    {
+      "id": "7b7771bd9a7d",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "bullets": [
+        "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+        "Verified report tracked directly from official coverage on More than 70 quarantined in Swiss border city after mea."
       ],
       "numbers": [
-        "039"
+        "70",
+        "350"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/7b7771bd9a7d.jpg"
+    },
+    {
+      "id": "ef0145a302db",
+      "title": "[VIDEO] Oborevwori Alleges Omo-Agege Asked Him To Rig APC Senate Primary But He Refused",
+      "summary": "The governor made the allegations while addressing supporters at APC campaign rallies in Ughelli North and Ughelli South ahead of the 2027 general elections.",
+      "bullets": [
+        "The governor made the allegations while addressing supporters at APC campaign rallies in Ughelli North and Ughelli South ahead of the 2027 general elections.",
+        "Verified report tracked directly from official coverage on [VIDEO] Oborevwori Alleges Omo-Agege Asked Him To Rig A."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/video-oborevwori-alleges-omo-agege-asked-him-to-rig-apc-senate-primary-but-he-refused/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/ef0145a302db.jpg"
+    },
+    {
+      "id": "6ea39625b9de",
+      "title": "Kano’s Rallies And The Race To Settle The Ballot",
+      "summary": "The APC held its Kano rally with Vice President Kashim Shettima standing in for President Bola Tinubu.",
+      "bullets": [
+        "The APC held its Kano rally with Vice President Kashim Shettima standing in for President Bola Tinubu.",
+        "Verified report tracked directly from official coverage on Kano’s Rallies And The Race To Settle The Ballot."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/kanos-rallies-and-the-race-to-settle-the-ballot/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/6ea39625b9de.jpg"
+    },
+    {
+      "id": "a8c43ed0a5b8",
+      "title": "Tinubu To Present 2027 Budget To National Assembly December 29",
+      "summary": "The presentation is expected to take place at the House of Representatives chamber at 1pm, with lawmakers from both chambers in attendance.",
+      "bullets": [
+        "The presentation is expected to take place at the House of Representatives chamber at 1pm, with lawmakers from both chambers in attendance.",
+        "Verified report tracked directly from official coverage on Tinubu To Present 2027 Budget To National Assembly Dece."
+      ],
+      "numbers": [
+        "2027",
+        "29"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/22/tinubu-to-present-2027-budget-to-national-assembly-december-29/",
+      "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/75a60c3f6747.jpg"
-    },
-    {
-      "id": "ae6f9805c516",
-      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
-      "bullets": [
-        "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
-        "Verified report tracked directly from official coverage on Sixth man jailed for sexual abuse of British woman in P."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/ae6f9805c516.jpg"
-    },
-    {
-      "id": "96b60e995619",
-      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
-      "bullets": [
-        "The former president has suggested he could be arrested too after several of his allies were detained.",
-        "Verified report tracked directly from official coverage on Serbian ex-PM arrested for alleged corruption: Could Vu."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/96b60e995619.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/a8c43ed0a5b8.jpg"
     },
     {
       "id": "68bfd050d31b",
@@ -533,7 +496,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/68bfd050d31b.jpg"
     },
     {
@@ -554,191 +517,214 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
       "image": "images/92c71c53074a.jpg"
     },
     {
-      "id": "1f94d38a3aa4",
-      "title": "Governor Otu Suspends Campaign, Visits Accident Victims In Ikom",
-      "summary": "Otu visited the injured victims at Bakor Clinic, Nde, Ikom, on Tuesday, where he received updates on their condition and expressed concern over the incident.",
+      "id": "ea5f06100e83",
+      "title": "First Lady Commends Uba Sani For Sustaining Christmas Carol",
+      "summary": "According to her, the gesture was aimed at supporting Christians to celebrate Christmas, adding that similar assistance would be extended to Muslims during the forthcoming Sallah festivities.",
       "bullets": [
-        "Otu visited the injured victims at Bakor Clinic, Nde, Ikom, on Tuesday, where he received updates on their condition and expressed concern over the incident.",
-        "Verified report tracked directly from official coverage on Governor Otu Suspends Campaign, Visits Accident Victims."
+        "According to her, the gesture was aimed at supporting Christians to celebrate Christmas, adding that similar assistance would be extended to Muslims during the forthcoming Sallah festivities.",
+        "Verified report tracked directly from official coverage on First Lady Commends Uba Sani For Sustaining Christmas C."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/governor-otu-suspends-campaign-visits-accident-victims-in-ikom/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/1f94d38a3aa4.jpg"
-    },
-    {
-      "id": "ff1181072462",
-      "title": "Gunmen Abduct Widow, Two Others In Ondo Community",
-      "summary": "The three victims were reportedly kidnapped on Monday evening shortly after returning from their shop at Oba-Ile.",
-      "bullets": [
-        "The three victims were reportedly kidnapped on Monday evening shortly after returning from their shop at Oba-Ile.",
-        "Verified report tracked directly from official coverage on Gunmen Abduct Widow, Two Others In Ondo Community."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/gunmen-abduct-widow-two-others-in-ondo-community/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/ff1181072462.jpg"
-    },
-    {
-      "id": "e1e264d757c3",
-      "title": "Australia Digs Coal And Pumps Gas After ‘COP Flop’",
-      "summary": "Mining superpower Australia urged the world to shift towards cleaner electricity as it led negotiations for this year's UN climate summit in Turkey.",
-      "bullets": [
-        "Mining superpower Australia urged the world to shift towards cleaner electricity as it led negotiations for this year's UN climate summit in Turkey.",
-        "Verified report tracked directly from official coverage on Australia Digs Coal And Pumps Gas After ‘COP Flop’."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/australia-digs-coal-and-pumps-gas-after-cop-flop/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/e1e264d757c3.jpg"
-    },
-    {
-      "id": "dd1a6b83c294",
-      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
-      "summary": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol.",
-      "bullets": [
-        "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol.",
-        "Verified report tracked directly from official coverage on Navy dismantles another 5 illegal refining sites in Riv."
-      ],
-      "numbers": [
-        "149,000"
-      ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
+      "source_url": "https://www.premiumtimesng.com/promoted/934293-first-lady-commends-uba-sani-for-sustaining-christmas-carol.html",
       "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/dd1a6b83c294.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/ea5f06100e83.jpg"
     },
     {
-      "id": "a0f578cec39a",
-      "title": "Uzodimma presents ₦1.3 trn 2027 Appropriation Bill to Imo Assembly",
-      "summary": "The budget proposal sets ₦1.09 trillion aside for capital expenditure, representing 82 per cent of the budget outlay.",
+      "id": "6f60d644f13c",
+      "title": "Tinubu to present 2027 budget before National Assembly",
+      "summary": "The 2027 budget will be the fourth annual appropriation proposal to be presented by President Tinubu since he assumed office in May 2023.",
       "bullets": [
-        "The budget proposal sets ₦1.09 trillion aside for capital expenditure, representing 82 per cent of the budget outlay.",
-        "Verified report tracked directly from official coverage on Uzodimma presents ₦1.3 trn 2027 Appropriation Bill to I."
+        "The 2027 budget will be the fourth annual appropriation proposal to be presented by President Tinubu since he assumed office in May 2023.",
+        "Verified report tracked directly from official coverage on Tinubu to present 2027 budget before National Assembly."
       ],
       "numbers": [
-        "₦1.3",
         "2027",
-        "₦1.09 trillion",
-        "82"
+        "2023"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/934257-uzodimma-presents-%e2%82%a61-3-trn-2027-appropriation-bill-to-imo-assembly.html",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/a0f578cec39a.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/6f60d644f13c.jpg"
     },
     {
-      "id": "88dd9d014c27",
-      "title": "Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised",
-      "summary": "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies.",
+      "id": "b4d975276aab",
+      "title": "INEC trains 50 media professionals for 2027 election coverage",
+      "summary": "The training, held on Tuesday in Calabar, aimed at equipping journalists with the requisite knowledge and professional skills to report the electoral process accurately, responsibly, and impartially.",
       "bullets": [
-        "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies.",
-        "Verified report tracked directly from official coverage on Peter Obi’s spokesperson reacts to PREMIUM TIMES findin."
+        "The training, held on Tuesday in Calabar, aimed at equipping journalists with the requisite knowledge and professional skills to report the electoral process accurately, responsibly, and impartially.",
+        "Verified report tracked directly from official coverage on INEC trains 50 media professionals for 2027 election co."
       ],
       "numbers": [
-        "12"
+        "50",
+        "2027"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934256-peter-obis-spokesperson-reacts-to-premium-times-findings-but-dodges-issues-raised.html",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934289-inec-trains-50-media-professionals-for-2027-election-coverage.html",
       "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/88dd9d014c27.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/b4d975276aab.jpg"
     },
     {
-      "id": "18f43ea36552",
-      "title": "The man who went to carry money and the empty granary of 2050, By Mohammed Dahiru Aminu",
-      "summary": "The Nigerian sociologist Peter Ekeh saw this clearly in 1975. In his celebrated essay, “Colonialism and the Two Publics in Africa”, he argued that the African elite lives between two moral worlds.",
+      "id": "759afc42832e",
+      "title": "Court throws out suit challenging Delta APC primary result",
+      "summary": "Justice Inyang Ekwo held that the man who filed the suit lacked the locus standi to challenge the primary election because he did not participate in the exercise.",
       "bullets": [
-        "The Nigerian sociologist Peter Ekeh saw this clearly in 1975.",
-        "In his celebrated essay, “Colonialism and the Two Publics in Africa”, he argued that the African elite lives between two moral worlds."
+        "Justice Inyang Ekwo held that the man who filed the suit lacked the locus standi to challenge the primary election because he did not participate in the exercise.",
+        "Verified report tracked directly from official coverage on Court throws out suit challenging Delta APC primary res."
       ],
-      "numbers": [
-        "2050",
-        "1975"
-      ],
+      "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934251-the-man-who-went-to-carry-money-and-the-empty-granary-of-2050-by-mohammed-dahiru-aminu.html",
+      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934286-court-throws-out-suit-challenging-delta-apc-primary-result.html",
       "region": "Nigeria",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/18f43ea36552.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/759afc42832e.jpg"
     },
     {
-      "id": "0cb5a82ffd92",
-      "title": "Intergenerational dialogue explores pioneer journalist Plaatje’s evidentiary approach",
-      "summary": "SABC’s Keith Sayster tells viewers: “Sol Plaatje was a journalist, linguist, writer, intellectual, translator and a tireless advocate for human dignity and equality.”",
+      "id": "57b3efd06967",
+      "title": "Mayweather, Harrysong headline celebrity boxing showdown in Lagos",
+      "summary": "Former world champion Jeff Mayweather will face Nigerian singer Harrysong in an exhibition bout at The Showdown Experience, which will combine celebrity boxing with live music and cultural performances in Lagos",
       "bullets": [
-        "SABC’s Keith Sayster tells viewers: “Sol Plaatje was a journalist, linguist, writer, intellectual, translator and a tireless advocate for human dignity and equality.”",
-        "Verified report tracked directly from official coverage on Intergenerational dialogue explores pioneer journalist ."
+        "Former world champion Jeff Mayweather will face Nigerian singer Harrysong in an exhibition bout at The Showdown Experience, which will combine celebrity boxing with live music and cultural performances in Lagos",
+        "Verified report tracked directly from official coverage on Mayweather, Harrysong headline celebrity boxing showdow."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934241-intergenerational-dialogue-explores-pioneer-journalist-plaatjes-evidentiary-approach.html",
+      "source_url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/934281-mayweather-harrysong-headline-celebrity-boxing-showdown-in-lagos.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/0cb5a82ffd92.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/57b3efd06967.jpg"
     },
     {
-      "id": "de035aa0eb31",
-      "title": "US holds military drills near Cuba as tensions grow",
-      "summary": "US military drills near Cuba, including around Guantanamo Bay, come as Washington piles pressure on Havana and Diaz-Canel warns of 'hell on Earth' for inva Read More: https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/",
+      "id": "0c13c9c0b198",
+      "title": "ILO urges stronger protection for migrant workers",
+      "summary": "The ILO urges governments to strengthen migrant workers protection through fair recruitment safeguards in bilateral labour migration agreements. Read More: https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/",
       "bullets": [
-        "US military drills near Cuba, including around Guantanamo Bay, come as Washington piles pressure on Havana and Diaz-Canel warns of 'hell on Earth' for inva Read More: https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/",
-        "Verified report tracked directly from official coverage on US holds military drills near Cuba as tensions grow."
+        "The ILO urges governments to strengthen migrant workers protection through fair recruitment safeguards in bilateral labour migration agreements.",
+        "Read More: https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/"
       ],
       "numbers": [],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/us-holds-military-drills-near-cuba-as-tensions-grow/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "US & Europe",
+      "source_url": "https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/0c13c9c0b198.jpg"
+    },
+    {
+      "id": "0669a67410ab",
+      "title": "NIPR honours firms",
+      "summary": "Dangote Group, Unilever Nigeria and Moniepoint were recognised at the 11th Lagos PR Industry Gala and Awards by the NIPR Lagos chapter at MUSON Centre. Read More: https://punchng.com/nipr-honours-firms/",
+      "bullets": [
+        "Dangote Group, Unilever Nigeria and Moniepoint were recognised at the 11th Lagos PR Industry Gala and Awards by the NIPR Lagos chapter at MUSON Centre.",
+        "Read More: https://punchng.com/nipr-honours-firms/"
+      ],
+      "numbers": [
+        "11"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/nipr-honours-firms/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-22T19:43:52.395980+00:00",
-      "image": "images/de035aa0eb31.jpg"
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/0669a67410ab.jpg"
+    },
+    {
+      "id": "d7b011618e09",
+      "title": "Transcorp Power earns safety award at Abuja conference",
+      "summary": "Transcorp Power wins the International Safety Performance Award 2026 at the 16th International Safety Conference in Abuja, recognising its workplace safety Read More: https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/",
+      "bullets": [
+        "Transcorp Power wins the International Safety Performance Award 2026 at the 16th International Safety Conference in Abuja, recognising its workplace safety Read More: https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/",
+        "Verified report tracked directly from official coverage on Transcorp Power earns safety award at Abuja conference."
+      ],
+      "numbers": [
+        "2026",
+        "16"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/d7b011618e09.jpg"
+    },
+    {
+      "id": "fc01bcd1f899",
+      "title": "Onion prices crash as govt backs local farmers",
+      "summary": "Onion prices have dropped from N300,000–N400,000 to N100,000–N120,000 per bag after interventions to boost local production, the Bank of Agriculture says. Read More: https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/",
+      "bullets": [
+        "Onion prices have dropped from N300,000–N400,000 to N100,000–N120,000 per bag after interventions to boost local production, the Bank of Agriculture says.",
+        "Read More: https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/"
+      ],
+      "numbers": [
+        "300,000",
+        "400,000",
+        "100,000",
+        "120,000"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/fc01bcd1f899.jpg"
+    },
+    {
+      "id": "8c1c6dfa77da",
+      "title": "Wopa backs Nigeria’s Olympic swimming medal ambition",
+      "summary": "Nigeria Aquatics Federation VP Owolabi Wopa says Nigeria can win Olympic swimming medals as Lagos Team A top the National Junior Swimming Championship. Read More: https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/",
+      "bullets": [
+        "Nigeria Aquatics Federation VP Owolabi Wopa says Nigeria can win Olympic swimming medals as Lagos Team A top the National Junior Swimming Championship.",
+        "Read More: https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "image": "images/8c1c6dfa77da.jpg"
     }
   ]
 }
