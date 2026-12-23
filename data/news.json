@@ -1,8 +1,27 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-23T14:29:24.489022+00:00",
+  "updated_at": "2026-12-23T20:17:53.168410+00:00",
   "count": 40,
   "stories": [
+    {
+      "id": "869e7f71921c",
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+      "bullets": [
+        "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+        "Verified report tracked directly from official coverage on UN chief: ‘Choose peace’ as millions face war this holi."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/869e7f71921c.jpg"
+    },
     {
       "id": "4d9bfe770500",
       "title": "Iran: Repression intensifies a year after protest crackdown",
@@ -19,7 +38,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/4d9bfe770500.jpg"
     },
     {
@@ -40,7 +59,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/44f8658e149e.jpg"
     },
     {
@@ -61,7 +80,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/ad6a6f18eca1.jpg"
     },
     {
@@ -83,34 +102,84 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/e7e8b6599eef.jpg"
     },
     {
-      "id": "d7654e8bd2e9",
-      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+      "id": "47b71f0cd13f",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]",
       "bullets": [
-        "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
-        "Verified report tracked directly from official coverage on Catherine Pollard: A career behind the scenes at the Un."
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
+        "The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]"
       ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/d7654e8bd2e9.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/47b71f0cd13f.jpg"
+    },
+    {
+      "id": "f95dd3b7618d",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
+      "bullets": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]"
+      ],
+      "numbers": [
+        "2012",
+        "5,112",
+        "24",
+        "39"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/f95dd3b7618d.jpg"
+    },
+    {
+      "id": "daa1706b4792",
+      "title": "Christmas in Low Earth Orbit",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit&#8230;.\" International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up [&#8230;]",
+      "bullets": [
+        "NASA astronaut Anil Menon posted this image to X on Dec.",
+        "17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit&#8230;.\" International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes."
+      ],
+      "numbers": [
+        "17",
+        "2026",
+        "8230",
+        "90"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/daa1706b4792.jpg"
     },
     {
       "id": "70f90763dfe6",
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing [&#8230;]",
+      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova...",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos!",
         "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
       ],
       "numbers": [
@@ -126,7 +195,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/70f90763dfe6.jpg"
     },
     {
@@ -149,126 +218,16 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/b1677598317a.jpg"
     },
     {
-      "id": "e31ce02e2024",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown [&#8230;]",
-      "bullets": [
-        "Editor’s note: This advisory was updated on Dec.",
-        "22, 2026, to reflect the latest coverage and U.S."
-      ],
-      "numbers": [
-        "22",
-        "2026",
-        "102",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/e31ce02e2024.jpg"
-    },
-    {
-      "id": "c66955b8a6e3",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]",
-      "bullets": [
-        "2026 was a historic year for NASA.",
-        "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning."
-      ],
-      "numbers": [
-        "2026",
-        "50",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/c66955b8a6e3.jpg"
-    },
-    {
-      "id": "da5220073ac6",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [&#8230;]",
-      "bullets": [
-        "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
-        "The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers."
-      ],
-      "numbers": [
-        "2026",
-        "10",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/da5220073ac6.jpg"
-    },
-    {
-      "id": "5f10bc4fd7a4",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "bullets": [
-        "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-        "Verified report tracked directly from official coverage on Trump confirms deal to sell historic property near Whit."
-      ],
-      "numbers": [
-        "$25"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/5f10bc4fd7a4.jpg"
-    },
-    {
-      "id": "ca0234ebd432",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "bullets": [
-        "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-        "Verified report tracked directly from official coverage on No immediate plan for further military action in Iran, ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/ca0234ebd432.jpg"
-    },
-    {
-      "id": "e065bf2d0571",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "id": "12e5b5c5d58e",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "bullets": [
         "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "Verified report tracked directly from official coverage on Russian strikes kill at least 14 in Ukraine on eve of C."
+        "Verified report tracked directly from official coverage on Russian strikes kill at least 14 in Ukraine as Christma."
       ],
       "numbers": [
         "14"
@@ -280,8 +239,67 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/e065bf2d0571.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/12e5b5c5d58e.jpg"
+    },
+    {
+      "id": "3cb9398eda7d",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "bullets": [
+        "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "Verified report tracked directly from official coverage on Hollywood remembers 'extraordinary' Clint Eastwood afte."
+      ],
+      "numbers": [
+        "96"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/3cb9398eda7d.jpg"
+    },
+    {
+      "id": "ddbe7e441319",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "bullets": [
+        "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+        "Verified report tracked directly from official coverage on Hezbollah supporters disrupt Beirut airport access as p."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/ddbe7e441319.jpg"
+    },
+    {
+      "id": "d94221f3ab90",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "bullets": [
+        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "Verified report tracked directly from official coverage on Anthropic's internal AI agents could cheat safety contr."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/d94221f3ab90.jpg"
     },
     {
       "id": "25ba8d180af8",
@@ -299,27 +317,8 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/25ba8d180af8.jpg"
-    },
-    {
-      "id": "8e4b78866cd3",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "bullets": [
-        "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-        "Verified report tracked directly from official coverage on Dozens killed in second deadly mudslide in Peru in a we."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/8e4b78866cd3.jpg"
     },
     {
       "id": "0f39234849fb",
@@ -337,10 +336,29 @@
       "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/0f39234849fb.jpg"
+    },
+    {
+      "id": "ad272d4c92eb",
+      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
+      "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+      "bullets": [
+        "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+        "Verified report tracked directly from official coverage on Nigeria blacklists suspected financiers of terror group."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/ad272d4c92eb.jpg"
     },
     {
       "id": "9f018b7c1632",
@@ -358,7 +376,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/9f018b7c1632.jpg"
     },
     {
@@ -379,7 +397,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/df3547ac4d12.jpg"
     },
     {
@@ -400,354 +418,337 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
-      "id": "1bb7fdb57c11",
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+      "id": "25f73278a057",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
       "bullets": [
-        "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-        "Verified report tracked directly from official coverage on 'I outgrew Canada': Some Africans are moving back home ."
+        "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+        "Verified report tracked directly from official coverage on Drone attacks target three oil tankers near Basra, Iraq."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/1bb7fdb57c11.jpg"
-    },
-    {
-      "id": "5a2927c9a668",
-      "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
-      "summary": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
-      "bullets": [
-        "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
-        "Verified report tracked directly from official coverage on Man City’s Maresca defends under-fire Donnarumma as New."
-      ],
-      "numbers": [
-        "039"
-      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/5a2927c9a668.jpg"
-    },
-    {
-      "id": "e308e7c2bc9e",
-      "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-      "summary": "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death.",
-      "bullets": [
-        "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death.",
-        "Verified report tracked directly from official coverage on Maradona fans relive Argentina icon’s death as doctors ."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-      "region": "Global",
-      "category": "Health",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/e308e7c2bc9e.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/25f73278a057.jpg"
     },
     {
-      "id": "aabb7c74c4f6",
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "summary": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+      "id": "48c506da5b42",
+      "title": "Dozens dead in second landslide to hit Peru in a week",
+      "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
       "bullets": [
-        "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
-        "Verified report tracked directly from official coverage on ‘Board of Peace’ accused of adopting Israeli position b."
+        "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+        "Verified report tracked directly from official coverage on Dozens dead in second landslide to hit Peru in a week."
       ],
-      "numbers": [],
+      "numbers": [
+        "34",
+        "100"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/aabb7c74c4f6.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/48c506da5b42.jpg"
     },
     {
-      "id": "8fe440184166",
-      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+      "id": "35019902df68",
+      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
       "bullets": [
-        "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
-        "Verified report tracked directly from official coverage on French students from Jewish schools ‘volunteered at Isr."
+        "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
+        "Verified report tracked directly from official coverage on US confirms death of Mahmood Habibi after more than fou."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
       "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/8fe440184166.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/35019902df68.jpg"
     },
     {
-      "id": "e77ebb91202f",
-      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+      "id": "d1d1b85de5a3",
+      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+      "summary": "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
       "bullets": [
-        "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-        "Verified report tracked directly from official coverage on Hezbollah supporters cripple traffic in Beirut with roa."
+        "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+        "Verified report tracked directly from official coverage on Q&A: Cuba’s top diplomat in Washington discusses US thr."
       ],
-      "numbers": [],
+      "numbers": [
+        "039"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/e77ebb91202f.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/d1d1b85de5a3.jpg"
     },
     {
-      "id": "693e4957d887",
-      "title": "Yuletide: NCDC Urges Nigerians To Take Precautions Against COVID-19, Others",
-      "summary": "The agency noted that recent reports from the WHO indicated an increased global activity of COVID-19 and influenza, with elevated influenza activity reported in some West African countries.",
+      "id": "34f70a0d89a5",
+      "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+      "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
       "bullets": [
-        "The agency noted that recent reports from the WHO indicated an increased global activity of COVID-19 and influenza, with elevated influenza activity reported in some West African countries.",
-        "Verified report tracked directly from official coverage on Yuletide: NCDC Urges Nigerians To Take Precautions Agai."
+        "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+        "Verified report tracked directly from official coverage on Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to w."
       ],
       "numbers": [
-        "19"
+        "1,000"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/yuletide-ncdc-urges-nigerians-to-take-precautions-against-covid-19-others/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/693e4957d887.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/34f70a0d89a5.jpg"
     },
     {
-      "id": "0fb2d7c57455",
-      "title": "Obi Challenges Accusers To Produce Evidence Of Code Of Conduct Violations",
-      "summary": "Peter Obi also challenged other presidential candidates, including President Bola Tinubu, to make their records in public office available for public scrutiny.",
+      "id": "d68893d0e701",
+      "title": "ADC Leadership Crisis: Atiku’s Candidacy Not Affected By Appeal Court Ruling – Kenneth Okonkwo",
+      "summary": "Okonkwo argued that Atiku’s candidacy was not an issue before the Federal High Court.",
       "bullets": [
-        "Peter Obi also challenged other presidential candidates, including President Bola Tinubu, to make their records in public office available for public scrutiny.",
-        "Verified report tracked directly from official coverage on Obi Challenges Accusers To Produce Evidence Of Code Of ."
+        "Okonkwo argued that Atiku’s candidacy was not an issue before the Federal High Court.",
+        "Verified report tracked directly from official coverage on ADC Leadership Crisis: Atiku’s Candidacy Not Affected B."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/obi-challenges-accusers-to-produce-evidence-of-code-of-conduct-violations/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/0fb2d7c57455.jpg"
-    },
-    {
-      "id": "12121fbb7220",
-      "title": "Maresca Dismisses Man City Regret Over Trafford Exit Despite Donnarumma Slump",
-      "summary": "The 27-year-old Italy international on Saturday gifted a late goal to Hull when he passed the ball straight to Ilyas Ansah, who gratefully slotted home, though City held on for a 2-1 win.",
-      "bullets": [
-        "The 27-year-old Italy international on Saturday gifted a late goal to Hull when he passed the ball straight to Ilyas Ansah, who gratefully slotted home, though City held on for a 2-1 win.",
-        "Verified report tracked directly from official coverage on Maresca Dismisses Man City Regret Over Trafford Exit De."
-      ],
-      "numbers": [
-        "27"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/maresca-dismisses-man-city-regret-over-trafford-exit-despite-donnarumma-slump/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/12121fbb7220.jpg"
-    },
-    {
-      "id": "a54ddccf43cd",
-      "title": "Niger 2027: Nami To Appeal Court Judgment, Unveils Seven-Point Governance Plan",
-      "summary": "Mamman Nami said though the judgment was expected, he was confident that justice would prevail.",
-      "bullets": [
-        "Mamman Nami said though the judgment was expected, he was confident that justice would prevail.",
-        "Verified report tracked directly from official coverage on Niger 2027: Nami To Appeal Court Judgment, Unveils Seve."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/niger-2027-nami-to-appeal-court-judgment-unveils-seven-point-governance-plan/",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/a54ddccf43cd.jpg"
-    },
-    {
-      "id": "2c5406c4f2d4",
-      "title": "FAAN Tops ICPC’s 2026 Anti-Corruption, Transparency Ranking",
-      "summary": "It also secured the 13th position among 388 assessed federal ministries, departments and agencies in the 2026 Ethics and Integrity Compliance Scorecard, with an impressive score of 83.80 per cent.",
-      "bullets": [
-        "It also secured the 13th position among 388 assessed federal ministries, departments and agencies in the 2026 Ethics and Integrity Compliance Scorecard, with an impressive score of 83.80 per cent.",
-        "Verified report tracked directly from official coverage on FAAN Tops ICPC’s 2026 Anti-Corruption, Transparency Ran."
-      ],
-      "numbers": [
-        "2026",
-        "13",
-        "388",
-        "83.80"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/faan-tops-icpcs-2026-anti-corruption-transparency-ranking/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/2c5406c4f2d4.jpg"
-    },
-    {
-      "id": "f6cc01c72f0a",
-      "title": "Reviewing Hussaini Abdu’s Thesis on State of Anarchy, By Samuel Aruwan",
-      "summary": "One hopes that the issues raised in \"State of Anarchy\" will find expression in policy, governance and the conduct of those entrusted with political power.",
-      "bullets": [
-        "One hopes that the issues raised in \"State of Anarchy\" will find expression in policy, governance and the conduct of those entrusted with political power.",
-        "Verified report tracked directly from official coverage on Reviewing Hussaini Abdu’s Thesis on State of Anarchy, B."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/artsbooks/934369-reviewing-hussaini-abdus-thesis-on-state-of-anarchy-by-samuel-aruwan.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/f6cc01c72f0a.jpg"
-    },
-    {
-      "id": "214324a53bcc",
-      "title": "Alleged terror financier threatens legal action as IPOB denies link",
-      "summary": "Ngozi Orabueze, one of seven Nigerians designated by the federal government for alleged terrorism financing, has threatened legal action against the Attorney General of the Federation, Lateef Fagbemi, unless her name is withdrawn from the Nigeria Sanctions List.",
-      "bullets": [
-        "Ngozi Orabueze, one of seven Nigerians designated by the federal government for alleged terrorism financing, has threatened legal action against the Attorney General of the Federation, Lateef Fagbemi, unless her name is withdrawn from the Nigeria Sanctions List.",
-        "Verified report tracked directly from official coverage on Alleged terror financier threatens legal action as IPOB."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934362-alleged-terror-financier-threatens-legal-action-as-ipob-denies-link.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/214324a53bcc.jpg"
-    },
-    {
-      "id": "559fbd912298",
-      "title": "Kenya declares end to Ebola outbreak after 42 days without new cases",
-      "summary": "Kenya’s declaration comes 15 days after Nigeria declared the end of its Ebola outbreak on 8 December.",
-      "bullets": [
-        "Kenya’s declaration comes 15 days after Nigeria declared the end of its Ebola outbreak on 8 December.",
-        "Verified report tracked directly from official coverage on Kenya declares end to Ebola outbreak after 42 days with."
-      ],
-      "numbers": [
-        "42",
-        "15"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/934360-kenya-declares-end-to-ebola-outbreak-after-42-days-without-new-cases.html",
+      "source_url": "https://www.channelstv.com/2026/12/23/adc-leadership-crisis-atikus-candidacy-not-affected-by-appeal-court-ruling-kenneth-okonkwo/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/559fbd912298.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/d68893d0e701.jpg"
     },
     {
-      "id": "b8f3a285816f",
-      "title": "2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger",
-      "summary": "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations",
+      "id": "2297cbb43d59",
+      "title": "Tinubu Arrives In Lagos For Christmas, New Year Holidays",
+      "summary": "The President's aircraft landed at the Presidential Wing of the Murtala Muhammed Airport, Ikeja, at 6:10pm on Wednesday.",
       "bullets": [
-        "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December.",
-        "A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations"
+        "The President's aircraft landed at the Presidential Wing of the Murtala Muhammed Airport, Ikeja, at 6:10pm on Wednesday.",
+        "Verified report tracked directly from official coverage on Tinubu Arrives In Lagos For Christmas, New Year Holiday."
       ],
       "numbers": [
-        "2027",
-        "22",
-        "12",
-        "2006"
+        "10"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/politics/934342-2027-politics-watch-court-rulings-unsettle-governorship-tickets-in-kano-gombe-niger.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/tinubu-arrives-lagos-for-christmas-new-year-holidays/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/b8f3a285816f.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/2297cbb43d59.jpg"
     },
     {
-      "id": "f46ed021cbee",
-      "title": "NCDC urges caution against festive-season infections",
-      "summary": "In a public health advisory, the agency said increased travel, large gatherings, communal meals and dry-season conditions could heighten the risk of disease transmission during the festive period",
+      "id": "955e131b0d6f",
+      "title": "Afenifere Raises Alarm Over Resurgence Of Kidnappings In South-West",
+      "summary": "Afenifere warned that bandits were regrouping across the Oyo, Osun, Ekiti and Ondo axis, calling for urgent measures to prevent further attacks.",
       "bullets": [
-        "In a public health advisory, the agency said increased travel, large gatherings, communal meals and dry-season conditions could heighten the risk of disease transmission during the festive period",
-        "Verified report tracked directly from official coverage on NCDC urges caution against festive-season infections."
+        "Afenifere warned that bandits were regrouping across the Oyo, Osun, Ekiti and Ondo axis, calling for urgent measures to prevent further attacks.",
+        "Verified report tracked directly from official coverage on Afenifere Raises Alarm Over Resurgence Of Kidnappings I."
       ],
       "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/934358-ncdc-urges-caution-against-festive-season-infections.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/afenifere-raises-alarm-over-resurgence-of-kidnappings-in-south-west/",
       "region": "Nigeria",
-      "category": "Health",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/f46ed021cbee.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/955e131b0d6f.jpg"
     },
     {
-      "id": "3c1d8fac0489",
-      "title": "Pantami not barred from Gombe race, PDP insists",
-      "summary": "Gombe PDP says the Court of Appeal did not bar Pantami or order a fresh governorship primary, insisting its Supreme Court appeal remains alive. Read More: https://punchng.com/pantami-not-barred-from-gombe-race-pdp-insists/",
+      "id": "58d32fa9f272",
+      "title": "Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outstanding Gratuities",
+      "summary": "Otti assured workers and pensioners that his administration would continue to meet its financial obligations, particularly entitlements owed to retired public servants.",
       "bullets": [
-        "Gombe PDP says the Court of Appeal did not bar Pantami or order a fresh governorship primary, insisting its Supreme Court appeal remains alive.",
-        "Read More: https://punchng.com/pantami-not-barred-from-gombe-race-pdp-insists/"
+        "Otti assured workers and pensioners that his administration would continue to meet its financial obligations, particularly entitlements owed to retired public servants.",
+        "Verified report tracked directly from official coverage on Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outsta."
+      ],
+      "numbers": [
+        "₦1.2",
+        "2027",
+        "₦8"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/otti-signs-%e2%82%a61-2tn-2027-budget-approves-%e2%82%a68bn-for-outstanding-gratuities/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/58d32fa9f272.jpg"
+    },
+    {
+      "id": "48748cfbb067",
+      "title": "Suspected Bandits Kill 25 Villagers In Zamfara Community",
+      "summary": "The attack occurred on Sunday when the victims were gathering tree logs in a nearby forest for use in the community cemetery following a shortage of wood for burial purposes.",
+      "bullets": [
+        "The attack occurred on Sunday when the victims were gathering tree logs in a nearby forest for use in the community cemetery following a shortage of wood for burial purposes.",
+        "Verified report tracked directly from official coverage on Suspected Bandits Kill 25 Villagers In Zamfara Communit."
+      ],
+      "numbers": [
+        "25"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/suspected-bandits-kill-25-villagers-in-zamfara-community/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/48748cfbb067.jpg"
+    },
+    {
+      "id": "55357a5376c0",
+      "title": "Nigeria released only 28% of health fund allocation in 2025, scorecard reveals",
+      "summary": "The scorecard, developed in collaboration with civil society organisations, development partners and other stakeholders, assessed government performance between 2023 and 2025 across three key areas: governance and leadership, budgetary allocation and disbursement, and accountability and transparency",
+      "bullets": [
+        "The scorecard, developed in collaboration with civil society organisations, development partners and other stakeholders, assessed government performance between 2023 and 2025 across three key areas: governance and leadership, budgetary allocation and disbursement, and accountability and transparency",
+        "Verified report tracked directly from official coverage on Nigeria released only 28% of health fund allocation in ."
+      ],
+      "numbers": [
+        "28%",
+        "2025",
+        "2023"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/health/health-news/934453-nigeria-released-only-28-of-health-fund-allocation-in-2025-scorecard-reveals.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/55357a5376c0.jpg"
+    },
+    {
+      "id": "a1b94923dc49",
+      "title": "NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records",
+      "summary": "NEITI said the discrepancies between NNPC Limited and NMDPRA records were already being examined through an audit commissioned by the federal government under the Federal Ministry of Finance.",
+      "bullets": [
+        "NEITI said the discrepancies between NNPC Limited and NMDPRA records were already being examined through an audit commissioned by the federal government under the Federal Ministry of Finance.",
+        "Verified report tracked directly from official coverage on NEITI uncovers fresh discrepancies in NNPC, NMDPRA petr."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/pantami-not-barred-from-gombe-race-pdp-insists/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T14:29:24.489022+00:00",
-      "image": "images/3c1d8fac0489.jpg"
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/a1b94923dc49.jpg"
+    },
+    {
+      "id": "8e75f4cdcae9",
+      "title": "APC speaks on shooting, disruption of NDC rally in Enugu",
+      "summary": "PREMIUM TIMES earlier reported that gunmen, suspected to be political thugs, fired gunshots when they attacked NDC supporters at the party's campaign rally on Tuesday.",
+      "bullets": [
+        "PREMIUM TIMES earlier reported that gunmen, suspected to be political thugs, fired gunshots when they attacked NDC supporters at the party's campaign rally on Tuesday.",
+        "Verified report tracked directly from official coverage on APC speaks on shooting, disruption of NDC rally in Enug."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/934445-apc-speaks-on-shooting-disruption-of-ndc-rally-in-enugu.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/8e75f4cdcae9.jpg"
+    },
+    {
+      "id": "d72f8542841c",
+      "title": "Tinubu arrives Lagos for Christmas and New Year holidays",
+      "summary": "The president’s plane touched down at the Presidential Wing of the Murtala Mohammed Airport in Ikeja at 6.10 p.m.",
+      "bullets": [
+        "The president’s plane touched down at the Presidential Wing of the Murtala Mohammed Airport in Ikeja at 6.10 p.m.",
+        "Verified report tracked directly from official coverage on Tinubu arrives Lagos for Christmas and New Year holiday."
+      ],
+      "numbers": [
+        "6.10"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934440-tinubu-arrives-lagos-for-christmas-and-new-year-holidays.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/d72f8542841c.jpg"
+    },
+    {
+      "id": "066c8b5be7b6",
+      "title": "Peter Obi fails to address PREMIUM TIMES’ findings on undeclared assets, fake bank account",
+      "summary": "Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has failed to directly address PREMIUM TIMES’ findings that he omitted interests in 12 companies from his asset declarations, submitted a non-existent Fidelity Bank account to the Code of Conduct Bureau and maintained foreign bank accounts while serving as Anambra State governor.",
+      "bullets": [
+        "Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has failed to directly address PREMIUM TIMES’ findings that he omitted interests in 12 companies from his asset declarations, submitted a non-existent Fidelity Bank account to the Code of Conduct Bureau and maintained foreign bank accounts while serving as Anambra State governor.",
+        "Verified report tracked directly from official coverage on Peter Obi fails to address PREMIUM TIMES’ findings on u."
+      ],
+      "numbers": [
+        "12"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/934437-peter-obi-fails-to-address-premium-times-findings-on-undeclared-assets-fake-bank-account.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/066c8b5be7b6.jpg"
+    },
+    {
+      "id": "407a18a9aaab",
+      "title": "EFL lifts Burnley’s transfer embargo ahead of January window",
+      "summary": "The EFL has lifted Burnley's transfer embargo after Velocity Capital filed its 2025 accounts, clearing the Clarets to pursue January window plans. Read More: https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/",
+      "bullets": [
+        "The EFL has lifted Burnley's transfer embargo after Velocity Capital filed its 2025 accounts, clearing the Clarets to pursue January window plans.",
+        "Read More: https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/"
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "image": "images/407a18a9aaab.jpg"
     }
   ]
 }
