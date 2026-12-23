@@ -1,8 +1,32 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-23T00:01:35.101053+00:00",
+  "updated_at": "2026-12-23T06:43:00.473803+00:00",
   "count": 35,
   "stories": [
+    {
+      "id": "70f90763dfe6",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "23",
+        "156.2",
+        "5.7"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/70f90763dfe6.jpg"
+    },
     {
       "id": "b1677598317a",
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -23,20 +47,21 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/b1677598317a.jpg"
     },
     {
       "id": "e31ce02e2024",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage [&#8230;]",
+      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown [&#8230;]",
       "bullets": [
-        "NASA will provide coverage of a series of U.S.",
-        "spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec."
+        "Editor’s note: This advisory was updated on Dec.",
+        "22, 2026, to reflect the latest coverage and U.S."
       ],
       "numbers": [
-        "21",
-        "24",
+        "22",
+        "2026",
+        "102",
         "8230"
       ],
       "source": "NASA",
@@ -46,7 +71,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/e31ce02e2024.jpg"
     },
     {
@@ -69,7 +94,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/c66955b8a6e3.jpg"
     },
     {
@@ -92,39 +117,16 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/da5220073ac6.jpg"
     },
     {
-      "id": "20fa202f7e33",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "22",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/20fa202f7e33.jpg"
-    },
-    {
-      "id": "f216989c875b",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "id": "5f10bc4fd7a4",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "bullets": [
         "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-        "Verified report tracked directly from official coverage on Trump confirms deal to sell historic building near Whit."
+        "Verified report tracked directly from official coverage on Trump confirms deal to sell historic property near Whit."
       ],
       "numbers": [
         "$25"
@@ -136,86 +138,86 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/f216989c875b.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/5f10bc4fd7a4.jpg"
     },
     {
-      "id": "7676bb65de6c",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "id": "ca0234ebd432",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "bullets": [
-        "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-        "Verified report tracked directly from official coverage on SpaceX makes historic double catch of Starship rocket."
-      ],
-      "numbers": [
-        "16"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/7676bb65de6c.jpg"
-    },
-    {
-      "id": "dc0461e98f71",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "bullets": [
-        "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-        "Verified report tracked directly from official coverage on What we know about Ukraine's new ballistic missile."
+        "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+        "Verified report tracked directly from official coverage on No immediate plan for further military action in Iran, ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/dc0461e98f71.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/ca0234ebd432.jpg"
     },
     {
-      "id": "22c6b911ed7e",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "id": "1fce8c27c3b5",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
       "bullets": [
-        "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-        "Verified report tracked directly from official coverage on Russia and Ukraine step up attacks on bridges ahead of ."
+        "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+        "Verified report tracked directly from official coverage on Russian air strikes kill at least seven in Ukraine on e."
       ],
-      "numbers": [],
+      "numbers": [
+        "48"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/22c6b911ed7e.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/1fce8c27c3b5.jpg"
     },
     {
-      "id": "7f6bbd6dd824",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "id": "d7a4014a1897",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
       "bullets": [
-        "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-        "Verified report tracked directly from official coverage on Six members of Maradona's medical team guilty of contri."
+        "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+        "Verified report tracked directly from official coverage on An uncontacted tribe has emerged from the Amazon in Bra."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/d7a4014a1897.jpg"
+    },
+    {
+      "id": "a14b2637c86c",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "bullets": [
+        "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+        "Verified report tracked directly from official coverage on India-Bangladesh tensions simmer as Hasina signals bid ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/7f6bbd6dd824.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/a14b2637c86c.jpg"
     },
     {
       "id": "df3547ac4d12",
@@ -235,7 +237,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/df3547ac4d12.jpg"
     },
     {
@@ -256,7 +258,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
@@ -275,7 +277,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/1bb7fdb57c11.jpg"
     },
     {
@@ -294,7 +296,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/d8827760e5e9.jpg"
     },
     {
@@ -313,108 +315,136 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/a760f630d91f.jpg"
     },
     {
-      "id": "d24e52feb8b6",
-      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "id": "f51cd4e2957d",
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
       "bullets": [
-        "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-        "Verified report tracked directly from official coverage on Eisenkot arrives at Mar-a-Lago for first meeting with T."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/d24e52feb8b6.jpg"
-    },
-    {
-      "id": "d1afc7e42edc",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-      "bullets": [
-        "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-        "Verified report tracked directly from official coverage on US approves $12bn ballistic warning system for Saudi Ar."
+        "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+        "Verified report tracked directly from official coverage on Clint Eastwood, Oscar-winning Hollywood director, dies ."
       ],
       "numbers": [
-        "$12"
+        "96"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/d1afc7e42edc.jpg"
-    },
-    {
-      "id": "3000f1088ae8",
-      "title": "Crane falls onto six-storey apartment building in Istanbul",
-      "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-      "bullets": [
-        "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-        "Verified report tracked directly from official coverage on Crane falls onto six-storey apartment building in Istan."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/3000f1088ae8.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/f51cd4e2957d.jpg"
     },
     {
-      "id": "164647671b37",
-      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+      "id": "1aed3b9530a5",
+      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
       "bullets": [
-        "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-        "Verified report tracked directly from official coverage on Mexico’s president condemns death of another Mexican in."
+        "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+        "Verified report tracked directly from official coverage on Germany arrests 2 Latvians over alleged arson plot agai."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/164647671b37.jpg"
-    },
-    {
-      "id": "7b7771bd9a7d",
-      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-      "bullets": [
-        "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-        "Verified report tracked directly from official coverage on More than 70 quarantined in Swiss border city after mea."
-      ],
-      "numbers": [
-        "70",
-        "350"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
       "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/1aed3b9530a5.jpg"
+    },
+    {
+      "id": "716b155fd2c1",
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "bullets": [
+        "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+        "Verified report tracked directly from official coverage on US says all Somali refugees must leave by February 15 o."
+      ],
+      "numbers": [
+        "15",
+        "4,000"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "region": "West Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/7b7771bd9a7d.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/716b155fd2c1.jpg"
+    },
+    {
+      "id": "c7afc4ab27a5",
+      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+      "bullets": [
+        "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+        "Verified report tracked directly from official coverage on UK man filmed threatening to ‘go to mosque and kill’."
+      ],
+      "numbers": [
+        "41"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/c7afc4ab27a5.jpg"
+    },
+    {
+      "id": "a121d7f6e425",
+      "title": "Clint Eastwood dead at 96",
+      "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+      "bullets": [
+        "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+        "Verified report tracked directly from official coverage on Clint Eastwood dead at 96."
+      ],
+      "numbers": [
+        "96"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/a121d7f6e425.jpg"
+    },
+    {
+      "id": "4017d01c174f",
+      "title": "Hollywood Giant Clint Eastwood Dead At 96",
+      "summary": "A man of few words as an actor and a prolific director, he had more than 100 films to his credit over a seven-decade career, including 1993's \"Unforgiven\" and 2005's \"Million Dollar Baby,\" which both earned Oscars for Best Picture and Best Director, with Eastwood at the helm.",
+      "bullets": [
+        "A man of few words as an actor and a prolific director, he had more than 100 films to his credit over a seven-decade career, including 1993's \"Unforgiven\" and 2005's \"Million Dollar Baby,\" which both earned Oscars for Best Picture and Best Director, with Eastwood at the helm.",
+        "Verified report tracked directly from official coverage on Hollywood Giant Clint Eastwood Dead At 96."
+      ],
+      "numbers": [
+        "96",
+        "100",
+        "1993",
+        "2005"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/4017d01c174f.jpg"
     },
     {
       "id": "ef0145a302db",
@@ -434,7 +464,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/ef0145a302db.jpg"
     },
     {
@@ -453,7 +483,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/6ea39625b9de.jpg"
     },
     {
@@ -473,9 +503,9 @@
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/a8c43ed0a5b8.jpg"
     },
     {
@@ -496,29 +526,92 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/68bfd050d31b.jpg"
     },
     {
-      "id": "92c71c53074a",
-      "title": "2027 Election: Court Fixes Thursday For Hearing Of Zamfara APC Senatorial Ticket Dispute",
-      "summary": "The dispute centres on the APC's fresh primary election held on November 2, following earlier court judgments nullifying the party's initial exercise in the senatorial district.",
+      "id": "37cc9bb180f6",
+      "title": "2027: The health promises of Nigeria’s major presidential candidates",
+      "summary": "As Nigeria approaches the 2027 presidential election, four major candidates have outlined plans to address the country’s healthcare challenges. PREMIUM TIMES examines their proposals and what they could mean for healthcare delivery",
       "bullets": [
-        "The dispute centres on the APC's fresh primary election held on November 2, following earlier court judgments nullifying the party's initial exercise in the senatorial district.",
-        "Verified report tracked directly from official coverage on 2027 Election: Court Fixes Thursday For Hearing Of Zamf."
+        "As Nigeria approaches the 2027 presidential election, four major candidates have outlined plans to address the country’s healthcare challenges.",
+        "PREMIUM TIMES examines their proposals and what they could mean for healthcare delivery"
       ],
       "numbers": [
         "2027"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/22/2027-election-court-fixes-thursday-for-hearing-of-zamfara-apc-senatorial-ticket-dispute/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/health/health-interviews/934155-2027-the-health-promises-of-nigerias-major-presidential-candidates.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/37cc9bb180f6.jpg"
+    },
+    {
+      "id": "1f460976f04b",
+      "title": "Court of Appeal fails Pantami’s bid to halt Gombe PDP fresh primary",
+      "summary": "According to an enrolled order certified as a true copy on Tuesday, the three-member panel comprising Justices Frederick Oho, Donatus Okorowo, and Daudan Buba dismissed the motion on notice after it was withdrawn",
+      "bullets": [
+        "According to an enrolled order certified as a true copy on Tuesday, the three-member panel comprising Justices Frederick Oho, Donatus Okorowo, and Daudan Buba dismissed the motion on notice after it was withdrawn",
+        "Verified report tracked directly from official coverage on Court of Appeal fails Pantami’s bid to halt Gombe PDP f."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934295-court-of-appeal-fails-pantamis-bid-to-halt-gombe-pdp-fresh-primary.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/92c71c53074a.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/1f460976f04b.jpg"
+    },
+    {
+      "id": "a3b8a9d82429",
+      "title": "Abia assembly passes ₦1.2trn 2027 Appropriation Bill",
+      "summary": "The Speaker, Emmanuel Emeruwa, announced the passage after the House Joint Committees on Appropriation, Budget, and Economic Planning adopted the report",
+      "bullets": [
+        "The Speaker, Emmanuel Emeruwa, announced the passage after the House Joint Committees on Appropriation, Budget, and Economic Planning adopted the report",
+        "Verified report tracked directly from official coverage on Abia assembly passes ₦1.2trn 2027 Appropriation Bill."
+      ],
+      "numbers": [
+        "₦1.2",
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934296-abia-assembly-passes-%e2%82%a61-2trn-2027-appropriation-bill.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/a3b8a9d82429.jpg"
+    },
+    {
+      "id": "2e9c23ad5c5e",
+      "title": "Enugu assembly passes 2027 appropriation bill of ₦1.8trn",
+      "summary": "The House passed the budget during the plenary in Enugu after it adopted a report of its Committee on Appropriation, chaired by Anthony Nwankwo",
+      "bullets": [
+        "The House passed the budget during the plenary in Enugu after it adopted a report of its Committee on Appropriation, chaired by Anthony Nwankwo",
+        "Verified report tracked directly from official coverage on Enugu assembly passes 2027 appropriation bill of ₦1.8tr."
+      ],
+      "numbers": [
+        "2027",
+        "₦1.8"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934297-enugu-assembly-passes-2027-appropriation-bill-of-%e2%82%a61-8trn.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/2e9c23ad5c5e.jpg"
     },
     {
       "id": "ea5f06100e83",
@@ -536,195 +629,110 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
       "image": "images/ea5f06100e83.jpg"
     },
     {
-      "id": "6f60d644f13c",
-      "title": "Tinubu to present 2027 budget before National Assembly",
-      "summary": "The 2027 budget will be the fourth annual appropriation proposal to be presented by President Tinubu since he assumed office in May 2023.",
+      "id": "830af73fdbe5",
+      "title": "Morning recap: FG sanctions 11 suspected terror financiers, police map 2027 flashpoints, other top stories",
+      "summary": "FG freezes funds of seven individuals and four firms over alleged Ansaru, IPOB and ISWAP links, as police map flashpoints ahead of the January 16 elections Read More: https://punchng.com/morning-recap-fg-sanctions-11-suspected-terror-financiers-police-map-2027-flashpoints-other-top-stories/",
       "bullets": [
-        "The 2027 budget will be the fourth annual appropriation proposal to be presented by President Tinubu since he assumed office in May 2023.",
-        "Verified report tracked directly from official coverage on Tinubu to present 2027 budget before National Assembly."
+        "FG freezes funds of seven individuals and four firms over alleged Ansaru, IPOB and ISWAP links, as police map flashpoints ahead of the January 16 elections Read More: https://punchng.com/morning-recap-fg-sanctions-11-suspected-terror-financiers-police-map-2027-flashpoints-other-top-stories/",
+        "Verified report tracked directly from official coverage on Morning recap: FG sanctions 11 suspected terror financi."
       ],
       "numbers": [
+        "11",
         "2027",
-        "2023"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934291-tinubu-to-present-2027-budget-before-national-assembly.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/6f60d644f13c.jpg"
-    },
-    {
-      "id": "b4d975276aab",
-      "title": "INEC trains 50 media professionals for 2027 election coverage",
-      "summary": "The training, held on Tuesday in Calabar, aimed at equipping journalists with the requisite knowledge and professional skills to report the electoral process accurately, responsibly, and impartially.",
-      "bullets": [
-        "The training, held on Tuesday in Calabar, aimed at equipping journalists with the requisite knowledge and professional skills to report the electoral process accurately, responsibly, and impartially.",
-        "Verified report tracked directly from official coverage on INEC trains 50 media professionals for 2027 election co."
-      ],
-      "numbers": [
-        "50",
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934289-inec-trains-50-media-professionals-for-2027-election-coverage.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/b4d975276aab.jpg"
-    },
-    {
-      "id": "759afc42832e",
-      "title": "Court throws out suit challenging Delta APC primary result",
-      "summary": "Justice Inyang Ekwo held that the man who filed the suit lacked the locus standi to challenge the primary election because he did not participate in the exercise.",
-      "bullets": [
-        "Justice Inyang Ekwo held that the man who filed the suit lacked the locus standi to challenge the primary election because he did not participate in the exercise.",
-        "Verified report tracked directly from official coverage on Court throws out suit challenging Delta APC primary res."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/934286-court-throws-out-suit-challenging-delta-apc-primary-result.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/759afc42832e.jpg"
-    },
-    {
-      "id": "57b3efd06967",
-      "title": "Mayweather, Harrysong headline celebrity boxing showdown in Lagos",
-      "summary": "Former world champion Jeff Mayweather will face Nigerian singer Harrysong in an exhibition bout at The Showdown Experience, which will combine celebrity boxing with live music and cultural performances in Lagos",
-      "bullets": [
-        "Former world champion Jeff Mayweather will face Nigerian singer Harrysong in an exhibition bout at The Showdown Experience, which will combine celebrity boxing with live music and cultural performances in Lagos",
-        "Verified report tracked directly from official coverage on Mayweather, Harrysong headline celebrity boxing showdow."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/934281-mayweather-harrysong-headline-celebrity-boxing-showdown-in-lagos.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/57b3efd06967.jpg"
-    },
-    {
-      "id": "0c13c9c0b198",
-      "title": "ILO urges stronger protection for migrant workers",
-      "summary": "The ILO urges governments to strengthen migrant workers protection through fair recruitment safeguards in bilateral labour migration agreements. Read More: https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/",
-      "bullets": [
-        "The ILO urges governments to strengthen migrant workers protection through fair recruitment safeguards in bilateral labour migration agreements.",
-        "Read More: https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/ilo-urges-stronger-protection-for-migrant-workers/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/0c13c9c0b198.jpg"
-    },
-    {
-      "id": "0669a67410ab",
-      "title": "NIPR honours firms",
-      "summary": "Dangote Group, Unilever Nigeria and Moniepoint were recognised at the 11th Lagos PR Industry Gala and Awards by the NIPR Lagos chapter at MUSON Centre. Read More: https://punchng.com/nipr-honours-firms/",
-      "bullets": [
-        "Dangote Group, Unilever Nigeria and Moniepoint were recognised at the 11th Lagos PR Industry Gala and Awards by the NIPR Lagos chapter at MUSON Centre.",
-        "Read More: https://punchng.com/nipr-honours-firms/"
-      ],
-      "numbers": [
-        "11"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/nipr-honours-firms/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/0669a67410ab.jpg"
-    },
-    {
-      "id": "d7b011618e09",
-      "title": "Transcorp Power earns safety award at Abuja conference",
-      "summary": "Transcorp Power wins the International Safety Performance Award 2026 at the 16th International Safety Conference in Abuja, recognising its workplace safety Read More: https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/",
-      "bullets": [
-        "Transcorp Power wins the International Safety Performance Award 2026 at the 16th International Safety Conference in Abuja, recognising its workplace safety Read More: https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/",
-        "Verified report tracked directly from official coverage on Transcorp Power earns safety award at Abuja conference."
-      ],
-      "numbers": [
-        "2026",
         "16"
       ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/transcorp-power-earns-safety-award-at-abuja-conference/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/d7b011618e09.jpg"
-    },
-    {
-      "id": "fc01bcd1f899",
-      "title": "Onion prices crash as govt backs local farmers",
-      "summary": "Onion prices have dropped from N300,000–N400,000 to N100,000–N120,000 per bag after interventions to boost local production, the Bank of Agriculture says. Read More: https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/",
-      "bullets": [
-        "Onion prices have dropped from N300,000–N400,000 to N100,000–N120,000 per bag after interventions to boost local production, the Bank of Agriculture says.",
-        "Read More: https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/"
-      ],
-      "numbers": [
-        "300,000",
-        "400,000",
-        "100,000",
-        "120,000"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/onion-prices-crash-as-govt-backs-local-farmers/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/fc01bcd1f899.jpg"
-    },
-    {
-      "id": "8c1c6dfa77da",
-      "title": "Wopa backs Nigeria’s Olympic swimming medal ambition",
-      "summary": "Nigeria Aquatics Federation VP Owolabi Wopa says Nigeria can win Olympic swimming medals as Lagos Team A top the National Junior Swimming Championship. Read More: https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/",
-      "bullets": [
-        "Nigeria Aquatics Federation VP Owolabi Wopa says Nigeria can win Olympic swimming medals as Lagos Team A top the National Junior Swimming Championship.",
-        "Read More: https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/wopa-backs-nigerias-olympic-swimming-medal-ambition/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/morning-recap-fg-sanctions-11-suspected-terror-financiers-police-map-2027-flashpoints-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T00:01:35.101053+00:00",
-      "image": "images/8c1c6dfa77da.jpg"
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/830af73fdbe5.jpg"
+    },
+    {
+      "id": "4682ace9fa71",
+      "title": "Tech developers turn to witches, astrologers over AI fears",
+      "summary": "US tech executives are reportedly hiring witches, astrologers and psychics as AI raises uncertainty about work and business, Business Insider reports. Read More: https://punchng.com/tech-developers-turn-to-witches-astrologers-over-ai-fears/",
+      "bullets": [
+        "US tech executives are reportedly hiring witches, astrologers and psychics as AI raises uncertainty about work and business, Business Insider reports.",
+        "Read More: https://punchng.com/tech-developers-turn-to-witches-astrologers-over-ai-fears/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/tech-developers-turn-to-witches-astrologers-over-ai-fears/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/4682ace9fa71.jpg"
+    },
+    {
+      "id": "89de746565bf",
+      "title": "Lagos rally attack: Obi demands arrest of political thugs",
+      "summary": "Peter Obi demands the arrest and prosecution of political thugs over alleged attacks on NDC supporters in Lagos, accusing President Tinubu of silence. Read More: https://punchng.com/lagos-rally-attack-obi-demands-arrest-of-political-thugs/",
+      "bullets": [
+        "Peter Obi demands the arrest and prosecution of political thugs over alleged attacks on NDC supporters in Lagos, accusing President Tinubu of silence.",
+        "Read More: https://punchng.com/lagos-rally-attack-obi-demands-arrest-of-political-thugs/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/lagos-rally-attack-obi-demands-arrest-of-political-thugs/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/89de746565bf.jpg"
+    },
+    {
+      "id": "6e04cfed53c4",
+      "title": "PHOTOS: Ooni welcomes seventh wife into palace with traditional rites",
+      "summary": "The Ooni of Ife, Oba Adeyeye Ogunwusi, has welcomed his seventh wife, Olori Oluwatosin Ogunwusi, into Ile-Oodua Palace with traditional rites in Ile-Ife. Read More: https://punchng.com/photos-ooni-welcomes-seventh-wife-into-palace-with-traditional-rites/",
+      "bullets": [
+        "The Ooni of Ife, Oba Adeyeye Ogunwusi, has welcomed his seventh wife, Olori Oluwatosin Ogunwusi, into Ile-Oodua Palace with traditional rites in Ile-Ife.",
+        "Read More: https://punchng.com/photos-ooni-welcomes-seventh-wife-into-palace-with-traditional-rites/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/photos-ooni-welcomes-seventh-wife-into-palace-with-traditional-rites/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/6e04cfed53c4.jpg"
+    },
+    {
+      "id": "5ec509dfa660",
+      "title": "Cyberattacks hit 49 countries, 68 industries in December — Report",
+      "summary": "Cyberattacks hit 49 countries and 68 industries in December, KonBriefing Research says, with banks, telecoms and governments among the victims. Read More: https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/",
+      "bullets": [
+        "Cyberattacks hit 49 countries and 68 industries in December, KonBriefing Research says, with banks, telecoms and governments among the victims.",
+        "Read More: https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/"
+      ],
+      "numbers": [
+        "49",
+        "68"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-23T06:43:00.473803+00:00",
+      "image": "images/5ec509dfa660.jpg"
     }
   ]
 }
