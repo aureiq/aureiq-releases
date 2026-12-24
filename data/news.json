@@ -1,8 +1,51 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-23T20:17:53.168410+00:00",
-  "count": 40,
+  "updated_at": "2026-12-24T00:59:01.104108+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "79b932685cac",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+      "bullets": [
+        "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+        "Verified report tracked directly from official coverage on World News in Brief: Deadly attacks in Ukraine, civilia."
+      ],
+      "numbers": [
+        "20",
+        "70"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/79b932685cac.jpg"
+    },
+    {
+      "id": "dbe7547a1b9b",
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+      "bullets": [
+        "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+        "Verified report tracked directly from official coverage on UN General Assembly appoints Catherine Pollard as Caret."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/dbe7547a1b9b.jpg"
+    },
     {
       "id": "869e7f71921c",
       "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
@@ -19,7 +62,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/869e7f71921c.jpg"
     },
     {
@@ -38,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/4d9bfe770500.jpg"
     },
     {
@@ -59,51 +102,141 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/44f8658e149e.jpg"
     },
     {
-      "id": "ad6a6f18eca1",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+      "id": "035f3afae74f",
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package. The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action. Too many countries still lack...",
       "bullets": [
-        "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-        "Verified report tracked directly from official coverage on WHO congratulates Kenya on ending Ebola, but upholds ne."
+        "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
+        "The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action."
       ],
       "numbers": [
-        "42"
+        "19"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "region": "Africa",
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/035f3afae74f.jpg"
+    },
+    {
+      "id": "832f7b55c7c0",
+      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+      "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey. The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding. The survey was published ahead of...",
+      "bullets": [
+        "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
+        "The survey of 130 countries provides the first global data showing the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding."
+      ],
+      "numbers": [
+        "19",
+        "93%",
+        "130"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/832f7b55c7c0.jpg"
+    },
+    {
+      "id": "7b5c74634c14",
+      "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
+      "summary": "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
+      "bullets": [
+        "A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,  catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL) Agreements between the Bill & Melinda...",
+        "Verified report tracked directly from official coverage on Global partnership to make available 120 million afford."
+      ],
+      "numbers": [
+        "120 million",
+        "19",
+        "$50 million"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/ad6a6f18eca1.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/7b5c74634c14.jpg"
     },
     {
-      "id": "e7e8b6599eef",
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+      "id": "eb172d94a3ec",
+      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+      "summary": "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected. At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic.",
       "bullets": [
-        "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
-        "Verified report tracked directly from official coverage on World News in Brief: UN aid reaches 95 million people i."
+        "The Coronavirus disease (COVID-19) is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected.",
+        "At the same time, the technology we rely on to keep connected and informed is enabling and amplifying an infodemic that continues to undermine the global response and jeopardizes measures to control the pandemic."
       ],
       "numbers": [
-        "95 million",
-        "2026"
+        "19"
       ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation",
       "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/e7e8b6599eef.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/eb172d94a3ec.jpg"
+    },
+    {
+      "id": "860d21cf8ac1",
+      "title": "WHO’s three messages for UNGA75",
+      "summary": "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
+      "bullets": [
+        "As the world comes together at an unprecedented virtual session of the 75th UN General Assembly (UNGA), WHO has three messages to share.",
+        "Verified report tracked directly from official coverage on WHO’s three messages for UNGA75."
+      ],
+      "numbers": [
+        "75"
+      ],
+      "source": "WHO",
+      "source_url": "https://www.who.int/news/item/15-09-2020-who-s-three-messages-for-unga75",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "2911c18acaa9",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "bullets": [
+        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
+        "21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams."
+      ],
+      "numbers": [
+        "5111",
+        "5124",
+        "21",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/2911c18acaa9.jpg"
     },
     {
       "id": "47b71f0cd13f",
@@ -123,7 +256,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
@@ -147,7 +280,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/f95dd3b7618d.jpg"
     },
     {
@@ -171,7 +304,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/daa1706b4792.jpg"
     },
     {
@@ -195,31 +328,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/70f90763dfe6.jpg"
-    },
-    {
-      "id": "b1677598317a",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]",
-      "bullets": [
-        "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
-        "The agency is targeting no earlier than 6 a.m."
-      ],
-      "numbers": [
-        "39",
-        "28",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/b1677598317a.jpg"
     },
     {
       "id": "12e5b5c5d58e",
@@ -239,8 +349,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/12e5b5c5d58e.jpg"
+    },
+    {
+      "id": "033d289c4ae6",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "bullets": [
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+        "Verified report tracked directly from official coverage on Musk's SpaceX says it restricted Starlink in Ukraine ov."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/033d289c4ae6.jpg"
+    },
+    {
+      "id": "a262f06809a8",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "bullets": [
+        "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+        "Verified report tracked directly from official coverage on Severe weather sweeps across US on busiest travel day b."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/a262f06809a8.jpg"
     },
     {
       "id": "3cb9398eda7d",
@@ -260,7 +408,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/3cb9398eda7d.jpg"
     },
     {
@@ -279,46 +427,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/ddbe7e441319.jpg"
-    },
-    {
-      "id": "d94221f3ab90",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "bullets": [
-        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-        "Verified report tracked directly from official coverage on Anthropic's internal AI agents could cheat safety contr."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/d94221f3ab90.jpg"
-    },
-    {
-      "id": "25ba8d180af8",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "bullets": [
-        "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-        "Verified report tracked directly from official coverage on Serbia's student movement finally agrees choice for PM ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/25ba8d180af8.jpg"
     },
     {
       "id": "0f39234849fb",
@@ -338,7 +448,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/0f39234849fb.jpg"
     },
     {
@@ -357,7 +467,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/ad272d4c92eb.jpg"
     },
     {
@@ -376,7 +486,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/9f018b7c1632.jpg"
     },
     {
@@ -397,7 +507,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/df3547ac4d12.jpg"
     },
     {
@@ -418,337 +528,235 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
-      "id": "25f73278a057",
-      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "id": "7b1b79634ed2",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
       "bullets": [
-        "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-        "Verified report tracked directly from official coverage on Drone attacks target three oil tankers near Basra, Iraq."
+        "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+        "Verified report tracked directly from official coverage on Catherine Pollard becomes first woman to lead UN on int."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/25f73278a057.jpg"
-    },
-    {
-      "id": "48c506da5b42",
-      "title": "Dozens dead in second landslide to hit Peru in a week",
-      "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
-      "bullets": [
-        "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
-        "Verified report tracked directly from official coverage on Dozens dead in second landslide to hit Peru in a week."
-      ],
-      "numbers": [
-        "34",
-        "100"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/48c506da5b42.jpg"
-    },
-    {
-      "id": "35019902df68",
-      "title": "US confirms death of Mahmood Habibi after more than four years missing",
-      "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-      "bullets": [
-        "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-        "Verified report tracked directly from official coverage on US confirms death of Mahmood Habibi after more than fou."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-      "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/35019902df68.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/7b1b79634ed2.jpg"
     },
     {
-      "id": "d1d1b85de5a3",
-      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-      "summary": "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+      "id": "a01914337115",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
       "bullets": [
-        "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
-        "Verified report tracked directly from official coverage on Q&A: Cuba’s top diplomat in Washington discusses US thr."
+        "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+        "Verified report tracked directly from official coverage on US and China extend trade truce by 6 months, Trump admi."
       ],
       "numbers": [
-        "039"
+        "10",
+        "2027"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/d1d1b85de5a3.jpg"
-    },
-    {
-      "id": "34f70a0d89a5",
-      "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-      "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
-      "bullets": [
-        "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
-        "Verified report tracked directly from official coverage on Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to w."
-      ],
-      "numbers": [
-        "1,000"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/34f70a0d89a5.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/a01914337115.jpg"
     },
     {
-      "id": "d68893d0e701",
-      "title": "ADC Leadership Crisis: Atiku’s Candidacy Not Affected By Appeal Court Ruling – Kenneth Okonkwo",
-      "summary": "Okonkwo argued that Atiku’s candidacy was not an issue before the Federal High Court.",
+      "id": "8039d8c69933",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
       "bullets": [
-        "Okonkwo argued that Atiku’s candidacy was not an issue before the Federal High Court.",
-        "Verified report tracked directly from official coverage on ADC Leadership Crisis: Atiku’s Candidacy Not Affected B."
+        "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+        "Verified report tracked directly from official coverage on Malaysia’s Anwar survives Barisan Nasional exit, but to."
+      ],
+      "numbers": [
+        "2028"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/8039d8c69933.jpg"
+    },
+    {
+      "id": "6243f1b13b23",
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "bullets": [
+        "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+        "Verified report tracked directly from official coverage on Iran war live: Houthi drones target Riyadh; 4 tankers a."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/6243f1b13b23.jpg"
+    },
+    {
+      "id": "8bccf834756e",
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+      "bullets": [
+        "President Min Aung Hlaing says offensives will stop from December 24 to 26.",
+        "The opposition calls the move untrustworthy."
+      ],
+      "numbers": [
+        "24",
+        "26"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/8bccf834756e.jpg"
+    },
+    {
+      "id": "896783a12d04",
+      "title": "ADC Crisis: APC Campaign Council Blames Atiku, Mark For Party’s Predicament",
+      "summary": "The council said the duo should take responsibility for the party’s current situation rather than blame President Bola Tinubu and the ruling APC for the legal setbacks arising from the leadership dispute.",
+      "bullets": [
+        "The council said the duo should take responsibility for the party’s current situation rather than blame President Bola Tinubu and the ruling APC for the legal setbacks arising from the leadership dispute.",
+        "Verified report tracked directly from official coverage on ADC Crisis: APC Campaign Council Blames Atiku, Mark For."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/adc-leadership-crisis-atikus-candidacy-not-affected-by-appeal-court-ruling-kenneth-okonkwo/",
+      "source_url": "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/d68893d0e701.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/896783a12d04.jpg"
     },
     {
-      "id": "2297cbb43d59",
-      "title": "Tinubu Arrives In Lagos For Christmas, New Year Holidays",
-      "summary": "The President's aircraft landed at the Presidential Wing of the Murtala Muhammed Airport, Ikeja, at 6:10pm on Wednesday.",
+      "id": "40d5e0f762da",
+      "title": "Police Deploy Over 6,000 Personnel In Niger State For Christmas Celebrations",
+      "summary": "The command said the deployment was aimed at protecting lives and property, maintaining public order and preventing criminal activities before, during and after the festive period.",
       "bullets": [
-        "The President's aircraft landed at the Presidential Wing of the Murtala Muhammed Airport, Ikeja, at 6:10pm on Wednesday.",
-        "Verified report tracked directly from official coverage on Tinubu Arrives In Lagos For Christmas, New Year Holiday."
+        "The command said the deployment was aimed at protecting lives and property, maintaining public order and preventing criminal activities before, during and after the festive period.",
+        "Verified report tracked directly from official coverage on Police Deploy Over 6,000 Personnel In Niger State For C."
       ],
       "numbers": [
-        "10"
+        "6,000"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/tinubu-arrives-lagos-for-christmas-new-year-holidays/",
-      "region": "Nigeria",
+      "source_url": "https://www.channelstv.com/2026/12/23/police-deploy-over-6000-personnel-in-niger-state-for-christmas-celebrations/",
+      "region": "West Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/40d5e0f762da.jpg"
+    },
+    {
+      "id": "3a7ae4ed5eeb",
+      "title": "Rivers ADC Alleges Attack On Amaechi, Says Security Aide Shot",
+      "summary": "The party also accused the Ikwerre Local Government Chairman of orchestrating the incident, which it said followed an alleged takeover of the Ikwerre Youth Movement (IYM) Secretariat at Ishiagu.",
+      "bullets": [
+        "The party also accused the Ikwerre Local Government Chairman of orchestrating the incident, which it said followed an alleged takeover of the Ikwerre Youth Movement (IYM) Secretariat at Ishiagu.",
+        "Verified report tracked directly from official coverage on Rivers ADC Alleges Attack On Amaechi, Says Security Aid."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/23/rivers-adc-alleges-attack-on-amaechi-says-security-aide-shot/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/2297cbb43d59.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/3a7ae4ed5eeb.jpg"
     },
     {
-      "id": "955e131b0d6f",
-      "title": "Afenifere Raises Alarm Over Resurgence Of Kidnappings In South-West",
-      "summary": "Afenifere warned that bandits were regrouping across the Oyo, Osun, Ekiti and Ondo axis, calling for urgent measures to prevent further attacks.",
+      "id": "f6ac7cf7e22d",
+      "title": "Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progress Into Law",
+      "summary": "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
       "bullets": [
-        "Afenifere warned that bandits were regrouping across the Oyo, Osun, Ekiti and Ondo axis, calling for urgent measures to prevent further attacks.",
-        "Verified report tracked directly from official coverage on Afenifere Raises Alarm Over Resurgence Of Kidnappings I."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/afenifere-raises-alarm-over-resurgence-of-kidnappings-in-south-west/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/955e131b0d6f.jpg"
-    },
-    {
-      "id": "58d32fa9f272",
-      "title": "Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outstanding Gratuities",
-      "summary": "Otti assured workers and pensioners that his administration would continue to meet its financial obligations, particularly entitlements owed to retired public servants.",
-      "bullets": [
-        "Otti assured workers and pensioners that his administration would continue to meet its financial obligations, particularly entitlements owed to retired public servants.",
-        "Verified report tracked directly from official coverage on Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outsta."
+        "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
+        "Verified report tracked directly from official coverage on Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progres."
       ],
       "numbers": [
-        "₦1.2",
+        "₦1.115",
         "2027",
-        "₦8"
+        "₦1,115,341,378,359.90"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/otti-signs-%e2%82%a61-2tn-2027-budget-approves-%e2%82%a68bn-for-outstanding-gratuities/",
+      "source_url": "https://www.channelstv.com/2026/12/23/makinde-signs-%e2%82%a61-115tn-2027-budget-of-sustained-progress-into-law/",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/58d32fa9f272.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/f6ac7cf7e22d.jpg"
     },
     {
-      "id": "48748cfbb067",
-      "title": "Suspected Bandits Kill 25 Villagers In Zamfara Community",
-      "summary": "The attack occurred on Sunday when the victims were gathering tree logs in a nearby forest for use in the community cemetery following a shortage of wood for burial purposes.",
+      "id": "94e48ba5781e",
+      "title": "ADC To Challenge Appeal Court Ruling On Mark-Led Leadership At Supreme Court",
+      "summary": "The party also maintained that Atiku’s nomination remained valid and that its candidates would participate in the 2027 elections.",
       "bullets": [
-        "The attack occurred on Sunday when the victims were gathering tree logs in a nearby forest for use in the community cemetery following a shortage of wood for burial purposes.",
-        "Verified report tracked directly from official coverage on Suspected Bandits Kill 25 Villagers In Zamfara Communit."
+        "The party also maintained that Atiku’s nomination remained valid and that its candidates would participate in the 2027 elections.",
+        "Verified report tracked directly from official coverage on ADC To Challenge Appeal Court Ruling On Mark-Led Leader."
       ],
       "numbers": [
-        "25"
+        "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/suspected-bandits-kill-25-villagers-in-zamfara-community/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/48748cfbb067.jpg"
-    },
-    {
-      "id": "55357a5376c0",
-      "title": "Nigeria released only 28% of health fund allocation in 2025, scorecard reveals",
-      "summary": "The scorecard, developed in collaboration with civil society organisations, development partners and other stakeholders, assessed government performance between 2023 and 2025 across three key areas: governance and leadership, budgetary allocation and disbursement, and accountability and transparency",
-      "bullets": [
-        "The scorecard, developed in collaboration with civil society organisations, development partners and other stakeholders, assessed government performance between 2023 and 2025 across three key areas: governance and leadership, budgetary allocation and disbursement, and accountability and transparency",
-        "Verified report tracked directly from official coverage on Nigeria released only 28% of health fund allocation in ."
-      ],
-      "numbers": [
-        "28%",
-        "2025",
-        "2023"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/934453-nigeria-released-only-28-of-health-fund-allocation-in-2025-scorecard-reveals.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/55357a5376c0.jpg"
-    },
-    {
-      "id": "a1b94923dc49",
-      "title": "NEITI uncovers fresh discrepancies in NNPC, NMDPRA petrol import records",
-      "summary": "NEITI said the discrepancies between NNPC Limited and NMDPRA records were already being examined through an audit commissioned by the federal government under the Federal Ministry of Finance.",
-      "bullets": [
-        "NEITI said the discrepancies between NNPC Limited and NMDPRA records were already being examined through an audit commissioned by the federal government under the Federal Ministry of Finance.",
-        "Verified report tracked directly from official coverage on NEITI uncovers fresh discrepancies in NNPC, NMDPRA petr."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/934447-neiti-uncovers-fresh-discrepancies-in-nnpc-nmdpra-petrol-import-records.html",
+      "source_url": "https://www.channelstv.com/2026/12/23/adc-to-challenge-appeal-court-ruling-on-mark-led-leadership-at-supreme-court/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/a1b94923dc49.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/94e48ba5781e.jpg"
     },
     {
-      "id": "8e75f4cdcae9",
-      "title": "APC speaks on shooting, disruption of NDC rally in Enugu",
-      "summary": "PREMIUM TIMES earlier reported that gunmen, suspected to be political thugs, fired gunshots when they attacked NDC supporters at the party's campaign rally on Tuesday.",
+      "id": "609108ac90d3",
+      "title": "The aid sector needs a different kind of leadership, By Wale Osofisan",
+      "summary": "Aid organisations are fighting to survive. The harder question is what they are surviving to do. Over more than two decades in international development and humanitarian work, I have seen organisations do remarkable things in extremely difficult circumstances. But funding cuts and a changing geopolitical environment demand that we rethink not just how the sector [&#8230;]",
       "bullets": [
-        "PREMIUM TIMES earlier reported that gunmen, suspected to be political thugs, fired gunshots when they attacked NDC supporters at the party's campaign rally on Tuesday.",
-        "Verified report tracked directly from official coverage on APC speaks on shooting, disruption of NDC rally in Enug."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-east/934445-apc-speaks-on-shooting-disruption-of-ndc-rally-in-enugu.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/8e75f4cdcae9.jpg"
-    },
-    {
-      "id": "d72f8542841c",
-      "title": "Tinubu arrives Lagos for Christmas and New Year holidays",
-      "summary": "The president’s plane touched down at the Presidential Wing of the Murtala Mohammed Airport in Ikeja at 6.10 p.m.",
-      "bullets": [
-        "The president’s plane touched down at the Presidential Wing of the Murtala Mohammed Airport in Ikeja at 6.10 p.m.",
-        "Verified report tracked directly from official coverage on Tinubu arrives Lagos for Christmas and New Year holiday."
+        "Aid organisations are fighting to survive.",
+        "The harder question is what they are surviving to do."
       ],
       "numbers": [
-        "6.10"
+        "8230"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/934440-tinubu-arrives-lagos-for-christmas-and-new-year-holidays.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/d72f8542841c.jpg"
-    },
-    {
-      "id": "066c8b5be7b6",
-      "title": "Peter Obi fails to address PREMIUM TIMES’ findings on undeclared assets, fake bank account",
-      "summary": "Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has failed to directly address PREMIUM TIMES’ findings that he omitted interests in 12 companies from his asset declarations, submitted a non-existent Fidelity Bank account to the Code of Conduct Bureau and maintained foreign bank accounts while serving as Anambra State governor.",
-      "bullets": [
-        "Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has failed to directly address PREMIUM TIMES’ findings that he omitted interests in 12 companies from his asset declarations, submitted a non-existent Fidelity Bank account to the Code of Conduct Bureau and maintained foreign bank accounts while serving as Anambra State governor.",
-        "Verified report tracked directly from official coverage on Peter Obi fails to address PREMIUM TIMES’ findings on u."
-      ],
-      "numbers": [
-        "12"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/934437-peter-obi-fails-to-address-premium-times-findings-on-undeclared-assets-fake-bank-account.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/066c8b5be7b6.jpg"
-    },
-    {
-      "id": "407a18a9aaab",
-      "title": "EFL lifts Burnley’s transfer embargo ahead of January window",
-      "summary": "The EFL has lifted Burnley's transfer embargo after Velocity Capital filed its 2025 accounts, clearing the Clarets to pursue January window plans. Read More: https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/",
-      "bullets": [
-        "The EFL has lifted Burnley's transfer embargo after Velocity Capital filed its 2025 accounts, clearing the Clarets to pursue January window plans.",
-        "Read More: https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/"
-      ],
-      "numbers": [
-        "2025"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/efl-lifts-burnleys-transfer-embargo-ahead-of-january-window/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://www.premiumtimesng.com/opinion/934485-the-aid-sector-needs-a-different-kind-of-leadership-by-wale-osofisan.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-23T20:17:53.168410+00:00",
-      "image": "images/407a18a9aaab.jpg"
+      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "image": "images/609108ac90d3.jpg"
     }
   ]
 }
