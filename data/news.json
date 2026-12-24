@@ -1,8 +1,111 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-24T07:03:35.509622+00:00",
-  "count": 35,
+  "updated_at": "2026-12-24T15:12:32.884726+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "b3388f8712bd",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+      "bullets": [
+        "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+        "Verified report tracked directly from official coverage on War-torn Sudan launches polio vaccine drive in 12 state."
+      ],
+      "numbers": [
+        "12",
+        "6.6 million"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/b3388f8712bd.jpg"
+    },
+    {
+      "id": "25c073b2c591",
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+      "bullets": [
+        "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+        "Verified report tracked directly from official coverage on UN urges ratification of cybercrime treaty as threat gr."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/25c073b2c591.jpg"
+    },
+    {
+      "id": "79b932685cac",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+      "bullets": [
+        "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+        "Verified report tracked directly from official coverage on World News in Brief: Deadly attacks in Ukraine, civilia."
+      ],
+      "numbers": [
+        "20",
+        "70"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/79b932685cac.jpg"
+    },
+    {
+      "id": "dbe7547a1b9b",
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+      "bullets": [
+        "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+        "Verified report tracked directly from official coverage on UN General Assembly appoints Catherine Pollard as Caret."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/dbe7547a1b9b.jpg"
+    },
+    {
+      "id": "869e7f71921c",
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+      "bullets": [
+        "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+        "Verified report tracked directly from official coverage on UN chief: ‘Choose peace’ as millions face war this holi."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/869e7f71921c.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +124,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +147,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +170,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +191,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,73 +212,186 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "9f6201dae0d7",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "id": "2833d4a5f0c9",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
       "bullets": [
-        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-        "Verified report tracked directly from official coverage on Two-day Christmas ceasefire between Ukraine and Russia ."
+        "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+        "Verified report tracked directly from official coverage on NASA’s Hubble Telescope Spots Host Star Stripping Plane."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/9f6201dae0d7.jpg"
-    },
-    {
-      "id": "a24052c8a6f3",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "bullets": [
-        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "Verified report tracked directly from official coverage on US and China agree to extend trade truce by six months."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/a24052c8a6f3.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/2833d4a5f0c9.jpg"
     },
     {
-      "id": "033d289c4ae6",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "id": "0ba4333c0131",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "24",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/0ba4333c0131.jpg"
+    },
+    {
+      "id": "2911c18acaa9",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "bullets": [
+        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
+        "21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams."
+      ],
+      "numbers": [
+        "5111",
+        "5124",
+        "21",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/2911c18acaa9.jpg"
+    },
+    {
+      "id": "47b71f0cd13f",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]",
+      "bullets": [
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
+        "The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]"
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/47b71f0cd13f.jpg"
+    },
+    {
+      "id": "f95dd3b7618d",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
+      "bullets": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]"
+      ],
+      "numbers": [
+        "2012",
+        "5,112",
+        "24",
+        "39"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/f95dd3b7618d.jpg"
+    },
+    {
+      "id": "a6f160477cc2",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "bullets": [
+        "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+        "Verified report tracked directly from official coverage on Ukraine and European allies call for 48-hour truce to e."
+      ],
+      "numbers": [
+        "48"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/a6f160477cc2.jpg"
+    },
+    {
+      "id": "d13dcef583df",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "bullets": [
         "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-        "Verified report tracked directly from official coverage on Musk's SpaceX says it restricted Starlink in Ukraine ov."
+        "Verified report tracked directly from official coverage on Musk's SpaceX says it restricted satellite speeds in Uk."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/033d289c4ae6.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/d13dcef583df.jpg"
     },
     {
-      "id": "a262f06809a8",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "id": "a98a51b8d4a3",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "bullets": [
-        "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-        "Verified report tracked directly from official coverage on Severe weather sweeps across US on busiest travel day b."
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+        "Verified report tracked directly from official coverage on Sale of Meta smart glasses banned in Netherlands."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/a98a51b8d4a3.jpg"
+    },
+    {
+      "id": "fd4e877bde31",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "bullets": [
+        "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+        "Verified report tracked directly from official coverage on A stormy Christmas Eve and more travel disruption ahead."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -185,27 +401,107 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/a262f06809a8.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/fd4e877bde31.jpg"
     },
     {
-      "id": "3a2997fc1450",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "id": "a200703bd990",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
       "bullets": [
-        "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-        "Verified report tracked directly from official coverage on 'Mass urinal': The backpacker Christmas parties leaving."
+        "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+        "Verified report tracked directly from official coverage on Australian mainland set for first white Christmas in 20."
       ],
-      "numbers": [],
+      "numbers": [
+        "20"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/3a2997fc1450.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/a200703bd990.jpg"
+    },
+    {
+      "id": "4583b8471f49",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "bullets": [
+        "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+        "Verified report tracked directly from official coverage on Prominent Zimbabwean anti-sanctions activist shot dead ."
+      ],
+      "numbers": [
+        "40"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/4583b8471f49.jpg"
+    },
+    {
+      "id": "141acf653239",
+      "title": "Ghana's police deploy drones to tackle festive-season pickpockets",
+      "summary": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+      "bullets": [
+        "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+        "Verified report tracked directly from official coverage on Ghana's police deploy drones to tackle festive-season p."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/141acf653239.jpg"
+    },
+    {
+      "id": "fcf2f521d02c",
+      "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+      "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+      "bullets": [
+        "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+        "Verified report tracked directly from official coverage on 'The Beyoncé of Somalia' - Ali on world titles and bein."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/fcf2f521d02c.jpg"
+    },
+    {
+      "id": "ad272d4c92eb",
+      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
+      "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+      "bullets": [
+        "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+        "Verified report tracked directly from official coverage on Nigeria blacklists suspected financiers of terror group."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/ad272d4c92eb.jpg"
     },
     {
       "id": "0f39234849fb",
@@ -225,491 +521,229 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
       "image": "images/0f39234849fb.jpg"
     },
     {
-      "id": "ad272d4c92eb",
-      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-      "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+      "id": "1ebce381fc80",
+      "title": "Several injured in car explosion in Syria’s Damascus",
+      "summary": "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
       "bullets": [
-        "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
-        "Verified report tracked directly from official coverage on Nigeria blacklists suspected financiers of terror group."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/ad272d4c92eb.jpg"
-    },
-    {
-      "id": "9f018b7c1632",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "bullets": [
-        "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-        "Verified report tracked directly from official coverage on Somalia's national airline is back, but for how long ca."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/9f018b7c1632.jpg"
-    },
-    {
-      "id": "df3547ac4d12",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "bullets": [
-        "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-        "Verified report tracked directly from official coverage on Johannesburg mayor cuts services to Nigerian diplomatic."
-      ],
-      "numbers": [
-        "14"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/df3547ac4d12.jpg"
-    },
-    {
-      "id": "9416303ebeb1",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "bullets": [
-        "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-        "Verified report tracked directly from official coverage on Nigeria shuts border crossings after influx of Arabs ex."
-      ],
-      "numbers": [
-        "13,000"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/9416303ebeb1.jpg"
-    },
-    {
-      "id": "88812d34b020",
-      "title": "Chilean police clash with protestors over copper mine spill",
-      "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-      "bullets": [
-        "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-        "Verified report tracked directly from official coverage on Chilean police clash with protestors over copper mine s."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/88812d34b020.jpg"
-    },
-    {
-      "id": "54c26e161f4e",
-      "title": "Why I find little comfort in the Christmas truce in Ukraine",
-      "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-      "bullets": [
-        "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-        "Verified report tracked directly from official coverage on Why I find little comfort in the Christmas truce in Ukr."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/54c26e161f4e.jpg"
-    },
-    {
-      "id": "a1e9efd41748",
-      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "summary": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-      "bullets": [
-        "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-        "Verified report tracked directly from official coverage on ‘He wants to tell stories again’: How reading sessions ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/a1e9efd41748.jpg"
-    },
-    {
-      "id": "212a8ac0f467",
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
-      "bullets": [
-        "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
-        "Verified report tracked directly from official coverage on Russia, Ukraine begin Christmas ceasefire after a day o."
-      ],
-      "numbers": [
-        "48",
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/212a8ac0f467.jpg"
-    },
-    {
-      "id": "0b5f069eac5b",
-      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "summary": "Student movement that won October&#039;s election names Soskic its prime minister designate.",
-      "bullets": [
-        "Student movement that won October&#039;s election names Soskic its prime minister designate.",
-        "Verified report tracked directly from official coverage on Serbia’s ex-central bank chief Dejan Soskic asked to fo."
+        "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
+        "Verified report tracked directly from official coverage on Several injured in car explosion in Syria’s Damascus."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
       "region": "Global",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/0b5f069eac5b.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/1ebce381fc80.jpg"
     },
     {
-      "id": "6820b95598c4",
-      "title": "Guinea-Bissau’s Foreign Minister Resigns",
-      "summary": "Fatumata Jau, who was appointed the Minister of Foreign Affairs in June, did not provide reasons for her resignation, which she announced on social media.",
+      "id": "5568b17852e6",
+      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
       "bullets": [
-        "Fatumata Jau, who was appointed the Minister of Foreign Affairs in June, did not provide reasons for her resignation, which she announced on social media.",
-        "Verified report tracked directly from official coverage on Guinea-Bissau’s Foreign Minister Resigns."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/guinea-bissaus-foreign-minister-resigns/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/6820b95598c4.jpg"
-    },
-    {
-      "id": "896783a12d04",
-      "title": "ADC Crisis: APC Campaign Council Blames Atiku, Mark For Party’s Predicament",
-      "summary": "The council said the duo should take responsibility for the party’s current situation rather than blame President Bola Tinubu and the ruling APC for the legal setbacks arising from the leadership dispute.",
-      "bullets": [
-        "The council said the duo should take responsibility for the party’s current situation rather than blame President Bola Tinubu and the ruling APC for the legal setbacks arising from the leadership dispute.",
-        "Verified report tracked directly from official coverage on ADC Crisis: APC Campaign Council Blames Atiku, Mark For."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/896783a12d04.jpg"
-    },
-    {
-      "id": "40d5e0f762da",
-      "title": "Police Deploy Over 6,000 Personnel In Niger State For Christmas Celebrations",
-      "summary": "The command said the deployment was aimed at protecting lives and property, maintaining public order and preventing criminal activities before, during and after the festive period.",
-      "bullets": [
-        "The command said the deployment was aimed at protecting lives and property, maintaining public order and preventing criminal activities before, during and after the festive period.",
-        "Verified report tracked directly from official coverage on Police Deploy Over 6,000 Personnel In Niger State For C."
+        "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+        "Verified report tracked directly from official coverage on Man City, Arsenal footballers top list of most matches ."
       ],
       "numbers": [
-        "6,000"
+        "2026"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/police-deploy-over-6000-personnel-in-niger-state-for-christmas-celebrations/",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "region": "Global",
+      "category": "Sports",
+      "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/40d5e0f762da.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/5568b17852e6.jpg"
     },
     {
-      "id": "3a7ae4ed5eeb",
-      "title": "Rivers ADC Alleges Attack On Amaechi, Says Security Aide Shot",
-      "summary": "The party also accused the Ikwerre Local Government Chairman of orchestrating the incident, which it said followed an alleged takeover of the Ikwerre Youth Movement (IYM) Secretariat at Ishiagu.",
+      "id": "ffd7a6c83f80",
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
       "bullets": [
-        "The party also accused the Ikwerre Local Government Chairman of orchestrating the incident, which it said followed an alleged takeover of the Ikwerre Youth Movement (IYM) Secretariat at Ishiagu.",
-        "Verified report tracked directly from official coverage on Rivers ADC Alleges Attack On Amaechi, Says Security Aid."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/rivers-adc-alleges-attack-on-amaechi-says-security-aide-shot/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/3a7ae4ed5eeb.jpg"
-    },
-    {
-      "id": "f6ac7cf7e22d",
-      "title": "Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progress Into Law",
-      "summary": "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
-      "bullets": [
-        "The budget, tagged “Budget of Sustained Progress,” has a total appropriation of ₦1,115,341,378,359.90 and will take effect on January 1, 2027.",
-        "Verified report tracked directly from official coverage on Makinde Signs ₦1.115tn 2027 Budget Of Sustained Progres."
+        "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+        "Verified report tracked directly from official coverage on Turkiye drops S-400s for F-35s: Is Russia losing the gl."
       ],
       "numbers": [
-        "₦1.115",
-        "2027",
-        "₦1,115,341,378,359.90"
+        "400",
+        "35"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/makinde-signs-%e2%82%a61-115tn-2027-budget-of-sustained-progress-into-law/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/f6ac7cf7e22d.jpg"
-    },
-    {
-      "id": "76dc78ec83ed",
-      "title": "Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate",
-      "summary": "The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna.",
-      "bullets": [
-        "The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna.",
-        "Verified report tracked directly from official coverage on Court dismisses Mikati’s suit, affirms Ashiru as Kaduna."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/76dc78ec83ed.jpg"
-    },
-    {
-      "id": "a00f3eb1f080",
-      "title": "2027: Appeal court president sets up court, tribunals for presidential, legislative election petitions",
-      "summary": "The law mandates that the election tribunals must be constituted no later than 30 days before the election; once constituted, the tribunals must open their registries for business seven days before the election.",
-      "bullets": [
-        "The law mandates that the election tribunals must be constituted no later than 30 days before the election; once constituted, the tribunals must open their registries for business seven days before the election.",
-        "Verified report tracked directly from official coverage on 2027: Appeal court president sets up court, tribunals f."
-      ],
-      "numbers": [
-        "2027",
-        "30"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934490-2027-appeal-court-president-sets-up-court-tribunals-for-presidential-legislative-election-petitions.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/a00f3eb1f080.jpg"
-    },
-    {
-      "id": "f1b642a360b7",
-      "title": "APC blames Atiku, David Mark for ADC leadership crisis",
-      "summary": "The APC-PCC questioned Atiku’s ability to govern Nigeria after the Court of Appeal affirmed the nullification of the party’s disputed leadership structure.",
-      "bullets": [
-        "The APC-PCC questioned Atiku’s ability to govern Nigeria after the Court of Appeal affirmed the nullification of the party’s disputed leadership structure.",
-        "Verified report tracked directly from official coverage on APC blames Atiku, David Mark for ADC leadership crisis."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934488-apc-blames-atiku-david-mark-for-adc-leadership-crisis.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/f1b642a360b7.jpg"
-    },
-    {
-      "id": "609108ac90d3",
-      "title": "The aid sector needs a different kind of leadership, By Wale Osofisan",
-      "summary": "Aid organisations are fighting to survive. The harder question is what they are surviving to do. Over more than two decades in international development and humanitarian work, I have seen organisations do remarkable things in extremely difficult circumstances. But funding cuts and a changing geopolitical environment demand that we rethink not just how the sector [&#8230;]",
-      "bullets": [
-        "Aid organisations are fighting to survive.",
-        "The harder question is what they are surviving to do."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934485-the-aid-sector-needs-a-different-kind-of-leadership-by-wale-osofisan.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/609108ac90d3.jpg"
-    },
-    {
-      "id": "87d033821fa7",
-      "title": "Olukorede Yishau: Spotlighting wedlock in the “Black Market,” By Adeola Akinremi",
-      "summary": "Yishau has spent years chronicling other people's lives for the newspaper. With Black Market, he turns that patience into an invented world that feels very much like ours. The market in the title is black because the real trades happen out of sight. He has brought them into the light. When he arrived in Washington [&#8230;]",
-      "bullets": [
-        "Yishau has spent years chronicling other people's lives for the newspaper.",
-        "With Black Market, he turns that patience into an invented world that feels very much like ours."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934478-olukorede-yishau-spotlighting-wedlock-in-the-black-market-by-adeola-akinremi.html",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
       "region": "US & Europe",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/87d033821fa7.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/ffd7a6c83f80.jpg"
     },
     {
-      "id": "c3a7a22e1f97",
-      "title": "Ikorodu General Hospital denies medical negligence in employee’s death",
-      "summary": "Ikorodu General Hospital denies medical negligence over the death of staff member Silifat Agbalaya, saying she was critically ill before arrival. Read More: https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/",
+      "id": "3b125fcb64eb",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
       "bullets": [
-        "Ikorodu General Hospital denies medical negligence over the death of staff member Silifat Agbalaya, saying she was critically ill before arrival.",
-        "Read More: https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/"
+        "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+        "Verified report tracked directly from official coverage on Musk confirms Ukraine Starlink slowdown: Did Kyiv breac."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/c3a7a22e1f97.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/3b125fcb64eb.jpg"
     },
     {
-      "id": "7e0983132dc7",
-      "title": "PHOTOS: Varsity founder awards master’s, PhD scholarships to best graduating student",
-      "summary": "The Founder of Al-Hikmah University, Ilorin, Kwara State, AbdulRaheem Oladimeji, has awarded scholarships for Master's and Doctor of Philosophy programmes to the institution's overall best graduating… Read More: https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/",
+      "id": "0142974cffd3",
+      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
       "bullets": [
-        "The Founder of Al-Hikmah University, Ilorin, Kwara State, AbdulRaheem Oladimeji, has awarded scholarships for Master's and Doctor of Philosophy programmes to the institution's overall best graduating… Read More: https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/",
-        "Verified report tracked directly from official coverage on PHOTOS: Varsity founder awards master’s, PhD scholarshi."
+        "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+        "Verified report tracked directly from official coverage on ‘Ebola hard to contain due to DRC fighting’, says Afric."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/0142974cffd3.jpg"
+    },
+    {
+      "id": "142a27e79c33",
+      "title": "Police Recover 389 Rounds Of Ammunition Hidden In Bag Of Maize, Arrest Suspect",
+      "summary": "The police said another suspect was lynched and his body burnt by an angry mob in New Karu before security agents arrived.",
+      "bullets": [
+        "The police said another suspect was lynched and his body burnt by an angry mob in New Karu before security agents arrived.",
+        "Verified report tracked directly from official coverage on Police Recover 389 Rounds Of Ammunition Hidden In Bag O."
+      ],
+      "numbers": [
+        "389"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/police-recover-389-rounds-of-ammunition-hidden-in-bag-of-maize-arrest-suspect-in-nasarawa/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/142a27e79c33.jpg"
+    },
+    {
+      "id": "e9f0bcb9e568",
+      "title": "Christmas: LASTMA Deploys 2,400 Personnel, Warns Event Centres, Nightclubs Against Road Obstruction",
+      "summary": "The traffic management agency urged members of the public to report traffic incidents, obstructions and vehicle breakdowns through the agency's toll-free short code, 3367.",
+      "bullets": [
+        "The traffic management agency urged members of the public to report traffic incidents, obstructions and vehicle breakdowns through the agency's toll-free short code, 3367.",
+        "Verified report tracked directly from official coverage on Christmas: LASTMA Deploys 2,400 Personnel, Warns Event ."
+      ],
+      "numbers": [
+        "2,400",
+        "3367"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/yuletide-lastma-deploys-2400-personnel-warns-event-centres-nightclubs-against-road-obstruction/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/7e0983132dc7.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/e9f0bcb9e568.jpg"
     },
     {
-      "id": "a5af1fbf315f",
-      "title": "N300m debt: Anambra teaching hospital insists on verification before paying suppliers",
-      "summary": "COOUTH management says it will verify pharmaceutical supply claims reportedly above N300m before paying suppliers who protested in Awka, Anambra State. Read More: https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/",
+      "id": "1231734144c5",
+      "title": "Nigerian Christmas Movies To Watch This Season",
+      "summary": "These Nigerian Christmas films bring their own flavour to the festive season.",
       "bullets": [
-        "COOUTH management says it will verify pharmaceutical supply claims reportedly above N300m before paying suppliers who protested in Awka, Anambra State.",
-        "Read More: https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/"
+        "These Nigerian Christmas films bring their own flavour to the festive season.",
+        "Verified report tracked directly from official coverage on Nigerian Christmas Movies To Watch This Season."
       ],
-      "numbers": [
-        "300"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/a5af1fbf315f.jpg"
-    },
-    {
-      "id": "929679f659d2",
-      "title": "ICYMI: 300-level UNIPORT student wins N50m FG grant",
-      "summary": "A 300-level UNIPORT Medicine student, Dum-suka Barilee Josiah, wins a N50m FG Student Venture Capital Grant for his AI-powered ClerkifyDx app. Read More: https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/",
-      "bullets": [
-        "A 300-level UNIPORT Medicine student, Dum-suka Barilee Josiah, wins a N50m FG Student Venture Capital Grant for his AI-powered ClerkifyDx app.",
-        "Read More: https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/"
-      ],
-      "numbers": [
-        "300",
-        "50"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/?utm_source=rss.punchng.com&utm_medium=web",
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/nigerian-christmas-movies-to-watch-this-season/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/929679f659d2.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/1231734144c5.jpg"
     },
     {
-      "id": "e0d074d33082",
-      "title": "OpenAI CEO proposes limits on AI intelligence to ensure human control",
-      "summary": "OpenAI Chief Executive Officer Sam Altman has renewed calls for government regulation of artificial intelligence amid safety concerns around AI models. Read More: https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/",
+      "id": "384f41b94e89",
+      "title": "Akwa Ibom Varsity Arrests Four Over Alleged Cultism On Campus",
+      "summary": "It said the arrests followed the restructuring of its security architecture to tackle security challenges and rid the campus of criminal elements.",
       "bullets": [
-        "OpenAI Chief Executive Officer Sam Altman has renewed calls for government regulation of artificial intelligence amid safety concerns around AI models.",
-        "Read More: https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/"
+        "It said the arrests followed the restructuring of its security architecture to tackle security challenges and rid the campus of criminal elements.",
+        "Verified report tracked directly from official coverage on Akwa Ibom Varsity Arrests Four Over Alleged Cultism On ."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/akwa-ibom-varsity-arrests-four-over-alleged-cultism-on-campus/",
       "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T07:03:35.509622+00:00",
-      "image": "images/e0d074d33082.jpg"
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/384f41b94e89.jpg"
+    },
+    {
+      "id": "6d22d5251654",
+      "title": "Police Confirm Three Deaths During Bago’s Campaign Rally, Begin Investigation",
+      "summary": "‎The incident, which occurred on Tuesday, has attracted condemnation from the Grassroots Network for Good Governance, which called for an independent investigation into the circumstances surrounding the violence.",
+      "bullets": [
+        "‎The incident, which occurred on Tuesday, has attracted condemnation from the Grassroots Network for Good Governance, which called for an independent investigation into the circumstances surrounding the violence.",
+        "Verified report tracked directly from official coverage on Police Confirm Three Deaths During Bago’s Campaign Rall."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/police-confirm-three-deaths-during-bagos-campaign-rally-begin-investigation/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/6d22d5251654.jpg"
+    },
+    {
+      "id": "0cdf2eaebe73",
+      "title": "How Nigeria’s political class benefits from violence, disorder – Author",
+      "summary": "The author, Hussaini Abudu, says the political class has deliberately blurred the distinction between legality and illegality, making it difficult for citizens to distinguish between lawful and unlawful conduct.",
+      "bullets": [
+        "The author, Hussaini Abudu, says the political class has deliberately blurred the distinction between legality and illegality, making it difficult for citizens to distinguish between lawful and unlawful conduct.",
+        "Verified report tracked directly from official coverage on How Nigeria’s political class benefits from violence, d."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934578-how-nigerias-political-class-benefits-from-violence-disorder-author.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T15:12:32.884726+00:00",
+      "image": "images/0cdf2eaebe73.jpg"
     }
   ]
 }
