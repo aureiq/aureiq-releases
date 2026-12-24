@@ -1,110 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-24T00:59:01.104108+00:00",
-  "count": 45,
+  "updated_at": "2026-12-24T07:03:35.509622+00:00",
+  "count": 35,
   "stories": [
-    {
-      "id": "79b932685cac",
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-      "bullets": [
-        "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-        "Verified report tracked directly from official coverage on World News in Brief: Deadly attacks in Ukraine, civilia."
-      ],
-      "numbers": [
-        "20",
-        "70"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/79b932685cac.jpg"
-    },
-    {
-      "id": "dbe7547a1b9b",
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
-      "bullets": [
-        "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
-        "Verified report tracked directly from official coverage on UN General Assembly appoints Catherine Pollard as Caret."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/dbe7547a1b9b.jpg"
-    },
-    {
-      "id": "869e7f71921c",
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-      "bullets": [
-        "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-        "Verified report tracked directly from official coverage on UN chief: ‘Choose peace’ as millions face war this holi."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/869e7f71921c.jpg"
-    },
-    {
-      "id": "4d9bfe770500",
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-      "bullets": [
-        "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-        "Verified report tracked directly from official coverage on Iran: Repression intensifies a year after protest crack."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/4d9bfe770500.jpg"
-    },
-    {
-      "id": "44f8658e149e",
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-      "bullets": [
-        "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-        "Verified report tracked directly from official coverage on Sudan: 380,000 people now displaced by the escalation a."
-      ],
-      "numbers": [
-        "380,000"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/44f8658e149e.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -123,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -146,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -169,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -190,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -211,146 +109,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "2911c18acaa9",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "id": "9f6201dae0d7",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "bullets": [
-        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
-        "21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams."
+        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+        "Verified report tracked directly from official coverage on Two-day Christmas ceasefire between Ukraine and Russia ."
       ],
-      "numbers": [
-        "5111",
-        "5124",
-        "21",
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/2911c18acaa9.jpg"
-    },
-    {
-      "id": "47b71f0cd13f",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]",
-      "bullets": [
-        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
-        "The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]"
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/47b71f0cd13f.jpg"
-    },
-    {
-      "id": "f95dd3b7618d",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
-      "bullets": [
-        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
-        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]"
-      ],
-      "numbers": [
-        "2012",
-        "5,112",
-        "24",
-        "39"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/f95dd3b7618d.jpg"
-    },
-    {
-      "id": "daa1706b4792",
-      "title": "Christmas in Low Earth Orbit",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit&#8230;.\" International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up [&#8230;]",
-      "bullets": [
-        "NASA astronaut Anil Menon posted this image to X on Dec.",
-        "17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit&#8230;.\" International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes."
-      ],
-      "numbers": [
-        "17",
-        "2026",
-        "8230",
-        "90"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/daa1706b4792.jpg"
-    },
-    {
-      "id": "70f90763dfe6",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova...",
-      "bullets": [
-        "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "23",
-        "156.2",
-        "5.7"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/70f90763dfe6.jpg"
-    },
-    {
-      "id": "12e5b5c5d58e",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "bullets": [
-        "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "Verified report tracked directly from official coverage on Russian strikes kill at least 14 in Ukraine as Christma."
-      ],
-      "numbers": [
-        "14"
-      ],
+      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/9f6201dae0d7.jpg"
+    },
+    {
+      "id": "a24052c8a6f3",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "bullets": [
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "Verified report tracked directly from official coverage on US and China agree to extend trade truce by six months."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/12e5b5c5d58e.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/a24052c8a6f3.jpg"
     },
     {
       "id": "033d289c4ae6",
@@ -368,7 +166,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/033d289c4ae6.jpg"
     },
     {
@@ -387,48 +185,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/a262f06809a8.jpg"
     },
     {
-      "id": "3cb9398eda7d",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "id": "3a2997fc1450",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
       "bullets": [
-        "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-        "Verified report tracked directly from official coverage on Hollywood remembers 'extraordinary' Clint Eastwood afte."
-      ],
-      "numbers": [
-        "96"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/3cb9398eda7d.jpg"
-    },
-    {
-      "id": "ddbe7e441319",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "bullets": [
-        "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-        "Verified report tracked directly from official coverage on Hezbollah supporters disrupt Beirut airport access as p."
+        "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+        "Verified report tracked directly from official coverage on 'Mass urinal': The backpacker Christmas parties leaving."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/ddbe7e441319.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/3a2997fc1450.jpg"
     },
     {
       "id": "0f39234849fb",
@@ -448,7 +225,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/0f39234849fb.jpg"
     },
     {
@@ -467,7 +244,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/ad272d4c92eb.jpg"
     },
     {
@@ -486,7 +263,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/9f018b7c1632.jpg"
     },
     {
@@ -507,7 +284,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/df3547ac4d12.jpg"
     },
     {
@@ -528,111 +305,127 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/9416303ebeb1.jpg"
     },
     {
-      "id": "7b1b79634ed2",
-      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "id": "88812d34b020",
+      "title": "Chilean police clash with protestors over copper mine spill",
+      "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
       "bullets": [
-        "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-        "Verified report tracked directly from official coverage on Catherine Pollard becomes first woman to lead UN on int."
+        "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+        "Verified report tracked directly from official coverage on Chilean police clash with protestors over copper mine s."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/7b1b79634ed2.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/88812d34b020.jpg"
     },
     {
-      "id": "a01914337115",
-      "title": "US and China extend trade truce by 6 months, Trump administration says",
-      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "id": "54c26e161f4e",
+      "title": "Why I find little comfort in the Christmas truce in Ukraine",
+      "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
       "bullets": [
-        "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-        "Verified report tracked directly from official coverage on US and China extend trade truce by 6 months, Trump admi."
+        "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+        "Verified report tracked directly from official coverage on Why I find little comfort in the Christmas truce in Ukr."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/54c26e161f4e.jpg"
+    },
+    {
+      "id": "a1e9efd41748",
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "summary": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+      "bullets": [
+        "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+        "Verified report tracked directly from official coverage on ‘He wants to tell stories again’: How reading sessions ."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/a1e9efd41748.jpg"
+    },
+    {
+      "id": "212a8ac0f467",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
+      "bullets": [
+        "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
+        "Verified report tracked directly from official coverage on Russia, Ukraine begin Christmas ceasefire after a day o."
       ],
       "numbers": [
-        "10",
-        "2027"
+        "48",
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/212a8ac0f467.jpg"
+    },
+    {
+      "id": "0b5f069eac5b",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "summary": "Student movement that won October&#039;s election names Soskic its prime minister designate.",
+      "bullets": [
+        "Student movement that won October&#039;s election names Soskic its prime minister designate.",
+        "Verified report tracked directly from official coverage on Serbia’s ex-central bank chief Dejan Soskic asked to fo."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "region": "Global",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/a01914337115.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/0b5f069eac5b.jpg"
     },
     {
-      "id": "8039d8c69933",
-      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-      "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+      "id": "6820b95598c4",
+      "title": "Guinea-Bissau’s Foreign Minister Resigns",
+      "summary": "Fatumata Jau, who was appointed the Minister of Foreign Affairs in June, did not provide reasons for her resignation, which she announced on social media.",
       "bullets": [
-        "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-        "Verified report tracked directly from official coverage on Malaysia’s Anwar survives Barisan Nasional exit, but to."
-      ],
-      "numbers": [
-        "2028"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/8039d8c69933.jpg"
-    },
-    {
-      "id": "6243f1b13b23",
-      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "bullets": [
-        "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-        "Verified report tracked directly from official coverage on Iran war live: Houthi drones target Riyadh; 4 tankers a."
+        "Fatumata Jau, who was appointed the Minister of Foreign Affairs in June, did not provide reasons for her resignation, which she announced on social media.",
+        "Verified report tracked directly from official coverage on Guinea-Bissau’s Foreign Minister Resigns."
       ],
       "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/guinea-bissaus-foreign-minister-resigns/",
+      "region": "Nigeria",
+      "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/6243f1b13b23.jpg"
-    },
-    {
-      "id": "8bccf834756e",
-      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
-      "bullets": [
-        "President Min Aung Hlaing says offensives will stop from December 24 to 26.",
-        "The opposition calls the move untrustworthy."
-      ],
-      "numbers": [
-        "24",
-        "26"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/8bccf834756e.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/6820b95598c4.jpg"
     },
     {
       "id": "896783a12d04",
@@ -648,9 +441,9 @@
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/896783a12d04.jpg"
     },
     {
@@ -671,7 +464,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/40d5e0f762da.jpg"
     },
     {
@@ -688,9 +481,9 @@
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/3a7ae4ed5eeb.jpg"
     },
     {
@@ -713,29 +506,68 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/f6ac7cf7e22d.jpg"
     },
     {
-      "id": "94e48ba5781e",
-      "title": "ADC To Challenge Appeal Court Ruling On Mark-Led Leadership At Supreme Court",
-      "summary": "The party also maintained that Atiku’s nomination remained valid and that its candidates would participate in the 2027 elections.",
+      "id": "76dc78ec83ed",
+      "title": "Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate",
+      "summary": "The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna.",
       "bullets": [
-        "The party also maintained that Atiku’s nomination remained valid and that its candidates would participate in the 2027 elections.",
-        "Verified report tracked directly from official coverage on ADC To Challenge Appeal Court Ruling On Mark-Led Leader."
+        "The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna.",
+        "Verified report tracked directly from official coverage on Court dismisses Mikati’s suit, affirms Ashiru as Kaduna."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/76dc78ec83ed.jpg"
+    },
+    {
+      "id": "a00f3eb1f080",
+      "title": "2027: Appeal court president sets up court, tribunals for presidential, legislative election petitions",
+      "summary": "The law mandates that the election tribunals must be constituted no later than 30 days before the election; once constituted, the tribunals must open their registries for business seven days before the election.",
+      "bullets": [
+        "The law mandates that the election tribunals must be constituted no later than 30 days before the election; once constituted, the tribunals must open their registries for business seven days before the election.",
+        "Verified report tracked directly from official coverage on 2027: Appeal court president sets up court, tribunals f."
       ],
       "numbers": [
-        "2027"
+        "2027",
+        "30"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/23/adc-to-challenge-appeal-court-ruling-on-mark-led-leadership-at-supreme-court/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934490-2027-appeal-court-president-sets-up-court-tribunals-for-presidential-legislative-election-petitions.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
-      "image": "images/94e48ba5781e.jpg"
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/a00f3eb1f080.jpg"
+    },
+    {
+      "id": "f1b642a360b7",
+      "title": "APC blames Atiku, David Mark for ADC leadership crisis",
+      "summary": "The APC-PCC questioned Atiku’s ability to govern Nigeria after the Court of Appeal affirmed the nullification of the party’s disputed leadership structure.",
+      "bullets": [
+        "The APC-PCC questioned Atiku’s ability to govern Nigeria after the Court of Appeal affirmed the nullification of the party’s disputed leadership structure.",
+        "Verified report tracked directly from official coverage on APC blames Atiku, David Mark for ADC leadership crisis."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934488-apc-blames-atiku-david-mark-for-adc-leadership-crisis.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/f1b642a360b7.jpg"
     },
     {
       "id": "609108ac90d3",
@@ -755,8 +587,129 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T00:59:01.104108+00:00",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
       "image": "images/609108ac90d3.jpg"
+    },
+    {
+      "id": "87d033821fa7",
+      "title": "Olukorede Yishau: Spotlighting wedlock in the “Black Market,” By Adeola Akinremi",
+      "summary": "Yishau has spent years chronicling other people's lives for the newspaper. With Black Market, he turns that patience into an invented world that feels very much like ours. The market in the title is black because the real trades happen out of sight. He has brought them into the light. When he arrived in Washington [&#8230;]",
+      "bullets": [
+        "Yishau has spent years chronicling other people's lives for the newspaper.",
+        "With Black Market, he turns that patience into an invented world that feels very much like ours."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/934478-olukorede-yishau-spotlighting-wedlock-in-the-black-market-by-adeola-akinremi.html",
+      "region": "US & Europe",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/87d033821fa7.jpg"
+    },
+    {
+      "id": "c3a7a22e1f97",
+      "title": "Ikorodu General Hospital denies medical negligence in employee’s death",
+      "summary": "Ikorodu General Hospital denies medical negligence over the death of staff member Silifat Agbalaya, saying she was critically ill before arrival. Read More: https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/",
+      "bullets": [
+        "Ikorodu General Hospital denies medical negligence over the death of staff member Silifat Agbalaya, saying she was critically ill before arrival.",
+        "Read More: https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/ikorodu-general-hospital-denies-medical-negligence-in-employees-death/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/c3a7a22e1f97.jpg"
+    },
+    {
+      "id": "7e0983132dc7",
+      "title": "PHOTOS: Varsity founder awards master’s, PhD scholarships to best graduating student",
+      "summary": "The Founder of Al-Hikmah University, Ilorin, Kwara State, AbdulRaheem Oladimeji, has awarded scholarships for Master's and Doctor of Philosophy programmes to the institution's overall best graduating… Read More: https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/",
+      "bullets": [
+        "The Founder of Al-Hikmah University, Ilorin, Kwara State, AbdulRaheem Oladimeji, has awarded scholarships for Master's and Doctor of Philosophy programmes to the institution's overall best graduating… Read More: https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/",
+        "Verified report tracked directly from official coverage on PHOTOS: Varsity founder awards master’s, PhD scholarshi."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/photos-varsity-founder-awards-masters-phd-scholarships-to-best-graduating-student/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/7e0983132dc7.jpg"
+    },
+    {
+      "id": "a5af1fbf315f",
+      "title": "N300m debt: Anambra teaching hospital insists on verification before paying suppliers",
+      "summary": "COOUTH management says it will verify pharmaceutical supply claims reportedly above N300m before paying suppliers who protested in Awka, Anambra State. Read More: https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/",
+      "bullets": [
+        "COOUTH management says it will verify pharmaceutical supply claims reportedly above N300m before paying suppliers who protested in Awka, Anambra State.",
+        "Read More: https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/"
+      ],
+      "numbers": [
+        "300"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/n300m-debt-anambra-teaching-hospital-insists-on-verification-before-paying-suppliers/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/a5af1fbf315f.jpg"
+    },
+    {
+      "id": "929679f659d2",
+      "title": "ICYMI: 300-level UNIPORT student wins N50m FG grant",
+      "summary": "A 300-level UNIPORT Medicine student, Dum-suka Barilee Josiah, wins a N50m FG Student Venture Capital Grant for his AI-powered ClerkifyDx app. Read More: https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/",
+      "bullets": [
+        "A 300-level UNIPORT Medicine student, Dum-suka Barilee Josiah, wins a N50m FG Student Venture Capital Grant for his AI-powered ClerkifyDx app.",
+        "Read More: https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/"
+      ],
+      "numbers": [
+        "300",
+        "50"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/300-level-uniport-student-wins-n50m-fg-grant/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/929679f659d2.jpg"
+    },
+    {
+      "id": "e0d074d33082",
+      "title": "OpenAI CEO proposes limits on AI intelligence to ensure human control",
+      "summary": "OpenAI Chief Executive Officer Sam Altman has renewed calls for government regulation of artificial intelligence amid safety concerns around AI models. Read More: https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/",
+      "bullets": [
+        "OpenAI Chief Executive Officer Sam Altman has renewed calls for government regulation of artificial intelligence amid safety concerns around AI models.",
+        "Read More: https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/openai-ceo-proposes-limits-on-ai-intelligence-to-ensure-human-control/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-24T07:03:35.509622+00:00",
+      "image": "images/e0d074d33082.jpg"
     }
   ]
 }
