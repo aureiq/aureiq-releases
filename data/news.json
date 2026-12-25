@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-24T20:55:47.190983+00:00",
-  "count": 35,
+  "updated_at": "2026-12-25T00:58:02.166260+00:00",
+  "count": 40,
   "stories": [
     {
       "id": "035f3afae74f",
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -128,7 +128,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -151,7 +151,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -175,7 +175,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -196,7 +196,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
@@ -220,7 +220,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/f95dd3b7618d.jpg"
     },
     {
@@ -239,27 +239,46 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/09ea92d1f30d.jpg"
     },
     {
-      "id": "d13dcef583df",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "id": "63ca1921d543",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
       "bullets": [
-        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-        "Verified report tracked directly from official coverage on Musk's SpaceX says it restricted satellite speeds in Uk."
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "Verified report tracked directly from official coverage on 'We're on constant combat alert': Uneasy Christmas near."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/d13dcef583df.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/63ca1921d543.jpg"
+    },
+    {
+      "id": "12075a2f0a35",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "bullets": [
+        "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "Verified report tracked directly from official coverage on Christmas Eve storm bring flight chaos and flood warnin."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/12075a2f0a35.jpg"
     },
     {
       "id": "52a5acc13d20",
@@ -279,46 +298,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/52a5acc13d20.jpg"
     },
     {
-      "id": "b1da5bc8c4a4",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "id": "cb5b5f931927",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "bullets": [
-        "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-        "Verified report tracked directly from official coverage on Belgium's king uses Christmas message to call for end t."
+        "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+        "Verified report tracked directly from official coverage on Demand for cash jumps in Canada after cyber-attack warn."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/b1da5bc8c4a4.jpg"
-    },
-    {
-      "id": "a98a51b8d4a3",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "bullets": [
-        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-        "Verified report tracked directly from official coverage on Sale of Meta smart glasses banned in Netherlands."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/a98a51b8d4a3.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/cb5b5f931927.jpg"
     },
     {
       "id": "4583b8471f49",
@@ -338,7 +338,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
@@ -357,7 +357,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/141acf653239.jpg"
     },
     {
@@ -376,7 +376,7 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/fcf2f521d02c.jpg"
     },
     {
@@ -395,7 +395,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/ad272d4c92eb.jpg"
     },
     {
@@ -416,107 +416,171 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/0f39234849fb.jpg"
     },
     {
-      "id": "cab8d36e207a",
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+      "id": "c5e49e8ecafe",
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
       "bullets": [
-        "Palestinians mark a muted Christmas Eve under occupation.",
-        "Verified report tracked directly from official coverage on Jerusalem Daily: Palestinians mark a muted Christmas Ev."
+        "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+        "Verified report tracked directly from official coverage on Trump says Rubio talks to Cuba ‘a lot’, calls island a ."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/cab8d36e207a.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/c5e49e8ecafe.jpg"
     },
     {
-      "id": "0db4a9dd75c3",
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "id": "2762ba0f1797",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
       "bullets": [
-        "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-        "Verified report tracked directly from official coverage on Raging storm leaves more than 250,000 US homes powerles."
+        "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+        "Verified report tracked directly from official coverage on Iran war live: US says Iran ‘lying’ about tankers hitti."
       ],
       "numbers": [
-        "250,000"
+        "14"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/0db4a9dd75c3.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/2762ba0f1797.jpg"
     },
     {
-      "id": "a4487b6c2d04",
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "id": "f968f9f4c9e0",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
       "bullets": [
-        "Zelenskyy and EU call for short pauses to become long-term peace.",
-        "Verified report tracked directly from official coverage on Could temporary ceasefires lead to lasting peace in Ukr."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/a4487b6c2d04.jpg"
-    },
-    {
-      "id": "02d33f3768d7",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-      "bullets": [
-        "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-        "Verified report tracked directly from official coverage on Al Jazeera reporter shares Christmas Eve in her hometow."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/02d33f3768d7.jpg"
-    },
-    {
-      "id": "8fa0a9692092",
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "summary": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-      "bullets": [
-        "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-        "Verified report tracked directly from official coverage on Explosion hits vehicles in former Kataib Hezbollah stro."
+        "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+        "Verified report tracked directly from official coverage on In call with Macron, Iranian president rejects cyberatt."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/8fa0a9692092.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/f968f9f4c9e0.jpg"
+    },
+    {
+      "id": "53f7c411b8c4",
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "summary": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "bullets": [
+        "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+        "Verified report tracked directly from official coverage on Libya’s eastern commander hands military command to son."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/53f7c411b8c4.jpg"
+    },
+    {
+      "id": "eb1bbb19200f",
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "bullets": [
+        "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+        "Verified report tracked directly from official coverage on What’s behind the $1 trillion US holiday shopping spree."
+      ],
+      "numbers": [
+        "$1 trillion",
+        "5 percent"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/eb1bbb19200f.jpg"
+    },
+    {
+      "id": "9900ddcff07c",
+      "title": "Kwankwasiyya Raises Concern Over Delay In Release Of NDC Judgment CTC",
+      "summary": "It warned that delays in releasing the judgment could affect an aggrieved party’s ability to examine the court’s reasoning, obtain legal advice and pursue an appeal.",
+      "bullets": [
+        "It warned that delays in releasing the judgment could affect an aggrieved party’s ability to examine the court’s reasoning, obtain legal advice and pursue an appeal.",
+        "Verified report tracked directly from official coverage on Kwankwasiyya Raises Concern Over Delay In Release Of ND."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/kwankwasiyya-raises-concern-over-delay-in-release-of-ndc-judgment-ctc/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/9900ddcff07c.jpg"
+    },
+    {
+      "id": "4f674541838b",
+      "title": "Nigerian Navy Deploys NNS Kada To Sierra Leone For ECOWAS Logistics Mission",
+      "summary": "The mission is expected to strengthen regional security cooperation and demonstrate Nigeria’s strategic sea-lift capability in West Africa.",
+      "bullets": [
+        "The mission is expected to strengthen regional security cooperation and demonstrate Nigeria’s strategic sea-lift capability in West Africa.",
+        "Verified report tracked directly from official coverage on Nigerian Navy Deploys NNS Kada To Sierra Leone For ECOW."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/nigerian-navy-deploys-nns-kada-to-sierra-leone-for-ecowas-logistics-mission/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/4f674541838b.jpg"
+    },
+    {
+      "id": "cea9b14de4f1",
+      "title": "VIDEO: Appeal Court Ruling Means ADC Won’t Participate In 2027 Elections – Bwala",
+      "summary": "Bwala dismissed the ADC’s position that the judgment did not affect the candidacy of former Vice-President Atiku Abubakar in the 2027 presidential election.",
+      "bullets": [
+        "Bwala dismissed the ADC’s position that the judgment did not affect the candidacy of former Vice-President Atiku Abubakar in the 2027 presidential election.",
+        "Verified report tracked directly from official coverage on VIDEO: Appeal Court Ruling Means ADC Won’t Participate ."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/24/video-appeal-court-ruling-means-adc-wont-participate-in-2027-elections-bwala/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/cea9b14de4f1.jpg"
     },
     {
       "id": "896247919a46",
@@ -536,7 +600,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/896247919a46.jpg"
     },
     {
@@ -558,175 +622,131 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
       "image": "images/095397abcadd.jpg"
     },
     {
-      "id": "990022e80d16",
-      "title": "Police Arrest Six After Attack On Vigilante Squad Headquarters In Kwara",
-      "summary": "The attackers were said to have arrived at about 1pm and remained at the premises until around 8pm, damaging operational vehicles, motorcycles, office facilities and personal belongings.",
+      "id": "fd7653897f85",
+      "title": "Abiodun urges compassion, love, modesty at Christmas",
+      "summary": "The governor called for renewed commitment to national unity, integration and rejuvenation",
       "bullets": [
-        "The attackers were said to have arrived at about 1pm and remained at the premises until around 8pm, damaging operational vehicles, motorcycles, office facilities and personal belongings.",
-        "Verified report tracked directly from official coverage on Police Arrest Six After Attack On Vigilante Squad Headq."
+        "The governor called for renewed commitment to national unity, integration and rejuvenation",
+        "Verified report tracked directly from official coverage on Abiodun urges compassion, love, modesty at Christmas."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/police-arrest-six-after-attack-on-vigilante-squad-headquarters-in-kwara/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/990022e80d16.jpg"
-    },
-    {
-      "id": "932277dfe63f",
-      "title": "IGP Directs Force CID To Probe Rivers Political Violence, Warns Politicians Ahead Of 2027",
-      "summary": "The investigation will cover alleged attacks, obstruction of campaign activities, intimidation of supporters, reported casualties, and any role played by security personnel and local vigilante groups.",
-      "bullets": [
-        "The investigation will cover alleged attacks, obstruction of campaign activities, intimidation of supporters, reported casualties, and any role played by security personnel and local vigilante groups.",
-        "Verified report tracked directly from official coverage on IGP Directs Force CID To Probe Rivers Political Violenc."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/igp-directs-force-cid-to-probe-rivers-political-violence-warns-politicians-ahead-of-2027/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/932277dfe63f.jpg"
-    },
-    {
-      "id": "4868bced87d8",
-      "title": "NNPC, Indorama Sign $1.65bn Deal For Methanol Plant In Rivers",
-      "summary": "Under the proposed arrangement, NNPC will coordinate the sourcing of gas for the plant in collaboration with the Gas Aggregation Company Nigeria Limited (GACN).",
-      "bullets": [
-        "Under the proposed arrangement, NNPC will coordinate the sourcing of gas for the plant in collaboration with the Gas Aggregation Company Nigeria Limited (GACN).",
-        "Verified report tracked directly from official coverage on NNPC, Indorama Sign $1.65bn Deal For Methanol Plant In ."
-      ],
-      "numbers": [
-        "$1.65"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/nnpc-indorama-sign-1-65bn-deal-for-methanol-plant-in-rivers/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/934632-abiodun-urges-compassion-love-modesty-at-christmas.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/4868bced87d8.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/fd7653897f85.jpg"
     },
     {
-      "id": "2c19164ede40",
-      "title": "2027 will bring prosperity for all Nigerians, says Oluremi Tinubu",
-      "summary": "First Lady Oluremi Tinubu says 2027 will bring true prosperity as she flags off the Community Investment Fund for women at an APC rally in Maiduguri. Read More: https://punchng.com/2027-will-bring-prosperity-for-all-nigerians-says-oluremi-tinubu/",
+      "id": "19a7783006b5",
+      "title": "Christmas: Wike deploys security agencies across FCT area councils",
+      "summary": "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
       "bullets": [
-        "First Lady Oluremi Tinubu says 2027 will bring true prosperity as she flags off the Community Investment Fund for women at an APC rally in Maiduguri.",
-        "Read More: https://punchng.com/2027-will-bring-prosperity-for-all-nigerians-says-oluremi-tinubu/"
+        "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
+        "Verified report tracked directly from official coverage on Christmas: Wike deploys security agencies across FCT ar."
       ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/2027-will-bring-prosperity-for-all-nigerians-says-oluremi-tinubu/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/2c19164ede40.jpg"
-    },
-    {
-      "id": "b09e06308239",
-      "title": "Kwankwaso’s son, supporters occupy Kano court over NDC judgment",
-      "summary": "Mustapha Kwankwaso led over 200 supporters to the Kano Federal High Court demanding the NDC judgment copy. The NBA condemned the alleged invasion. Read More: https://punchng.com/kwankwasos-son-supporters-occupy-kano-court-over-ndc-judgment/",
-      "bullets": [
-        "Mustapha Kwankwaso led over 200 supporters to the Kano Federal High Court demanding the NDC judgment copy.",
-        "The NBA condemned the alleged invasion."
-      ],
-      "numbers": [
-        "200"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/kwankwasos-son-supporters-occupy-kano-court-over-ndc-judgment/?utm_source=rss.punchng.com&utm_medium=web",
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/b09e06308239.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/19a7783006b5.jpg"
     },
     {
-      "id": "d64684ed4241",
-      "title": "Macron urges Iranian president to stop ‘hostile actions’ against France",
-      "summary": "Macron tells Iranian president Pezeshkian to stop hostile actions against France after cyberattack claims. Tehran calls the allegations baseless. Read More: https://punchng.com/macron-urges-iranian-president-to-stop-hostile-actions-against-france/",
+      "id": "aec004e6baa0",
+      "title": "2027: Senate leader asks politicians to shun sponsorship of violence",
+      "summary": "Mr Bamidele urged Nigerians, regardless of political affiliation, to uphold democratic principles and promote peace throughout the electoral period.",
       "bullets": [
-        "Macron tells Iranian president Pezeshkian to stop hostile actions against France after cyberattack claims.",
-        "Tehran calls the allegations baseless."
+        "Mr Bamidele urged Nigerians, regardless of political affiliation, to uphold democratic principles and promote peace throughout the electoral period.",
+        "Verified report tracked directly from official coverage on 2027: Senate leader asks politicians to shun sponsorshi."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934625-2027-senate-leader-asks-politicians-to-shun-sponsorship-of-violence.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/aec004e6baa0.jpg"
+    },
+    {
+      "id": "516fad20f86c",
+      "title": "ADC insists Atiku’s nomination stands despite court ruling on party leadership",
+      "summary": "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership.",
+      "bullets": [
+        "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership.",
+        "Verified report tracked directly from official coverage on ADC insists Atiku’s nomination stands despite court rul."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/macron-urges-iranian-president-to-stop-hostile-actions-against-france/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934623-adc-insists-atikus-nomination-stands-despite-court-ruling-on-party-leadership.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/d64684ed4241.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/516fad20f86c.jpg"
     },
     {
-      "id": "b4dfb570f877",
-      "title": "NSCDC arrests fake officer for extortion in Abuja",
-      "summary": "NSCDC FCT Command arrests a 29-year-old man for allegedly impersonating its personnel to extort motorists along the Bwari area of Abuja. Read More: https://punchng.com/nscdc-arrests-fake-officer-for-extortion-in-abuja/",
+      "id": "efcf65a3aca4",
+      "title": "Ex-VON DG cautions ADC over Bloomberg’s projection on 2027 presidential election",
+      "summary": "Mr Okechukwu asked the ADC-PCC to temper its enthusiasm over Bloomberg's projection and recognise that winning public confidence requires more than favourable international forecasts.",
       "bullets": [
-        "NSCDC FCT Command arrests a 29-year-old man for allegedly impersonating its personnel to extort motorists along the Bwari area of Abuja.",
-        "Read More: https://punchng.com/nscdc-arrests-fake-officer-for-extortion-in-abuja/"
+        "Mr Okechukwu asked the ADC-PCC to temper its enthusiasm over Bloomberg's projection and recognise that winning public confidence requires more than favourable international forecasts.",
+        "Verified report tracked directly from official coverage on Ex-VON DG cautions ADC over Bloomberg’s projection on 2."
       ],
       "numbers": [
-        "29"
+        "2027"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/nscdc-arrests-fake-officer-for-extortion-in-abuja/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/934616-ex-von-dg-cautions-adc-over-bloombergs-projection-on-2027-presidential-election.html",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/b4dfb570f877.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/efcf65a3aca4.jpg"
     },
     {
-      "id": "8fe6c5b8fd75",
-      "title": "​‌‍​‌‍⁠⁠⁠Yuletide: LASTMA warns event organisers against traffic obstruction",
-      "summary": "LASTMA warns event organisers against traffic obstruction this yuletide season, saying over 2,400 personnel are deployed across Lagos to enforce the rules. Read More: https://punchng.com/%e2%81%a0%e2%81%a0%e2%81%a0yuletide-lastma-warns-event-organisers-against-traffic-obstruction/",
+      "id": "f3234af280db",
+      "title": "Airbus revenue rises 7% to €50.6bn",
+      "summary": "Airbus revenue rose seven per cent to €50.6bn in the first nine months of 2026, as aircraft deliveries and gross orders surged 92.5 per cent to 1,174. Read More: https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/",
       "bullets": [
-        "LASTMA warns event organisers against traffic obstruction this yuletide season, saying over 2,400 personnel are deployed across Lagos to enforce the rules.",
-        "Read More: https://punchng.com/%e2%81%a0%e2%81%a0%e2%81%a0yuletide-lastma-warns-event-organisers-against-traffic-obstruction/"
+        "Airbus revenue rose seven per cent to €50.6bn in the first nine months of 2026, as aircraft deliveries and gross orders surged 92.5 per cent to 1,174.",
+        "Read More: https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/"
       ],
       "numbers": [
-        "2,400",
-        "2%",
-        "81%",
-        "0%"
+        "7%",
+        "€50.6",
+        "2026",
+        "92.5"
       ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/%e2%81%a0%e2%81%a0%e2%81%a0yuletide-lastma-warns-event-organisers-against-traffic-obstruction/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-24T20:55:47.190983+00:00",
-      "image": "images/8fe6c5b8fd75.jpg"
+      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "image": "images/f3234af280db.jpg"
     }
   ]
 }
