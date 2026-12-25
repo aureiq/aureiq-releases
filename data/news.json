@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-25T00:58:02.166260+00:00",
+  "updated_at": "2026-12-25T07:21:36.575097+00:00",
   "count": 40,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +109,32 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "5eb2170b5fe6",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "25",
+        "106",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/5eb2170b5fe6.jpg"
     },
     {
       "id": "2833d4a5f0c9",
@@ -128,7 +152,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -151,7 +175,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -175,7 +199,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -196,51 +220,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
-      "id": "f95dd3b7618d",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
+      "id": "3ea2d4a95e46",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "bullets": [
-        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
-        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]"
+        "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+        "Verified report tracked directly from official coverage on Pope prays for 'peace of Christmas' as Ukraine and Russ."
       ],
       "numbers": [
-        "2012",
-        "5,112",
-        "24",
-        "39"
+        "48"
       ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/f95dd3b7618d.jpg"
-    },
-    {
-      "id": "09ea92d1f30d",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "bullets": [
-        "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-        "Verified report tracked directly from official coverage on Zelensky and Putin say truce largely holding as Ukraine."
-      ],
-      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/09ea92d1f30d.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/3ea2d4a95e46.jpg"
     },
     {
       "id": "63ca1921d543",
@@ -258,16 +260,16 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/63ca1921d543.jpg"
     },
     {
-      "id": "12075a2f0a35",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "id": "3779c10e737e",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "bullets": [
         "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-        "Verified report tracked directly from official coverage on Christmas Eve storm bring flight chaos and flood warnin."
+        "Verified report tracked directly from official coverage on Christmas Eve storms bring flight chaos and flood warni."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -277,8 +279,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/12075a2f0a35.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/3779c10e737e.jpg"
     },
     {
       "id": "52a5acc13d20",
@@ -298,7 +300,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/52a5acc13d20.jpg"
     },
     {
@@ -317,8 +319,50 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/cb5b5f931927.jpg"
+    },
+    {
+      "id": "c4188e4e8b81",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "bullets": [
+        "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+        "Verified report tracked directly from official coverage on The Nairobi roundabout home to 50 churches."
+      ],
+      "numbers": [
+        "50"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/c4188e4e8b81.jpg"
+    },
+    {
+      "id": "e6bcf5089a14",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "bullets": [
+        "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "Verified report tracked directly from official coverage on DR Congo floods kill at least 115 in Kinshasa."
+      ],
+      "numbers": [
+        "115"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/e6bcf5089a14.jpg"
     },
     {
       "id": "4583b8471f49",
@@ -338,7 +382,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
@@ -357,7 +401,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/141acf653239.jpg"
     },
     {
@@ -376,152 +420,109 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/fcf2f521d02c.jpg"
     },
     {
-      "id": "ad272d4c92eb",
-      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-      "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
+      "id": "dd36940c3102",
+      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
       "bullets": [
-        "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
-        "Verified report tracked directly from official coverage on Nigeria blacklists suspected financiers of terror group."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/ad272d4c92eb.jpg"
-    },
-    {
-      "id": "0f39234849fb",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "bullets": [
-        "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-        "Verified report tracked directly from official coverage on Kenya declares itself free of Ebola after 42 days with ."
-      ],
-      "numbers": [
-        "42"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/0f39234849fb.jpg"
-    },
-    {
-      "id": "c5e49e8ecafe",
-      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-      "bullets": [
-        "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-        "Verified report tracked directly from official coverage on Trump says Rubio talks to Cuba ‘a lot’, calls island a ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/c5e49e8ecafe.jpg"
-    },
-    {
-      "id": "2762ba0f1797",
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-      "bullets": [
-        "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-        "Verified report tracked directly from official coverage on Iran war live: US says Iran ‘lying’ about tankers hitti."
-      ],
-      "numbers": [
-        "14"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/2762ba0f1797.jpg"
-    },
-    {
-      "id": "f968f9f4c9e0",
-      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "summary": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
-      "bullets": [
-        "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
-        "Verified report tracked directly from official coverage on In call with Macron, Iranian president rejects cyberatt."
+        "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
+        "Verified report tracked directly from official coverage on Richarlison leaves Tottenham to join Trabzonspor, links."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/dd36940c3102.jpg"
+    },
+    {
+      "id": "115b397d51e1",
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+      "bullets": [
+        "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+        "Verified report tracked directly from official coverage on Peru landslide death toll climbs to 64 as rescue operat."
+      ],
+      "numbers": [
+        "64"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/f968f9f4c9e0.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/115b397d51e1.jpg"
     },
     {
-      "id": "53f7c411b8c4",
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "summary": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "id": "423e0319881f",
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
       "bullets": [
-        "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-        "Verified report tracked directly from official coverage on Libya’s eastern commander hands military command to son."
+        "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+        "Verified report tracked directly from official coverage on Did Iran use smuggled Nvidia chips on its drones to tar."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/423e0319881f.jpg"
+    },
+    {
+      "id": "b7b9f0550155",
+      "title": "Iraq’s prime minister says army to be deployed across country",
+      "summary": "Ali al-Zaidi&#039;s government is working to bring armed groups under state control and combat corruption.",
+      "bullets": [
+        "Ali al-Zaidi&#039;s government is working to bring armed groups under state control and combat corruption.",
+        "Verified report tracked directly from official coverage on Iraq’s prime minister says army to be deployed across c."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/53f7c411b8c4.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/b7b9f0550155.jpg"
     },
     {
-      "id": "eb1bbb19200f",
-      "title": "What’s behind the $1 trillion US holiday shopping spree?",
-      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "id": "b5f373b485e5",
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
       "bullets": [
-        "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-        "Verified report tracked directly from official coverage on What’s behind the $1 trillion US holiday shopping spree."
+        "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+        "Verified report tracked directly from official coverage on Cummins, Hazelwood return for Australia’s Boxing Day Te."
       ],
-      "numbers": [
-        "$1 trillion",
-        "5 percent"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
       "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/eb1bbb19200f.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/b5f373b485e5.jpg"
     },
     {
       "id": "9900ddcff07c",
@@ -539,7 +540,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/9900ddcff07c.jpg"
     },
     {
@@ -558,7 +559,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/4f674541838b.jpg"
     },
     {
@@ -579,7 +580,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/cea9b14de4f1.jpg"
     },
     {
@@ -600,7 +601,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/896247919a46.jpg"
     },
     {
@@ -622,131 +623,129 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
       "image": "images/095397abcadd.jpg"
     },
     {
-      "id": "fd7653897f85",
-      "title": "Abiodun urges compassion, love, modesty at Christmas",
-      "summary": "The governor called for renewed commitment to national unity, integration and rejuvenation",
+      "id": "e18debd75d4f",
+      "title": "Rano Air will open Jigawa to new economic opportunities, says Namadi",
+      "summary": "The governor said improved air connectivity was key to unlocking Jigawa’s economic potential",
       "bullets": [
-        "The governor called for renewed commitment to national unity, integration and rejuvenation",
-        "Verified report tracked directly from official coverage on Abiodun urges compassion, love, modesty at Christmas."
+        "The governor said improved air connectivity was key to unlocking Jigawa’s economic potential",
+        "Verified report tracked directly from official coverage on Rano Air will open Jigawa to new economic opportunities."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934632-abiodun-urges-compassion-love-modesty-at-christmas.html",
+      "source_url": "https://www.premiumtimesng.com/promoted/934661-rano-air-will-open-jigawa-to-new-economic-opportunities-says-namadi.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/fd7653897f85.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/e18debd75d4f.jpg"
     },
     {
-      "id": "19a7783006b5",
-      "title": "Christmas: Wike deploys security agencies across FCT area councils",
-      "summary": "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
+      "id": "c4416a14dde1",
+      "title": "From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth",
+      "summary": "Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans.",
       "bullets": [
-        "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
-        "Verified report tracked directly from official coverage on Christmas: Wike deploys security agencies across FCT ar."
+        "Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans.",
+        "Verified report tracked directly from official coverage on From Two Customers to Nationwide Reach: Trustlub marks ."
+      ],
+      "numbers": [
+        "10",
+        "330"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/934650-from-two-customers-to-nationwide-reach-trustlub-marks-10-years-of-growth.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/c4416a14dde1.jpg"
+    },
+    {
+      "id": "399e6992960a",
+      "title": "As the judiciary votes out the people, By Jibrin Ibrahim",
+      "summary": "The ‘judicial’ elimination of most opposition candidates just before the general election will be read as partisan judicial rascality, whatever the legal merits of the cases. It tells the people that judicial might is backing executive might to deny them the right to decide electoral outcomes with their votes. Both branches of government should reflect [&#8230;]",
+      "bullets": [
+        "The ‘judicial’ elimination of most opposition candidates just before the general election will be read as partisan judicial rascality, whatever the legal merits of the cases.",
+        "It tells the people that judicial might is backing executive might to deny them the right to decide electoral outcomes with their votes."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/934648-as-the-judiciary-votes-out-the-people-by-jibrin-ibrahim.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/399e6992960a.jpg"
+    },
+    {
+      "id": "f4feceffba12",
+      "title": "Plateau Violence: Displaced families celebrate Christmas away from home",
+      "summary": "In communities across Barkin Ladi Local Government Area, particularly Gashish and Ropp districts, recent attacks have left families mourning loved ones, homes destroyed and survivors struggling to find shelter.",
+      "bullets": [
+        "In communities across Barkin Ladi Local Government Area, particularly Gashish and Ropp districts, recent attacks have left families mourning loved ones, homes destroyed and survivors struggling to find shelter.",
+        "Verified report tracked directly from official coverage on Plateau Violence: Displaced families celebrate Christma."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html",
+      "source_url": "https://www.premiumtimesng.com/regional/north-central/934558-plateau-violence-displaced-families-celebrate-christmas-away-from-home.html",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/19a7783006b5.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/f4feceffba12.jpg"
     },
     {
-      "id": "aec004e6baa0",
-      "title": "2027: Senate leader asks politicians to shun sponsorship of violence",
-      "summary": "Mr Bamidele urged Nigerians, regardless of political affiliation, to uphold democratic principles and promote peace throughout the electoral period.",
+      "id": "459a998947e5",
+      "title": "Kebbi: A government of big budgets and poor delivery, By Bashir Jelani",
+      "summary": "In the end, governance is not measured by the size of a budget. It is measured by the quality of life of the people and the tangible outcomes of public expenditure. Kebbi State cannot afford another season of grand promises without corresponding results. Its people deserve accountability, not excuses; development, not propaganda; and leadership that [&#8230;]",
       "bullets": [
-        "Mr Bamidele urged Nigerians, regardless of political affiliation, to uphold democratic principles and promote peace throughout the electoral period.",
-        "Verified report tracked directly from official coverage on 2027: Senate leader asks politicians to shun sponsorshi."
+        "In the end, governance is not measured by the size of a budget.",
+        "It is measured by the quality of life of the people and the tangible outcomes of public expenditure."
       ],
       "numbers": [
-        "2027"
+        "8230"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/934625-2027-senate-leader-asks-politicians-to-shun-sponsorship-of-violence.html",
+      "source_url": "https://www.premiumtimesng.com/opinion/934642-kebbi-a-government-of-big-budgets-and-poor-delivery-by-bashir-jelani.html",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/aec004e6baa0.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/459a998947e5.jpg"
     },
     {
-      "id": "516fad20f86c",
-      "title": "ADC insists Atiku’s nomination stands despite court ruling on party leadership",
-      "summary": "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership.",
+      "id": "45d9c376ca74",
+      "title": "Again, Salah shares family Christmas photo in matching pyjamas",
+      "summary": "Mohamed Salah continues his annual tradition, posting a Christmas photo with his wife and daughters in matching pyjamas, as the debate among followers resu Read More: https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/",
       "bullets": [
-        "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership.",
-        "Verified report tracked directly from official coverage on ADC insists Atiku’s nomination stands despite court rul."
+        "Mohamed Salah continues his annual tradition, posting a Christmas photo with his wife and daughters in matching pyjamas, as the debate among followers resu Read More: https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/",
+        "Verified report tracked directly from official coverage on Again, Salah shares family Christmas photo in matching ."
       ],
       "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934623-adc-insists-atikus-nomination-stands-despite-court-ruling-on-party-leadership.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/516fad20f86c.jpg"
-    },
-    {
-      "id": "efcf65a3aca4",
-      "title": "Ex-VON DG cautions ADC over Bloomberg’s projection on 2027 presidential election",
-      "summary": "Mr Okechukwu asked the ADC-PCC to temper its enthusiasm over Bloomberg's projection and recognise that winning public confidence requires more than favourable international forecasts.",
-      "bullets": [
-        "Mr Okechukwu asked the ADC-PCC to temper its enthusiasm over Bloomberg's projection and recognise that winning public confidence requires more than favourable international forecasts.",
-        "Verified report tracked directly from official coverage on Ex-VON DG cautions ADC over Bloomberg’s projection on 2."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/934616-ex-von-dg-cautions-adc-over-bloombergs-projection-on-2027-presidential-election.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/efcf65a3aca4.jpg"
-    },
-    {
-      "id": "f3234af280db",
-      "title": "Airbus revenue rises 7% to €50.6bn",
-      "summary": "Airbus revenue rose seven per cent to €50.6bn in the first nine months of 2026, as aircraft deliveries and gross orders surged 92.5 per cent to 1,174. Read More: https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/",
-      "bullets": [
-        "Airbus revenue rose seven per cent to €50.6bn in the first nine months of 2026, as aircraft deliveries and gross orders surged 92.5 per cent to 1,174.",
-        "Read More: https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/"
-      ],
-      "numbers": [
-        "7%",
-        "€50.6",
-        "2026",
-        "92.5"
-      ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/airbus-revenue-rises-7-to-e50-6bn/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Sports",
+      "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T00:58:02.166260+00:00",
-      "image": "images/f3234af280db.jpg"
+      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "image": "images/45d9c376ca74.jpg"
     }
   ]
 }
