@@ -1,8 +1,27 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-25T15:18:42.165109+00:00",
+  "updated_at": "2026-12-25T20:58:42.355708+00:00",
   "count": 45,
   "stories": [
+    {
+      "id": "0d1e71272f59",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+      "bullets": [
+        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/0d1e71272f59.jpg"
+    },
     {
       "id": "7f38968892a4",
       "title": "Yemen: Women forced into roadside births amid funding cuts",
@@ -19,7 +38,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/7f38968892a4.jpg"
     },
     {
@@ -38,7 +57,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/ca1f4de30e4f.jpg"
     },
     {
@@ -57,7 +76,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/43be38d1ce8e.jpg"
     },
     {
@@ -76,30 +95,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/3875ed116181.jpg"
-    },
-    {
-      "id": "b3388f8712bd",
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-      "bullets": [
-        "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-        "Verified report tracked directly from official coverage on War-torn Sudan launches polio vaccine drive in 12 state."
-      ],
-      "numbers": [
-        "12",
-        "6.6 million"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/b3388f8712bd.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -119,7 +116,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -142,7 +139,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -165,7 +162,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -186,7 +183,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -207,7 +204,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -231,7 +228,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -250,7 +247,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -273,7 +270,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -297,7 +294,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -318,15 +315,15 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
       "id": "320311b6e46b",
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "bullets": [
-        "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+        "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
         "Verified report tracked directly from official coverage on Russia and Ukraine Christmas truce holds but Kremlin re."
       ],
       "numbers": [],
@@ -337,7 +334,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/320311b6e46b.jpg"
     },
     {
@@ -356,7 +353,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/63ca1921d543.jpg"
     },
     {
@@ -375,49 +372,50 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/a0b0551780cb.jpg"
     },
     {
       "id": "56c407c4157d",
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "bullets": [
-        "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+        "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
         "Verified report tracked directly from official coverage on US storms leave over 200,000 without power and travel d."
       ],
       "numbers": [
         "200,000",
-        "239,000"
+        "1,800",
+        "360"
       ],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/56c407c4157d.jpg"
     },
     {
-      "id": "cb5b5f931927",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "id": "497b624a7593",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "bullets": [
-        "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-        "Verified report tracked directly from official coverage on Demand for cash jumps in Canada after cyber-attack warn."
+        "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+        "Verified report tracked directly from official coverage on Pope Leo prays for children in Ukraine, Gaza and Sudan ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/cb5b5f931927.jpg"
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/497b624a7593.jpg"
     },
     {
       "id": "c4188e4e8b81",
@@ -437,8 +435,29 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/c4188e4e8b81.jpg"
+    },
+    {
+      "id": "3e5aaa3bdd8e",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "bullets": [
+        "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "Verified report tracked directly from official coverage on South African influencer Sbahle Mpisane, 33, found dead."
+      ],
+      "numbers": [
+        "33"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/3e5aaa3bdd8e.jpg"
     },
     {
       "id": "e6bcf5089a14",
@@ -458,7 +477,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/e6bcf5089a14.jpg"
     },
     {
@@ -479,7 +498,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
@@ -498,252 +517,228 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
       "image": "images/141acf653239.jpg"
     },
     {
-      "id": "fcf2f521d02c",
-      "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
-      "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+      "id": "3a53eea1a1be",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
       "bullets": [
-        "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
-        "Verified report tracked directly from official coverage on 'The Beyoncé of Somalia' - Ali on world titles and bein."
+        "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+        "Verified report tracked directly from official coverage on Ukrainians fear renewed attacks as Christmas ceasefire ."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/3a53eea1a1be.jpg"
+    },
+    {
+      "id": "55b19c0fc2ca",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "bullets": [
+        "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+        "Verified report tracked directly from official coverage on As Trump again threatens Iran, what are the war’s prosp."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/55b19c0fc2ca.jpg"
+    },
+    {
+      "id": "411e23dc2c95",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "bullets": [
+        "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+        "Verified report tracked directly from official coverage on Pakistan shuts Al Jazeera bureau in Islamabad."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/411e23dc2c95.jpg"
+    },
+    {
+      "id": "4275aff87efc",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "summary": "Israeli strikes leave widespread destruction across Gaza",
+      "bullets": [
+        "Israeli strikes leave widespread destruction across Gaza",
+        "Verified report tracked directly from official coverage on Israeli strikes leave widespread destruction across Gaz."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/4275aff87efc.jpg"
+    },
+    {
+      "id": "e1caacbfb669",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "bullets": [
+        "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+        "Verified report tracked directly from official coverage on Trump says ‘MERRY CHRISTMAS’ while railing against crim."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/e1caacbfb669.jpg"
+    },
+    {
+      "id": "2ca00dca6a8c",
+      "title": "Police Rescue 21 Kidnapped Children, Neutralise Several Bandits In Zamfara",
+      "summary": "The operation also led to the recovery of one Rocket-Propelled Grenade (RPG) and three motorcycles.",
+      "bullets": [
+        "The operation also led to the recovery of one Rocket-Propelled Grenade (RPG) and three motorcycles.",
+        "Verified report tracked directly from official coverage on Police Rescue 21 Kidnapped Children, Neutralise Several."
+      ],
+      "numbers": [
+        "21"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/police-rescue-21-kidnapped-children-neutralise-several-bandits-in-zamfara/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/2ca00dca6a8c.jpg"
+    },
+    {
+      "id": "bcce9e5848b9",
+      "title": "God Forbid We See Terrible Uproar By Poor People In Nigeria — Tunde Bakare",
+      "summary": "Tunde Bakare's warning comes as political activities gather momentum ahead of the 2027 general elections, with economic hardship, insecurity as major concerns.",
+      "bullets": [
+        "Tunde Bakare's warning comes as political activities gather momentum ahead of the 2027 general elections, with economic hardship, insecurity as major concerns.",
+        "Verified report tracked directly from official coverage on God Forbid We See Terrible Uproar By Poor People In Nig."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/god-forbid-we-see-terrible-uproar-by-poor-people-in-nigeria-tunde-bakare/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/bcce9e5848b9.jpg"
+    },
+    {
+      "id": "2793bcf0d399",
+      "title": "South African 200m Record Holder Munyai Dies At 28",
+      "summary": "Athletics South Africa said the athlete died on Christmas Eve, citing a statement from his family.",
+      "bullets": [
+        "Athletics South Africa said the athlete died on Christmas Eve, citing a statement from his family.",
+        "Verified report tracked directly from official coverage on South African 200m Record Holder Munyai Dies At 28."
+      ],
+      "numbers": [
+        "200",
+        "28"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/south-african-200m-record-holder-munyai-dies-at-28/",
+      "region": "Africa",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/2793bcf0d399.jpg"
+    },
+    {
+      "id": "7ba10e816fca",
+      "title": "Christmas: Shettima Reassures Nigerians Of FG’s Commitment To Security",
+      "summary": "Vice President Kashim Shettima also urged citizens to strengthen bonds of brotherhood, extend kindness to vulnerable people.",
+      "bullets": [
+        "Vice President Kashim Shettima also urged citizens to strengthen bonds of brotherhood, extend kindness to vulnerable people.",
+        "Verified report tracked directly from official coverage on Christmas: Shettima Reassures Nigerians Of FG’s Commitm."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/christmas-shettima-reassures-nigerians-of-fgs-commitment-to-security/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/7ba10e816fca.jpg"
+    },
+    {
+      "id": "1440795e3542",
+      "title": "Tinubu Condoles With Cross River Over Christmas Palliative Distribution Stampede",
+      "summary": "The President assured the government and people of Cross River State of his solidarity and support during this difficult period.",
+      "bullets": [
+        "The President assured the government and people of Cross River State of his solidarity and support during this difficult period.",
+        "Verified report tracked directly from official coverage on Tinubu Condoles With Cross River Over Christmas Palliat."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/tinubu-condoles-with-cross-river-over-christmas-palliative-distribution-stampede/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/1440795e3542.jpg"
+    },
+    {
+      "id": "e7799e488133",
+      "title": "CitySports distributes 1,000 boots, seeks more support for grassroots football",
+      "summary": "Organisers said the initiative was driven by the need to make sports participation accessible to children regardless of their financial circumstances",
+      "bullets": [
+        "Organisers said the initiative was driven by the need to make sports participation accessible to children regardless of their financial circumstances",
+        "Verified report tracked directly from official coverage on CitySports distributes 1,000 boots, seeks more support ."
+      ],
+      "numbers": [
+        "1,000"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/sports/football/934850-citysports-distributes-1000-boots-seeks-more-support-for-grassroots-football.html",
+      "region": "Nigeria",
       "category": "Sports",
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/fcf2f521d02c.jpg"
-    },
-    {
-      "id": "bf58ab951184",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "summary": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
-      "bullets": [
-        "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
-        "Verified report tracked directly from official coverage on Pope Leo laments suffering in Gaza, Sudan, Ukraine in C."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/bf58ab951184.jpg"
-    },
-    {
-      "id": "dfde050f0e8c",
-      "title": "China launches remote-sensing satellites",
-      "summary": "China launches remote-sensing satellites",
-      "bullets": [
-        "China launches remote-sensing satellites",
-        "Verified report tracked directly from official coverage on China launches remote-sensing satellites."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/dfde050f0e8c.jpg"
-    },
-    {
-      "id": "2c334643ca19",
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-      "bullets": [
-        "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-        "Verified report tracked directly from official coverage on Where is Santa: How a wrong phone call started a Christ."
-      ],
-      "numbers": [
-        "1955"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/2c334643ca19.jpg"
-    },
-    {
-      "id": "3996a7e796b2",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-      "bullets": [
-        "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-        "Verified report tracked directly from official coverage on Russia says ceasefire holding as both sides report thou."
-      ],
-      "numbers": [
-        "4,000",
-        "24",
-        "3,000"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/3996a7e796b2.jpg"
-    },
-    {
-      "id": "0eb751815067",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-      "bullets": [
-        "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-        "Verified report tracked directly from official coverage on Christmas travel disrupted as storms, floods hit US: Wh."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/0eb751815067.jpg"
-    },
-    {
-      "id": "4a14f1e52847",
-      "title": "Obi Visits Yelewata For Christmas, Donates ₦13m",
-      "summary": "Peter Obi also encouraged the families of the affected children in the community to reach out to him whenever they needed assistance.",
-      "bullets": [
-        "Peter Obi also encouraged the families of the affected children in the community to reach out to him whenever they needed assistance.",
-        "Verified report tracked directly from official coverage on Obi Visits Yelewata For Christmas, Donates ₦13m."
-      ],
-      "numbers": [
-        "₦13"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/obi-visits-yelewata-for-christmas-donates-%e2%82%a613m/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/4a14f1e52847.jpg"
-    },
-    {
-      "id": "f2e2cf3d8c93",
-      "title": "City Boy Movement Denies Involvement In Deadly Stampede In Cross River",
-      "summary": "The police said the stampede occurred during the distribution of Christmas relief materials at the City Boy Movement Secretariat along Marian Road, Calabar.",
-      "bullets": [
-        "The police said the stampede occurred during the distribution of Christmas relief materials at the City Boy Movement Secretariat along Marian Road, Calabar.",
-        "Verified report tracked directly from official coverage on City Boy Movement Denies Involvement In Deadly Stampede."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/city-boy-movement-denies-involvement-in-deadly-stampede-in-cross-river/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/f2e2cf3d8c93.jpg"
-    },
-    {
-      "id": "7f6030248862",
-      "title": "19 Killed, Several Injured As Cross River Suffers Christmas Day Stampede",
-      "summary": "The police disclosed that the victims comprised 15 females, three adult males and one minor.",
-      "bullets": [
-        "The police disclosed that the victims comprised 15 females, three adult males and one minor.",
-        "Verified report tracked directly from official coverage on 19 Killed, Several Injured As Cross River Suffers Chris."
-      ],
-      "numbers": [
-        "19",
-        "15"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/19-killed-several-injured-as-cross-river-suffers-christmas-day-stampede/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/7f6030248862.jpg"
-    },
-    {
-      "id": "51649dc874f3",
-      "title": "Barkin Ladi: I Wish All IDPs Could Celebrate Christmas Back Home — Gov Mutfwang",
-      "summary": "The governor's assurance comes amid renewed attacks in Gashish District of Barkin Ladi and other communities in Plateau State.",
-      "bullets": [
-        "The governor's assurance comes amid renewed attacks in Gashish District of Barkin Ladi and other communities in Plateau State.",
-        "Verified report tracked directly from official coverage on Barkin Ladi: I Wish All IDPs Could Celebrate Christmas ."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/barkin-ladi-i-wish-all-idps-could-celebrate-christmas-back-home-gov-mutfwang/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/51649dc874f3.jpg"
-    },
-    {
-      "id": "79859963446c",
-      "title": "UK’s Queen Camilla To Miss Christmas Service Over Flu",
-      "summary": "\"The Queen is greatly disappointed to be missing out on the traditional church service,\" the palace said.",
-      "bullets": [
-        "\"The Queen is greatly disappointed to be missing out on the traditional church service,\" the palace said.",
-        "Verified report tracked directly from official coverage on UK’s Queen Camilla To Miss Christmas Service Over Flu."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/uks-queen-camilla-to-miss-christmas-service-over-flu/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/79859963446c.jpg"
-    },
-    {
-      "id": "7e2d67ddd6c5",
-      "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
-      "summary": "It said troops operating in Mariga encountered terrorists during a fighting patrol covering Gulbin Doka, Ragada, Kumbashi and Kadago villages on 23 December.",
-      "bullets": [
-        "It said troops operating in Mariga encountered terrorists during a fighting patrol covering Gulbin Doka, Ragada, Kumbashi and Kadago villages on 23 December.",
-        "Verified report tracked directly from official coverage on Troops kill four terrorists, rescue 25 kidnapped victim."
-      ],
-      "numbers": [
-        "25",
-        "23"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T15:18:42.165109+00:00",
-      "image": "images/7e2d67ddd6c5.jpg"
+      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "image": "images/e7799e488133.jpg"
     }
   ]
 }
