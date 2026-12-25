@@ -1,8 +1,106 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-25T07:21:36.575097+00:00",
-  "count": 40,
+  "updated_at": "2026-12-25T15:18:42.165109+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "7f38968892a4",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+      "bullets": [
+        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/7f38968892a4.jpg"
+    },
+    {
+      "id": "ca1f4de30e4f",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "bullets": [
+        "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+        "Verified report tracked directly from official coverage on UN rights chief ‘appalled’ by US plan to deport Somali ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "region": "West Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/ca1f4de30e4f.jpg"
+    },
+    {
+      "id": "43be38d1ce8e",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+      "bullets": [
+        "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
+        "Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/43be38d1ce8e.jpg"
+    },
+    {
+      "id": "3875ed116181",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "bullets": [
+        "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+        "Verified report tracked directly from official coverage on WHO supports national emergency medical teams in confli."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/3875ed116181.jpg"
+    },
+    {
+      "id": "b3388f8712bd",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+      "bullets": [
+        "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+        "Verified report tracked directly from official coverage on War-torn Sudan launches polio vaccine drive in 12 state."
+      ],
+      "numbers": [
+        "12",
+        "6.6 million"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/b3388f8712bd.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +119,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +142,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +165,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +186,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +207,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -133,7 +231,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -152,7 +250,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -175,7 +273,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -199,7 +297,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -220,29 +318,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
-      "id": "3ea2d4a95e46",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "id": "320311b6e46b",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "bullets": [
-        "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-        "Verified report tracked directly from official coverage on Pope prays for 'peace of Christmas' as Ukraine and Russ."
+        "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+        "Verified report tracked directly from official coverage on Russia and Ukraine Christmas truce holds but Kremlin re."
       ],
-      "numbers": [
-        "48"
-      ],
+      "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/3ea2d4a95e46.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/320311b6e46b.jpg"
     },
     {
       "id": "63ca1921d543",
@@ -260,48 +356,49 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/63ca1921d543.jpg"
     },
     {
-      "id": "3779c10e737e",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "id": "a0b0551780cb",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "bullets": [
-        "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-        "Verified report tracked directly from official coverage on Christmas Eve storms bring flight chaos and flood warni."
+        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "Verified report tracked directly from official coverage on China warns of global economic chaos over US chip law."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/3779c10e737e.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/a0b0551780cb.jpg"
     },
     {
-      "id": "52a5acc13d20",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "id": "56c407c4157d",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
       "bullets": [
-        "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-        "Verified report tracked directly from official coverage on At least 19 people killed in suicide bombing at Pakista."
+        "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+        "Verified report tracked directly from official coverage on US storms leave over 200,000 without power and travel d."
       ],
       "numbers": [
-        "19"
+        "200,000",
+        "239,000"
       ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/52a5acc13d20.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/56c407c4157d.jpg"
     },
     {
       "id": "cb5b5f931927",
@@ -319,7 +416,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/cb5b5f931927.jpg"
     },
     {
@@ -340,7 +437,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/c4188e4e8b81.jpg"
     },
     {
@@ -361,7 +458,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/e6bcf5089a14.jpg"
     },
     {
@@ -382,7 +479,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
@@ -401,7 +498,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/141acf653239.jpg"
     },
     {
@@ -420,332 +517,233 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
       "image": "images/fcf2f521d02c.jpg"
     },
     {
-      "id": "dd36940c3102",
-      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
+      "id": "bf58ab951184",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "summary": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
       "bullets": [
-        "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
-        "Verified report tracked directly from official coverage on Richarlison leaves Tottenham to join Trabzonspor, links."
+        "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
+        "Verified report tracked directly from official coverage on Pope Leo laments suffering in Gaza, Sudan, Ukraine in C."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/dd36940c3102.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/bf58ab951184.jpg"
     },
     {
-      "id": "115b397d51e1",
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+      "id": "dfde050f0e8c",
+      "title": "China launches remote-sensing satellites",
+      "summary": "China launches remote-sensing satellites",
       "bullets": [
-        "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-        "Verified report tracked directly from official coverage on Peru landslide death toll climbs to 64 as rescue operat."
-      ],
-      "numbers": [
-        "64"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/115b397d51e1.jpg"
-    },
-    {
-      "id": "423e0319881f",
-      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-      "bullets": [
-        "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-        "Verified report tracked directly from official coverage on Did Iran use smuggled Nvidia chips on its drones to tar."
+        "China launches remote-sensing satellites",
+        "Verified report tracked directly from official coverage on China launches remote-sensing satellites."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Science",
+      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/423e0319881f.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/dfde050f0e8c.jpg"
     },
     {
-      "id": "b7b9f0550155",
-      "title": "Iraq’s prime minister says army to be deployed across country",
-      "summary": "Ali al-Zaidi&#039;s government is working to bring armed groups under state control and combat corruption.",
+      "id": "2c334643ca19",
+      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
       "bullets": [
-        "Ali al-Zaidi&#039;s government is working to bring armed groups under state control and combat corruption.",
-        "Verified report tracked directly from official coverage on Iraq’s prime minister says army to be deployed across c."
+        "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+        "Verified report tracked directly from official coverage on Where is Santa: How a wrong phone call started a Christ."
       ],
       "numbers": [
-        "039"
+        "1955"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/b7b9f0550155.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/2c334643ca19.jpg"
     },
     {
-      "id": "b5f373b485e5",
-      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-      "summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+      "id": "3996a7e796b2",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
       "bullets": [
-        "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
-        "Verified report tracked directly from official coverage on Cummins, Hazelwood return for Australia’s Boxing Day Te."
+        "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+        "Verified report tracked directly from official coverage on Russia says ceasefire holding as both sides report thou."
+      ],
+      "numbers": [
+        "4,000",
+        "24",
+        "3,000"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/3996a7e796b2.jpg"
+    },
+    {
+      "id": "0eb751815067",
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+      "bullets": [
+        "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+        "Verified report tracked directly from official coverage on Christmas travel disrupted as storms, floods hit US: Wh."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
       "region": "Global",
-      "category": "Health",
+      "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/b5f373b485e5.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/0eb751815067.jpg"
     },
     {
-      "id": "9900ddcff07c",
-      "title": "Kwankwasiyya Raises Concern Over Delay In Release Of NDC Judgment CTC",
-      "summary": "It warned that delays in releasing the judgment could affect an aggrieved party’s ability to examine the court’s reasoning, obtain legal advice and pursue an appeal.",
+      "id": "4a14f1e52847",
+      "title": "Obi Visits Yelewata For Christmas, Donates ₦13m",
+      "summary": "Peter Obi also encouraged the families of the affected children in the community to reach out to him whenever they needed assistance.",
       "bullets": [
-        "It warned that delays in releasing the judgment could affect an aggrieved party’s ability to examine the court’s reasoning, obtain legal advice and pursue an appeal.",
-        "Verified report tracked directly from official coverage on Kwankwasiyya Raises Concern Over Delay In Release Of ND."
+        "Peter Obi also encouraged the families of the affected children in the community to reach out to him whenever they needed assistance.",
+        "Verified report tracked directly from official coverage on Obi Visits Yelewata For Christmas, Donates ₦13m."
+      ],
+      "numbers": [
+        "₦13"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/obi-visits-yelewata-for-christmas-donates-%e2%82%a613m/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/4a14f1e52847.jpg"
+    },
+    {
+      "id": "f2e2cf3d8c93",
+      "title": "City Boy Movement Denies Involvement In Deadly Stampede In Cross River",
+      "summary": "The police said the stampede occurred during the distribution of Christmas relief materials at the City Boy Movement Secretariat along Marian Road, Calabar.",
+      "bullets": [
+        "The police said the stampede occurred during the distribution of Christmas relief materials at the City Boy Movement Secretariat along Marian Road, Calabar.",
+        "Verified report tracked directly from official coverage on City Boy Movement Denies Involvement In Deadly Stampede."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/kwankwasiyya-raises-concern-over-delay-in-release-of-ndc-judgment-ctc/",
+      "source_url": "https://www.channelstv.com/2026/12/25/city-boy-movement-denies-involvement-in-deadly-stampede-in-cross-river/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/f2e2cf3d8c93.jpg"
+    },
+    {
+      "id": "7f6030248862",
+      "title": "19 Killed, Several Injured As Cross River Suffers Christmas Day Stampede",
+      "summary": "The police disclosed that the victims comprised 15 females, three adult males and one minor.",
+      "bullets": [
+        "The police disclosed that the victims comprised 15 females, three adult males and one minor.",
+        "Verified report tracked directly from official coverage on 19 Killed, Several Injured As Cross River Suffers Chris."
+      ],
+      "numbers": [
+        "19",
+        "15"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/19-killed-several-injured-as-cross-river-suffers-christmas-day-stampede/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/7f6030248862.jpg"
+    },
+    {
+      "id": "51649dc874f3",
+      "title": "Barkin Ladi: I Wish All IDPs Could Celebrate Christmas Back Home — Gov Mutfwang",
+      "summary": "The governor's assurance comes amid renewed attacks in Gashish District of Barkin Ladi and other communities in Plateau State.",
+      "bullets": [
+        "The governor's assurance comes amid renewed attacks in Gashish District of Barkin Ladi and other communities in Plateau State.",
+        "Verified report tracked directly from official coverage on Barkin Ladi: I Wish All IDPs Could Celebrate Christmas ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/barkin-ladi-i-wish-all-idps-could-celebrate-christmas-back-home-gov-mutfwang/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/9900ddcff07c.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/51649dc874f3.jpg"
     },
     {
-      "id": "4f674541838b",
-      "title": "Nigerian Navy Deploys NNS Kada To Sierra Leone For ECOWAS Logistics Mission",
-      "summary": "The mission is expected to strengthen regional security cooperation and demonstrate Nigeria’s strategic sea-lift capability in West Africa.",
+      "id": "79859963446c",
+      "title": "UK’s Queen Camilla To Miss Christmas Service Over Flu",
+      "summary": "\"The Queen is greatly disappointed to be missing out on the traditional church service,\" the palace said.",
       "bullets": [
-        "The mission is expected to strengthen regional security cooperation and demonstrate Nigeria’s strategic sea-lift capability in West Africa.",
-        "Verified report tracked directly from official coverage on Nigerian Navy Deploys NNS Kada To Sierra Leone For ECOW."
+        "\"The Queen is greatly disappointed to be missing out on the traditional church service,\" the palace said.",
+        "Verified report tracked directly from official coverage on UK’s Queen Camilla To Miss Christmas Service Over Flu."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/nigerian-navy-deploys-nns-kada-to-sierra-leone-for-ecowas-logistics-mission/",
+      "source_url": "https://www.channelstv.com/2026/12/25/uks-queen-camilla-to-miss-christmas-service-over-flu/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/4f674541838b.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/79859963446c.jpg"
     },
     {
-      "id": "cea9b14de4f1",
-      "title": "VIDEO: Appeal Court Ruling Means ADC Won’t Participate In 2027 Elections – Bwala",
-      "summary": "Bwala dismissed the ADC’s position that the judgment did not affect the candidacy of former Vice-President Atiku Abubakar in the 2027 presidential election.",
+      "id": "7e2d67ddd6c5",
+      "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
+      "summary": "It said troops operating in Mariga encountered terrorists during a fighting patrol covering Gulbin Doka, Ragada, Kumbashi and Kadago villages on 23 December.",
       "bullets": [
-        "Bwala dismissed the ADC’s position that the judgment did not affect the candidacy of former Vice-President Atiku Abubakar in the 2027 presidential election.",
-        "Verified report tracked directly from official coverage on VIDEO: Appeal Court Ruling Means ADC Won’t Participate ."
+        "It said troops operating in Mariga encountered terrorists during a fighting patrol covering Gulbin Doka, Ragada, Kumbashi and Kadago villages on 23 December.",
+        "Verified report tracked directly from official coverage on Troops kill four terrorists, rescue 25 kidnapped victim."
       ],
       "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/video-appeal-court-ruling-means-adc-wont-participate-in-2027-elections-bwala/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/cea9b14de4f1.jpg"
-    },
-    {
-      "id": "896247919a46",
-      "title": "2027: I Knew Opposition Coalition Wasn’t Going Anywhere – Sowore",
-      "summary": "The AAC presidential candidate said he had always believed the coalition was doomed, alleging that the All Progressives Congress (APC) was in control of some of those involved in the discussions.",
-      "bullets": [
-        "The AAC presidential candidate said he had always believed the coalition was doomed, alleging that the All Progressives Congress (APC) was in control of some of those involved in the discussions.",
-        "Verified report tracked directly from official coverage on 2027: I Knew Opposition Coalition Wasn’t Going Anywhere."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/2027-i-knew-opposition-coalition-wasnt-going-anywhere-sowore/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/896247919a46.jpg"
-    },
-    {
-      "id": "095397abcadd",
-      "title": "Dubai Sports Summit Explores Partnership With Nigeria On Investment, Talent Development",
-      "summary": "This year’s edition will feature more than 20 sports, twice the number covered at the inaugural Summit in December 2025.",
-      "bullets": [
-        "This year’s edition will feature more than 20 sports, twice the number covered at the inaugural Summit in December 2025.",
-        "Verified report tracked directly from official coverage on Dubai Sports Summit Explores Partnership With Nigeria O."
-      ],
-      "numbers": [
-        "20",
-        "2025"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/24/dubai-sports-summit-explores-partnership-with-nigeria-on-investment-talent-development/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/095397abcadd.jpg"
-    },
-    {
-      "id": "e18debd75d4f",
-      "title": "Rano Air will open Jigawa to new economic opportunities, says Namadi",
-      "summary": "The governor said improved air connectivity was key to unlocking Jigawa’s economic potential",
-      "bullets": [
-        "The governor said improved air connectivity was key to unlocking Jigawa’s economic potential",
-        "Verified report tracked directly from official coverage on Rano Air will open Jigawa to new economic opportunities."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934661-rano-air-will-open-jigawa-to-new-economic-opportunities-says-namadi.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/e18debd75d4f.jpg"
-    },
-    {
-      "id": "c4416a14dde1",
-      "title": "From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth",
-      "summary": "Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans.",
-      "bullets": [
-        "Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans.",
-        "Verified report tracked directly from official coverage on From Two Customers to Nationwide Reach: Trustlub marks ."
-      ],
-      "numbers": [
-        "10",
-        "330"
+        "25",
+        "23"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934650-from-two-customers-to-nationwide-reach-trustlub-marks-10-years-of-growth.html",
-      "region": "Nigeria",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
+      "region": "West Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/c4416a14dde1.jpg"
-    },
-    {
-      "id": "399e6992960a",
-      "title": "As the judiciary votes out the people, By Jibrin Ibrahim",
-      "summary": "The ‘judicial’ elimination of most opposition candidates just before the general election will be read as partisan judicial rascality, whatever the legal merits of the cases. It tells the people that judicial might is backing executive might to deny them the right to decide electoral outcomes with their votes. Both branches of government should reflect [&#8230;]",
-      "bullets": [
-        "The ‘judicial’ elimination of most opposition candidates just before the general election will be read as partisan judicial rascality, whatever the legal merits of the cases.",
-        "It tells the people that judicial might is backing executive might to deny them the right to decide electoral outcomes with their votes."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934648-as-the-judiciary-votes-out-the-people-by-jibrin-ibrahim.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/399e6992960a.jpg"
-    },
-    {
-      "id": "f4feceffba12",
-      "title": "Plateau Violence: Displaced families celebrate Christmas away from home",
-      "summary": "In communities across Barkin Ladi Local Government Area, particularly Gashish and Ropp districts, recent attacks have left families mourning loved ones, homes destroyed and survivors struggling to find shelter.",
-      "bullets": [
-        "In communities across Barkin Ladi Local Government Area, particularly Gashish and Ropp districts, recent attacks have left families mourning loved ones, homes destroyed and survivors struggling to find shelter.",
-        "Verified report tracked directly from official coverage on Plateau Violence: Displaced families celebrate Christma."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/934558-plateau-violence-displaced-families-celebrate-christmas-away-from-home.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/f4feceffba12.jpg"
-    },
-    {
-      "id": "459a998947e5",
-      "title": "Kebbi: A government of big budgets and poor delivery, By Bashir Jelani",
-      "summary": "In the end, governance is not measured by the size of a budget. It is measured by the quality of life of the people and the tangible outcomes of public expenditure. Kebbi State cannot afford another season of grand promises without corresponding results. Its people deserve accountability, not excuses; development, not propaganda; and leadership that [&#8230;]",
-      "bullets": [
-        "In the end, governance is not measured by the size of a budget.",
-        "It is measured by the quality of life of the people and the tangible outcomes of public expenditure."
-      ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/934642-kebbi-a-government-of-big-budgets-and-poor-delivery-by-bashir-jelani.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/459a998947e5.jpg"
-    },
-    {
-      "id": "45d9c376ca74",
-      "title": "Again, Salah shares family Christmas photo in matching pyjamas",
-      "summary": "Mohamed Salah continues his annual tradition, posting a Christmas photo with his wife and daughters in matching pyjamas, as the debate among followers resu Read More: https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/",
-      "bullets": [
-        "Mohamed Salah continues his annual tradition, posting a Christmas photo with his wife and daughters in matching pyjamas, as the debate among followers resu Read More: https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/",
-        "Verified report tracked directly from official coverage on Again, Salah shares family Christmas photo in matching ."
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/again-salah-shares-family-christmas-photo-in-matching-pyjamas/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T07:21:36.575097+00:00",
-      "image": "images/45d9c376ca74.jpg"
+      "published_at": "2026-12-25T15:18:42.165109+00:00",
+      "image": "images/7e2d67ddd6c5.jpg"
     }
   ]
 }
