@@ -1,8 +1,103 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-26T00:54:58.649880+00:00",
-  "count": 39,
+  "updated_at": "2026-12-26T06:51:33.995928+00:00",
+  "count": 44,
   "stories": [
+    {
+      "id": "0d1e71272f59",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+      "bullets": [
+        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/0d1e71272f59.jpg"
+    },
+    {
+      "id": "7f38968892a4",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+      "bullets": [
+        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/7f38968892a4.jpg"
+    },
+    {
+      "id": "ca1f4de30e4f",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "bullets": [
+        "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+        "Verified report tracked directly from official coverage on UN rights chief ‘appalled’ by US plan to deport Somali ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "region": "West Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/ca1f4de30e4f.jpg"
+    },
+    {
+      "id": "43be38d1ce8e",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+      "bullets": [
+        "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
+        "Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/43be38d1ce8e.jpg"
+    },
+    {
+      "id": "3875ed116181",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "bullets": [
+        "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+        "Verified report tracked directly from official coverage on WHO supports national emergency medical teams in confli."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/3875ed116181.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +116,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +139,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +162,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +183,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +204,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "d1ea2994b967",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "26",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/d1ea2994b967.jpg"
     },
     {
       "id": "5eb2170b5fe6",
@@ -133,7 +251,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -152,7 +270,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -175,7 +293,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -199,48 +317,29 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
-      "id": "47b71f0cd13f",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]",
+      "id": "da7a6df31541",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "bullets": [
-        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
-        "The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]"
+        "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+        "Verified report tracked directly from official coverage on Russia strikes leave much of Kyiv without water after C."
       ],
       "numbers": [
-        "8230"
+        "11"
       ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/47b71f0cd13f.jpg"
-    },
-    {
-      "id": "18148316900d",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "bullets": [
-        "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-        "Verified report tracked directly from official coverage on Russia launches missile attack on Kyiv after Christmas ."
-      ],
-      "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/18148316900d.jpg"
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/da7a6df31541.jpg"
     },
     {
       "id": "a0b0551780cb",
@@ -258,7 +357,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/a0b0551780cb.jpg"
     },
     {
@@ -278,9 +377,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/bc13042223f7.jpg"
     },
     {
@@ -299,7 +398,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/497b624a7593.jpg"
     },
     {
@@ -320,7 +419,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/3e5aaa3bdd8e.jpg"
     },
     {
@@ -339,7 +438,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/835666c279d2.jpg"
     },
     {
@@ -360,7 +459,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/c4188e4e8b81.jpg"
     },
     {
@@ -381,7 +480,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/e6bcf5089a14.jpg"
     },
     {
@@ -402,110 +501,112 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
-      "id": "e36706507ae2",
-      "title": "King Charles warns of technology’s potential for harm in Christmas message",
-      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "id": "30fa21751720",
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
       "bullets": [
-        "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
-        "Verified report tracked directly from official coverage on King Charles warns of technology’s potential for harm i."
+        "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+        "Verified report tracked directly from official coverage on War and inflation define uncertain future prospects for."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/e36706507ae2.jpg"
-    },
-    {
-      "id": "1fa1525bf16b",
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran&#039;s navy says mines set two tankers ablaze near Hormuz.",
-      "bullets": [
-        "An air attack hits a Houthi-run Yemen fuel port as Iran&#039;s navy says mines set two tankers ablaze near Hormuz.",
-        "Verified report tracked directly from official coverage on Iran war live: Air strike hits vessel at Yemen’s Houthi."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/1fa1525bf16b.jpg"
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/30fa21751720.jpg"
     },
     {
-      "id": "269ffeb097f8",
-      "title": "Pro-unification parties agree to form Northern Cyprus government",
-      "summary": "This is the first time since 2019 that the Turkish enclave&#039;s president and prime minister are aligned on reunification.",
+      "id": "658dd6cc014d",
+      "title": "17 people killed in landslides and floods in Ecuador",
+      "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
       "bullets": [
-        "This is the first time since 2019 that the Turkish enclave&#039;s president and prime minister are aligned on reunification.",
-        "Verified report tracked directly from official coverage on Pro-unification parties agree to form Northern Cyprus g."
+        "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+        "Verified report tracked directly from official coverage on 17 people killed in landslides and floods in Ecuador."
       ],
       "numbers": [
-        "2019",
-        "039"
+        "17"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/269ffeb097f8.jpg"
-    },
-    {
-      "id": "3703d4293f0b",
-      "title": "AI Disaster Deadlines",
-      "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
-      "bullets": [
-        "Four powerful people put a date on an AI disaster, all within two weeks.",
-        "Verified report tracked directly from official coverage on AI Disaster Deadlines."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/3703d4293f0b.jpg"
-    },
-    {
-      "id": "d0aa95a69f8a",
-      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-      "summary": "Sao Paulo, country&#039;s most populous city, is also under heat alert, recording highest temperature in three years.",
-      "bullets": [
-        "Sao Paulo, country&#039;s most populous city, is also under heat alert, recording highest temperature in three years.",
-        "Verified report tracked directly from official coverage on Brazil swelters on Christmas Day as Rio hits its highes."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/d0aa95a69f8a.jpg"
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/658dd6cc014d.jpg"
+    },
+    {
+      "id": "b9b65c4dcb7c",
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
+      "bullets": [
+        "The Lebanese political system could once again be in a period of transition, analysts say.",
+        "Verified report tracked directly from official coverage on Government versus Hezbollah: Can Lebanon’s political sy."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/b9b65c4dcb7c.jpg"
+    },
+    {
+      "id": "9f17fb377755",
+      "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+      "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+      "bullets": [
+        "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+        "Verified report tracked directly from official coverage on Clarence Munyai, South Africa’s men’s 200m record holde."
+      ],
+      "numbers": [
+        "200",
+        "28",
+        "19.69",
+        "2018"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+      "region": "Africa",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/9f17fb377755.jpg"
+    },
+    {
+      "id": "968ae081dbbc",
+      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "summary": "Kim Jong Un&#039;s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+      "bullets": [
+        "Kim Jong Un&#039;s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+        "Verified report tracked directly from official coverage on North Korea’s leader attends opening of ski resort with."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/968ae081dbbc.jpg"
     },
     {
       "id": "364042f8cb46",
@@ -523,7 +624,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/364042f8cb46.jpg"
     },
     {
@@ -542,7 +643,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/163215b4997f.jpg"
     },
     {
@@ -563,7 +664,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/2ca00dca6a8c.jpg"
     },
     {
@@ -584,7 +685,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/bcce9e5848b9.jpg"
     },
     {
@@ -604,158 +705,50 @@
       "region": "Africa",
       "category": "Science",
       "impact": "Tech & Science",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
       "image": "images/2793bcf0d399.jpg"
     },
     {
-      "id": "b63e0dbb04df",
-      "title": "Christmas: Lawal greets Christians, urges prayers for peace in Zamfara",
-      "summary": "On Friday, the governor extended Christmas greetings to Christians in Zamfara State, describing the festive period as a time for reflection and a celebration of love, hope, faith, peace, humility, sacrifice and generosity.",
+      "id": "23bc1fdb0119",
+      "title": "INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name",
+      "summary": "Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name.",
       "bullets": [
-        "On Friday, the governor extended Christmas greetings to Christians in Zamfara State, describing the festive period as a time for reflection and a celebration of love, hope, faith, peace, humility, sacrifice and generosity.",
-        "Verified report tracked directly from official coverage on Christmas: Lawal greets Christians, urges prayers for p."
+        "Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name.",
+        "Verified report tracked directly from official coverage on INVESTIGATION: Peter Obi says he owns no land in Abuja;."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934866-christmas-lawal-greets-christians-urges-prayers-for-peace-in-zamfara.html",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/b63e0dbb04df.jpg"
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/23bc1fdb0119.jpg"
     },
     {
-      "id": "c2464428ed67",
-      "title": "‘My administration spent over N38bn in Anka LGA,’ Lawal reveals at rally",
-      "summary": "The governor described Anka as one of the local government areas that voted massively for him in the 2023 general election, adding that their relationship had remained cordial ever since.",
+      "id": "825b92460c6c",
+      "title": "A new paradigm for Africa’s health development, By Muhammad Ali Pate",
+      "summary": "The Accra Reset, championed by Ghana’s President John Dramani Mahama, seeks to advance national and regional agency within a framework of international solidarity. Over the next few years, African governments must determine their own health development trajectories. Our obligation to keep people healthy and provide dependable care when they fall ill cannot be subordinated to [&#8230;]",
       "bullets": [
-        "The governor described Anka as one of the local government areas that voted massively for him in the 2023 general election, adding that their relationship had remained cordial ever since.",
-        "Verified report tracked directly from official coverage on ‘My administration spent over N38bn in Anka LGA,’ Lawal."
+        "The Accra Reset, championed by Ghana’s President John Dramani Mahama, seeks to advance national and regional agency within a framework of international solidarity.",
+        "Over the next few years, African governments must determine their own health development trajectories."
       ],
       "numbers": [
-        "38",
-        "2023"
+        "8230"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934865-my-administration-spent-over-n38bn-in-anka-lga-lawal-reveals-at-rally.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.premiumtimesng.com/opinion/934878-a-new-paradigm-for-africas-health-development-by-muhammad-ali-pate.html",
+      "region": "West Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/c2464428ed67.jpg"
-    },
-    {
-      "id": "ce4e88557dbf",
-      "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians",
-      "summary": "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another.",
-      "bullets": [
-        "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another.",
-        "Verified report tracked directly from official coverage on Take the peace of Christmas into 2027 election, Mbah ch."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/ce4e88557dbf.jpg"
-    },
-    {
-      "id": "e7799e488133",
-      "title": "CitySports distributes 1,000 boots, seeks more support for grassroots football",
-      "summary": "Organisers said the initiative was driven by the need to make sports participation accessible to children regardless of their financial circumstances",
-      "bullets": [
-        "Organisers said the initiative was driven by the need to make sports participation accessible to children regardless of their financial circumstances",
-        "Verified report tracked directly from official coverage on CitySports distributes 1,000 boots, seeks more support ."
-      ],
-      "numbers": [
-        "1,000"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/934850-citysports-distributes-1000-boots-seeks-more-support-for-grassroots-football.html",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/e7799e488133.jpg"
-    },
-    {
-      "id": "de001588adf8",
-      "title": "2027 Politics Watch: Atiku’s nomination hangs in balance, seven governors survive suit",
-      "summary": "President Bola Tinubu assured Nigerians of better days ahead in his Christmas message, while opposition campaigns raised concerns over living costs.",
-      "bullets": [
-        "President Bola Tinubu assured Nigerians of better days ahead in his Christmas message, while opposition campaigns raised concerns over living costs.",
-        "Verified report tracked directly from official coverage on 2027 Politics Watch: Atiku’s nomination hangs in balanc."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934812-2027-politics-watch-atikus-nomination-hangs-in-balance-seven-governors-survive-suit.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/de001588adf8.jpg"
-    },
-    {
-      "id": "60288d3e8e80",
-      "title": "Fear, heartbreak and glory: Nigerian sport’s roller-coaster 2026",
-      "summary": "Nigerian sport 2026 review: Anthony Joshua's recovery, Chinonso Obi's stabbing, bus crashes, NPFL violence and Super Eagles' AFCON 2027 qualifying struggle Read More: https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/",
-      "bullets": [
-        "Nigerian sport 2026 review: Anthony Joshua's recovery, Chinonso Obi's stabbing, bus crashes, NPFL violence and Super Eagles' AFCON 2027 qualifying struggle Read More: https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/",
-        "Verified report tracked directly from official coverage on Fear, heartbreak and glory: Nigerian sport’s roller-coa."
-      ],
-      "numbers": [
-        "2026",
-        "2027"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/60288d3e8e80.jpg"
-    },
-    {
-      "id": "d202187181ab",
-      "title": "2027: Yobe parties sign peace pact",
-      "summary": "Yobe peace pact: 20 political parties sign a charter in Damaturu to prevent illicit drug use and youth thuggery in the 2027 general elections. Read More: https://punchng.com/2027-yobe-parties-sign-peace-pact/",
-      "bullets": [
-        "Yobe peace pact: 20 political parties sign a charter in Damaturu to prevent illicit drug use and youth thuggery in the 2027 general elections.",
-        "Read More: https://punchng.com/2027-yobe-parties-sign-peace-pact/"
-      ],
-      "numbers": [
-        "2027",
-        "20"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/2027-yobe-parties-sign-peace-pact/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T00:54:58.649880+00:00",
-      "image": "images/d202187181ab.jpg"
+      "published_at": "2026-12-26T06:51:33.995928+00:00",
+      "image": "images/825b92460c6c.jpg"
     }
   ]
 }
