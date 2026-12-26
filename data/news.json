@@ -1,105 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-26T18:30:49.133739+00:00",
-  "count": 45,
+  "updated_at": "2026-12-26T22:31:42.188228+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "743f08e2f552",
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-      "bullets": [
-        "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-        "Verified report tracked directly from official coverage on ‘It is never the same work’: The field veterans behind ."
-      ],
-      "numbers": [
-        "22"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/743f08e2f552.jpg"
-    },
-    {
-      "id": "0d1e71272f59",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "bullets": [
-        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/0d1e71272f59.jpg"
-    },
-    {
-      "id": "7f38968892a4",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "bullets": [
-        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/7f38968892a4.jpg"
-    },
-    {
-      "id": "ca1f4de30e4f",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "bullets": [
-        "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-        "Verified report tracked directly from official coverage on UN rights chief ‘appalled’ by US plan to deport Somali ."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "region": "West Africa",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/ca1f4de30e4f.jpg"
-    },
-    {
-      "id": "43be38d1ce8e",
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-      "bullets": [
-        "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
-        "Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/43be38d1ce8e.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -118,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -141,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -164,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -185,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -206,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -229,7 +132,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/d1ea2994b967.jpg"
     },
     {
@@ -253,7 +156,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -272,7 +175,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -295,7 +198,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -319,7 +222,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -340,7 +243,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/8c2e3fe129e3.jpg"
     },
     {
@@ -359,8 +262,46 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/59d99f598d21.jpg"
+    },
+    {
+      "id": "0c3f39f49e62",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "bullets": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "Verified report tracked directly from official coverage on Hezbollah's top military commander targeted in air stri."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/0c3f39f49e62.jpg"
+    },
+    {
+      "id": "914540188e0a",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "bullets": [
+        "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "Verified report tracked directly from official coverage on Turkey put Hamas chief under protection over Israel ass."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/914540188e0a.jpg"
     },
     {
       "id": "19d9e7840904",
@@ -378,49 +319,30 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/19d9e7840904.jpg"
     },
     {
       "id": "ae098e097b86",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "bullets": [
-        "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+        "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
         "Verified report tracked directly from official coverage on Crowd crush kills 21 people waiting for food and Christ."
       ],
       "numbers": [
         "21",
         "19"
       ],
-      "source": "BBC World",
+      "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/ae098e097b86.jpg"
-    },
-    {
-      "id": "42179bc23a12",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "bullets": [
-        "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-        "Verified report tracked directly from official coverage on Unrest grows in Bangladesh border town ahead of Sheikh ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/42179bc23a12.jpg"
     },
     {
       "id": "889b7ca51a62",
@@ -438,9 +360,9 @@
       "region": "West Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/889b7ca51a62.jpg"
     },
     {
@@ -459,7 +381,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/835666c279d2.jpg"
     },
     {
@@ -480,7 +402,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/25f76002c693.jpg"
     },
     {
@@ -501,250 +423,327 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
       "image": "images/c4188e4e8b81.jpg"
     },
     {
-      "id": "3e5aaa3bdd8e",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "id": "9c4d65b7aa6e",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
       "bullets": [
-        "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "Verified report tracked directly from official coverage on South African influencer Sbahle Mpisane, 33, found dead."
-      ],
-      "numbers": [
-        "33"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/3e5aaa3bdd8e.jpg"
-    },
-    {
-      "id": "05ead40a876a",
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-      "bullets": [
-        "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-        "Verified report tracked directly from official coverage on Missile debris kills two women in Riyadh as Yemen fight."
+        "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+        "Verified report tracked directly from official coverage on Halal butchery in France faces online Islamophobic atta."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/05ead40a876a.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/9c4d65b7aa6e.jpg"
     },
     {
-      "id": "2c4dd3a82ce8",
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "id": "a612a75550dc",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
       "bullets": [
-        "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-        "Verified report tracked directly from official coverage on Peruvians fight on Christmas Day to settle disputes."
+        "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+        "Verified report tracked directly from official coverage on Israel says it targeted Hezbollah’s chief of staff ‌in ."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/2c4dd3a82ce8.jpg"
-    },
-    {
-      "id": "faf9c99d8e6f",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "bullets": [
-        "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-        "Verified report tracked directly from official coverage on Moment landslide crashes down an Indonesian hillside on."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/faf9c99d8e6f.jpg"
-    },
-    {
-      "id": "85e7fd4afe23",
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "bullets": [
-        "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-        "Verified report tracked directly from official coverage on Iran says oil tanker ablaze after sea mine collision in."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
       "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/85e7fd4afe23.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/a612a75550dc.jpg"
     },
     {
-      "id": "430cb26859fd",
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "id": "19e80836f95b",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
       "bullets": [
-        "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-        "Verified report tracked directly from official coverage on US lawmakers increasingly warn Trump against taking mil."
+        "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+        "Verified report tracked directly from official coverage on Poland and Finland report new Russian military airspace."
       ],
-      "numbers": [
-        "039"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "region": "Global",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/430cb26859fd.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/19e80836f95b.jpg"
     },
     {
-      "id": "ab0fddcf31d1",
-      "title": "There Will Be No Credible Presidential Election In 2027 Without Atiku — ADC",
-      "summary": "The opposition party said it would not accept any scheme, whether political, administrative or judicial, designed to frustrate the candidacy of Atiku Abubakar.",
+      "id": "55d06fbb519b",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
       "bullets": [
-        "The opposition party said it would not accept any scheme, whether political, administrative or judicial, designed to frustrate the candidacy of Atiku Abubakar.",
-        "Verified report tracked directly from official coverage on There Will Be No Credible Presidential Election In 2027."
+        "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+        "Verified report tracked directly from official coverage on Hand signal saves pregnant domestic abuse victim in the."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/55d06fbb519b.jpg"
+    },
+    {
+      "id": "55119239f85c",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "bullets": [
+        "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+        "Verified report tracked directly from official coverage on Mexico announces seizure of 1.2 tonnes of cocaine off P."
+      ],
+      "numbers": [
+        "1.2"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/55119239f85c.jpg"
+    },
+    {
+      "id": "c26029a594ad",
+      "title": "2027 Elections: Where’s He Running To? Oluremi Tinubu Questions Makinde’s Presidential Ambition",
+      "summary": "Mrs. Oluremi Tinubu also criticised the alleged neglect of historical landmarks in the state.",
+      "bullets": [
+        "Oluremi Tinubu also criticised the alleged neglect of historical landmarks in the state.",
+        "Verified report tracked directly from official coverage on 2027 Elections: Where’s He Running To? Oluremi Tinubu Q."
       ],
       "numbers": [
         "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/there-will-be-no-credible-presidential-election-in-2027-without-atiku-adc/",
+      "source_url": "https://www.channelstv.com/2026/12/26/2027-elections-wheres-he-running-to-oluremi-tinubu-questions-makindes-presidential-ambition/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/ab0fddcf31d1.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/c26029a594ad.jpg"
     },
     {
-      "id": "09229124358e",
-      "title": "2027: We Have To Pepper Atiku With Votes, Ensure He Doesn’t Get 25% In Rivers – Wike",
-      "summary": "Nyesom Wike also accused a former Rivers State governor, Rotimi Amaechi, of allegedly preparing grounds to blame the electoral defeat on rigging.",
+      "id": "2ee0b8586ca0",
+      "title": "Christmas Stampedes: No Nigerian Should Lose Their Life While Seeking, Receiving Help — Tinubu",
+      "summary": "President Bola Tinubu directed the relevant authorities to ensure that the injured receive the best possible medical care.",
       "bullets": [
-        "Nyesom Wike also accused a former Rivers State governor, Rotimi Amaechi, of allegedly preparing grounds to blame the electoral defeat on rigging.",
-        "Verified report tracked directly from official coverage on 2027: We Have To Pepper Atiku With Votes, Ensure He Doe."
+        "President Bola Tinubu directed the relevant authorities to ensure that the injured receive the best possible medical care.",
+        "Verified report tracked directly from official coverage on Christmas Stampedes: No Nigerian Should Lose Their Life."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/christmas-stampedes-no-nigerian-should-lose-their-life-while-seeking-receiving-help-tinubu/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/2ee0b8586ca0.jpg"
+    },
+    {
+      "id": "bf2364c5d49b",
+      "title": "Liverpool Fume As Hull Rescue Controversial Draw",
+      "summary": "Liverpool remain in fourth place but their hopes of catching Arsenal took a hit as they trail seven points behind the leaders, who face Crystal Palace on Sunday.",
+      "bullets": [
+        "Liverpool remain in fourth place but their hopes of catching Arsenal took a hit as they trail seven points behind the leaders, who face Crystal Palace on Sunday.",
+        "Verified report tracked directly from official coverage on Liverpool Fume As Hull Rescue Controversial Draw."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/liverpool-fume-as-hull-rescue-controversial-draw/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/bf2364c5d49b.jpg"
+    },
+    {
+      "id": "652afef2f7a8",
+      "title": "[VIDEO] IK Ogbonna Pushes For Stronger Structures To Prevent Intellectual Theft In Nollywood",
+      "summary": "The nollywood actor called for clear regulations and penalties, arguing that intellectual property theft should be treated as a criminal offence.",
+      "bullets": [
+        "The nollywood actor called for clear regulations and penalties, arguing that intellectual property theft should be treated as a criminal offence.",
+        "Verified report tracked directly from official coverage on [VIDEO] IK Ogbonna Pushes For Stronger Structures To Pr."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/ik-ogbonna-pushes-for-stronger-structures-to-prevent-intellectual-theft-in-nollywood/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/652afef2f7a8.jpg"
+    },
+    {
+      "id": "fcdbefa675ba",
+      "title": "Brighton Trash Fulham 4-0, Move To Second Place",
+      "summary": "Brighton have never won a major trophy but have emerged as the closest challengers to defending champions Arsenal with the Gunners' other rivals struggling for consistency.",
+      "bullets": [
+        "Brighton have never won a major trophy but have emerged as the closest challengers to defending champions Arsenal with the Gunners' other rivals struggling for consistency.",
+        "Verified report tracked directly from official coverage on Brighton Trash Fulham 4-0, Move To Second Place."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/brighton-trash-fulham-4-0-move-to-second-place/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/fcdbefa675ba.jpg"
+    },
+    {
+      "id": "22bad609be9a",
+      "title": "2027 Elections: NPFL extends mid-season break to 14 February",
+      "summary": "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars.",
+      "bullets": [
+        "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars.",
+        "Verified report tracked directly from official coverage on 2027 Elections: NPFL extends mid-season break to 14 Feb."
       ],
       "numbers": [
         "2027",
-        "25%"
+        "14"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/2027-we-have-to-pepper-atiku-with-votes-ensure-he-doesnt-get-25-in-rivers-wike/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/09229124358e.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/22bad609be9a.jpg"
     },
     {
-      "id": "ba0d6ef39709",
-      "title": "Shettima Pledges Safe Return Of Barkin Ladi IDPs, Donates Relief Materials",
-      "summary": "Vice President Kashim Shettima said President Bola Tinubu had directed the NCDC to begin reconstruction within weeks, pledging to return to assess progress.",
+      "id": "aacf1f9a7efa",
+      "title": "Pakistan bans Al Jazeera from operating in its territory",
+      "summary": "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December.",
       "bullets": [
-        "Vice President Kashim Shettima said President Bola Tinubu had directed the NCDC to begin reconstruction within weeks, pledging to return to assess progress.",
-        "Verified report tracked directly from official coverage on Shettima Pledges Safe Return Of Barkin Ladi IDPs, Donat."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/shettima-pledges-safe-return-of-barkin-ladi-idps-donates-relief-materials/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/ba0d6ef39709.jpg"
-    },
-    {
-      "id": "4d233d434333",
-      "title": "Bauchi Stampede: Gov Mohammed Declares Three Days Of Mourning, Orders Probe",
-      "summary": "The deadly stampede occurred 24 hours after another 19 people were killed during a stampede at a Christmas-Day event in Calabar, Cross River State.",
-      "bullets": [
-        "The deadly stampede occurred 24 hours after another 19 people were killed during a stampede at a Christmas-Day event in Calabar, Cross River State.",
-        "Verified report tracked directly from official coverage on Bauchi Stampede: Gov Mohammed Declares Three Days Of Mo."
-      ],
-      "numbers": [
-        "24",
-        "19"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/bauchi-stampede-gov-mohammed-declares-three-days-of-mourning-orders-probe/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/4d233d434333.jpg"
-    },
-    {
-      "id": "66b40972ef48",
-      "title": "Aston Villa Beat Leeds After ‘Christmas’ Gift From Gruev",
-      "summary": "Villa are on an impressive 13-game unbeaten run in the top-flight dating back to September",
-      "bullets": [
-        "Villa are on an impressive 13-game unbeaten run in the top-flight dating back to September",
-        "Verified report tracked directly from official coverage on Aston Villa Beat Leeds After ‘Christmas’ Gift From Grue."
-      ],
-      "numbers": [
-        "13"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/aston-villa-beat-leeds-after-christmas-gift-from-gruev/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/66b40972ef48.jpg"
-    },
-    {
-      "id": "58c09d1990cc",
-      "title": "EPL: Aluko makes history, ends Ipswich’s four-match losing run",
-      "summary": "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season",
-      "bullets": [
-        "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season",
-        "Verified report tracked directly from official coverage on EPL: Aluko makes history, ends Ipswich’s four-match los."
+        "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December.",
+        "Verified report tracked directly from official coverage on Pakistan bans Al Jazeera from operating in its territor."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/935011-epl-aluko-makes-history-ends-ipswichs-four-match-losing-run.html",
+      "source_url": "https://www.premiumtimesng.com/foreign/world-foreign/935026-pakistan-bans-al-jazeera-from-operating-in-its-territory.html",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T18:30:49.133739+00:00",
-      "image": "images/58c09d1990cc.jpg"
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/aacf1f9a7efa.jpg"
+    },
+    {
+      "id": "315066c7246f",
+      "title": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
+      "summary": "At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections.",
+      "bullets": [
+        "At least 39 people died in Christmas gatherings in Calabar and Bauchi.",
+        "Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections."
+      ],
+      "numbers": [
+        "2027",
+        "39",
+        "180",
+        "2023"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/315066c7246f.jpg"
+    },
+    {
+      "id": "d5a837a3663f",
+      "title": "Bauchi Stampede: Governor declares three-day mourning, to cover burial costs",
+      "summary": "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased",
+      "bullets": [
+        "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased",
+        "Verified report tracked directly from official coverage on Bauchi Stampede: Governor declares three-day mourning, ."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/d5a837a3663f.jpg"
+    },
+    {
+      "id": "67281ce510f1",
+      "title": "How ex-Nigeria U-23 defender Stephen Bitok died during football training",
+      "summary": "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia.",
+      "bullets": [
+        "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia.",
+        "Verified report tracked directly from official coverage on How ex-Nigeria U-23 defender Stephen Bitok died during ."
+      ],
+      "numbers": [
+        "23",
+        "26"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/sports/football/935016-how-ex-nigeria-u-23-defender-stephen-bitok-died-during-football-training.html",
+      "region": "Nigeria",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/67281ce510f1.jpg"
+    },
+    {
+      "id": "0f7ca486448e",
+      "title": "EPL: Haaland, Doku score as Man City beat Newcastle 2-1",
+      "summary": "Man City beat Newcastle 2-1 at St James' Park as Haaland and Doku score, moving back to second in the Premier League despite a Donnarumma error. Read More: https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/",
+      "bullets": [
+        "Man City beat Newcastle 2-1 at St James' Park as Haaland and Doku score, moving back to second in the Premier League despite a Donnarumma error.",
+        "Read More: https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "image": "images/0f7ca486448e.jpg"
     }
   ]
 }
