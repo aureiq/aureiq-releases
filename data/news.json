@@ -1,8 +1,29 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-26T13:52:04.656765+00:00",
-  "count": 39,
+  "updated_at": "2026-12-26T18:30:49.133739+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "743f08e2f552",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "bullets": [
+        "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+        "Verified report tracked directly from official coverage on ‘It is never the same work’: The field veterans behind ."
+      ],
+      "numbers": [
+        "22"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/743f08e2f552.jpg"
+    },
     {
       "id": "0d1e71272f59",
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
@@ -19,7 +40,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/0d1e71272f59.jpg"
     },
     {
@@ -38,7 +59,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/7f38968892a4.jpg"
     },
     {
@@ -57,7 +78,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/ca1f4de30e4f.jpg"
     },
     {
@@ -76,27 +97,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/43be38d1ce8e.jpg"
-    },
-    {
-      "id": "3875ed116181",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-      "bullets": [
-        "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-        "Verified report tracked directly from official coverage on WHO supports national emergency medical teams in confli."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/3875ed116181.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -116,7 +118,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -139,7 +141,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -162,7 +164,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -183,7 +185,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -204,16 +206,129 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "9761790ea6fb",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "id": "d1ea2994b967",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
       "bullets": [
-        "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-        "Verified report tracked directly from official coverage on Russia resumes strikes across Ukraine after ceasefire e."
+        "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "26",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/d1ea2994b967.jpg"
+    },
+    {
+      "id": "5eb2170b5fe6",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "25",
+        "106",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/5eb2170b5fe6.jpg"
+    },
+    {
+      "id": "2833d4a5f0c9",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "bullets": [
+        "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+        "Verified report tracked directly from official coverage on NASA’s Hubble Telescope Spots Host Star Stripping Plane."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/2833d4a5f0c9.jpg"
+    },
+    {
+      "id": "0ba4333c0131",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "24",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/0ba4333c0131.jpg"
+    },
+    {
+      "id": "2911c18acaa9",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "bullets": [
+        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
+        "21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams."
+      ],
+      "numbers": [
+        "5111",
+        "5124",
+        "21",
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/2911c18acaa9.jpg"
+    },
+    {
+      "id": "8c2e3fe129e3",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "bullets": [
+        "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "Verified report tracked directly from official coverage on Zelensky warns of potential 'massive' Russian strikes a."
       ],
       "numbers": [
         "13"
@@ -225,8 +340,87 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/9761790ea6fb.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/8c2e3fe129e3.jpg"
+    },
+    {
+      "id": "59d99f598d21",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "bullets": [
+        "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "Verified report tracked directly from official coverage on Finland accuses Russia of new airspace violation, days ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/59d99f598d21.jpg"
+    },
+    {
+      "id": "19d9e7840904",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "bullets": [
+        "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+        "Verified report tracked directly from official coverage on Hezbollah protests hit airport again after Christmas pa."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/19d9e7840904.jpg"
+    },
+    {
+      "id": "ae098e097b86",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "bullets": [
+        "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+        "Verified report tracked directly from official coverage on Crowd crush kills 21 people waiting for food and Christ."
+      ],
+      "numbers": [
+        "21",
+        "19"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/ae098e097b86.jpg"
+    },
+    {
+      "id": "42179bc23a12",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "bullets": [
+        "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+        "Verified report tracked directly from official coverage on Unrest grows in Bangladesh border town ahead of Sheikh ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/42179bc23a12.jpg"
     },
     {
       "id": "889b7ca51a62",
@@ -239,75 +433,15 @@
       "numbers": [
         "56"
       ],
-      "source": "BBC World",
+      "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "region": "West Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/889b7ca51a62.jpg"
-    },
-    {
-      "id": "cacda2c17488",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "bullets": [
-        "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-        "Verified report tracked directly from official coverage on Japan's defence minister admits failures over soldier's."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/cacda2c17488.jpg"
-    },
-    {
-      "id": "bc13042223f7",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "bullets": [
-        "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-        "Verified report tracked directly from official coverage on US storms leave thousands without power and travel disr."
-      ],
-      "numbers": [
-        "2,700",
-        "400"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/bc13042223f7.jpg"
-    },
-    {
-      "id": "3e67271ebfed",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "bullets": [
-        "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-        "Verified report tracked directly from official coverage on As Bangladesh's ousted leader says she'll return any mi."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/3e67271ebfed.jpg"
     },
     {
       "id": "835666c279d2",
@@ -325,8 +459,29 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/835666c279d2.jpg"
+    },
+    {
+      "id": "25f76002c693",
+      "title": "Bavuma battles before England dismiss SA for 247",
+      "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "bullets": [
+        "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+        "Verified report tracked directly from official coverage on Bavuma battles before England dismiss SA for 247."
+      ],
+      "numbers": [
+        "247"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/25f76002c693.jpg"
     },
     {
       "id": "c4188e4e8b81",
@@ -346,7 +501,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/c4188e4e8b81.jpg"
     },
     {
@@ -367,379 +522,229 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
       "image": "images/3e5aaa3bdd8e.jpg"
     },
     {
-      "id": "e6bcf5089a14",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "id": "05ead40a876a",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
       "bullets": [
-        "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-        "Verified report tracked directly from official coverage on DR Congo floods kill at least 115 in Kinshasa."
-      ],
-      "numbers": [
-        "115"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/e6bcf5089a14.jpg"
-    },
-    {
-      "id": "2b763a6acf7c",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "bullets": [
-        "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-        "Verified report tracked directly from official coverage on Israeli attacks on Gaza kill at least four Palestinians."
-      ],
-      "numbers": [
-        "039",
-        "1,830"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/2b763a6acf7c.jpg"
-    },
-    {
-      "id": "f4cd77622724",
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-      "bullets": [
-        "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-        "Verified report tracked directly from official coverage on What to expect as Serbia heads to key presidential elec."
+        "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+        "Verified report tracked directly from official coverage on Missile debris kills two women in Riyadh as Yemen fight."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/05ead40a876a.jpg"
+    },
+    {
+      "id": "2c4dd3a82ce8",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "bullets": [
+        "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+        "Verified report tracked directly from official coverage on Peruvians fight on Christmas Day to settle disputes."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/f4cd77622724.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/2c4dd3a82ce8.jpg"
     },
     {
-      "id": "9403dbd6ba2e",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "id": "faf9c99d8e6f",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "bullets": [
-        "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-        "Verified report tracked directly from official coverage on Iraq tightens security across Baghdad as Iran-backed fi."
+        "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+        "Verified report tracked directly from official coverage on Moment landslide crashes down an Indonesian hillside on."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/9403dbd6ba2e.jpg"
-    },
-    {
-      "id": "6d31ab5f7ad4",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "bullets": [
-        "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-        "Verified report tracked directly from official coverage on As the US threatens Cuba, what are the possible scenari."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/6d31ab5f7ad4.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/faf9c99d8e6f.jpg"
     },
     {
-      "id": "d515efec8a09",
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+      "id": "85e7fd4afe23",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
       "bullets": [
-        "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-        "Verified report tracked directly from official coverage on PSL’s overseas spending spree driven by market reality,."
+        "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+        "Verified report tracked directly from official coverage on Iran says oil tanker ablaze after sea mine collision in."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/d515efec8a09.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/85e7fd4afe23.jpg"
     },
     {
-      "id": "a9dd75d67958",
-      "title": "Bauchi Stampede Claims 20 Lives, Mostly Women And Children",
-      "summary": "The incident came a day after a stampede in Calabar, Cross River State, left 19 people killed and others injured during a Christmas Day gathering.",
+      "id": "430cb26859fd",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
       "bullets": [
-        "The incident came a day after a stampede in Calabar, Cross River State, left 19 people killed and others injured during a Christmas Day gathering.",
-        "Verified report tracked directly from official coverage on Bauchi Stampede Claims 20 Lives, Mostly Women And Child."
+        "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+        "Verified report tracked directly from official coverage on US lawmakers increasingly warn Trump against taking mil."
       ],
       "numbers": [
-        "20",
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/430cb26859fd.jpg"
+    },
+    {
+      "id": "ab0fddcf31d1",
+      "title": "There Will Be No Credible Presidential Election In 2027 Without Atiku — ADC",
+      "summary": "The opposition party said it would not accept any scheme, whether political, administrative or judicial, designed to frustrate the candidacy of Atiku Abubakar.",
+      "bullets": [
+        "The opposition party said it would not accept any scheme, whether political, administrative or judicial, designed to frustrate the candidacy of Atiku Abubakar.",
+        "Verified report tracked directly from official coverage on There Will Be No Credible Presidential Election In 2027."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/there-will-be-no-credible-presidential-election-in-2027-without-atiku-adc/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/ab0fddcf31d1.jpg"
+    },
+    {
+      "id": "09229124358e",
+      "title": "2027: We Have To Pepper Atiku With Votes, Ensure He Doesn’t Get 25% In Rivers – Wike",
+      "summary": "Nyesom Wike also accused a former Rivers State governor, Rotimi Amaechi, of allegedly preparing grounds to blame the electoral defeat on rigging.",
+      "bullets": [
+        "Nyesom Wike also accused a former Rivers State governor, Rotimi Amaechi, of allegedly preparing grounds to blame the electoral defeat on rigging.",
+        "Verified report tracked directly from official coverage on 2027: We Have To Pepper Atiku With Votes, Ensure He Doe."
+      ],
+      "numbers": [
+        "2027",
+        "25%"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/2027-we-have-to-pepper-atiku-with-votes-ensure-he-doesnt-get-25-in-rivers-wike/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/09229124358e.jpg"
+    },
+    {
+      "id": "ba0d6ef39709",
+      "title": "Shettima Pledges Safe Return Of Barkin Ladi IDPs, Donates Relief Materials",
+      "summary": "Vice President Kashim Shettima said President Bola Tinubu had directed the NCDC to begin reconstruction within weeks, pledging to return to assess progress.",
+      "bullets": [
+        "Vice President Kashim Shettima said President Bola Tinubu had directed the NCDC to begin reconstruction within weeks, pledging to return to assess progress.",
+        "Verified report tracked directly from official coverage on Shettima Pledges Safe Return Of Barkin Ladi IDPs, Donat."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/26/shettima-pledges-safe-return-of-barkin-ladi-idps-donates-relief-materials/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/ba0d6ef39709.jpg"
+    },
+    {
+      "id": "4d233d434333",
+      "title": "Bauchi Stampede: Gov Mohammed Declares Three Days Of Mourning, Orders Probe",
+      "summary": "The deadly stampede occurred 24 hours after another 19 people were killed during a stampede at a Christmas-Day event in Calabar, Cross River State.",
+      "bullets": [
+        "The deadly stampede occurred 24 hours after another 19 people were killed during a stampede at a Christmas-Day event in Calabar, Cross River State.",
+        "Verified report tracked directly from official coverage on Bauchi Stampede: Gov Mohammed Declares Three Days Of Mo."
+      ],
+      "numbers": [
+        "24",
         "19"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/bauchi-stampede-claims-20-lives-mostly-women-and-children/",
+      "source_url": "https://www.channelstv.com/2026/12/26/bauchi-stampede-gov-mohammed-declares-three-days-of-mourning-orders-probe/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/a9dd75d67958.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/4d233d434333.jpg"
     },
     {
-      "id": "6d290f252d3e",
-      "title": "NSCDC Arrest 23 Suspected Illegal Miners In Ondo",
-      "summary": "The command said the identities and possible involvement of the individuals were being investigated to establish their respective roles in the alleged illegal mining activities.",
+      "id": "66b40972ef48",
+      "title": "Aston Villa Beat Leeds After ‘Christmas’ Gift From Gruev",
+      "summary": "Villa are on an impressive 13-game unbeaten run in the top-flight dating back to September",
       "bullets": [
-        "The command said the identities and possible involvement of the individuals were being investigated to establish their respective roles in the alleged illegal mining activities.",
-        "Verified report tracked directly from official coverage on NSCDC Arrest 23 Suspected Illegal Miners In Ondo."
+        "Villa are on an impressive 13-game unbeaten run in the top-flight dating back to September",
+        "Verified report tracked directly from official coverage on Aston Villa Beat Leeds After ‘Christmas’ Gift From Grue."
       ],
       "numbers": [
-        "23"
+        "13"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/nscdc-arrest-23-suspected-illegal-miners-in-ondo/",
+      "source_url": "https://www.channelstv.com/2026/12/26/aston-villa-beat-leeds-after-christmas-gift-from-gruev/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/6d290f252d3e.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/66b40972ef48.jpg"
     },
     {
-      "id": "837726999936",
-      "title": "El Nino-Linked Flooding, Landslides Kill 17 In Ecuador",
-      "summary": "Ecuador's President Daniel Noboa declared a 90-day state of emergency this month to free up more resources to deal with the potential damage from heavy floods.",
+      "id": "58c09d1990cc",
+      "title": "EPL: Aluko makes history, ends Ipswich’s four-match losing run",
+      "summary": "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season",
       "bullets": [
-        "Ecuador's President Daniel Noboa declared a 90-day state of emergency this month to free up more resources to deal with the potential damage from heavy floods.",
-        "Verified report tracked directly from official coverage on El Nino-Linked Flooding, Landslides Kill 17 In Ecuador."
+        "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season",
+        "Verified report tracked directly from official coverage on EPL: Aluko makes history, ends Ipswich’s four-match los."
       ],
-      "numbers": [
-        "17",
-        "90"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/el-nino-linked-flooding-landslides-kill-17-in-ecuador/",
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/sports/football/935011-epl-aluko-makes-history-ends-ipswichs-four-match-losing-run.html",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/837726999936.jpg"
-    },
-    {
-      "id": "a2363402a5b9",
-      "title": "Wembanyama Leads Spurs Past Knicks, LeBron Makes Triumphant Return To LA",
-      "summary": "James, whose eight-year tenure with the Lakers included a title in 2020, scored 24 points and grabbed 12 rebounds as the Sixers took advantage of the absence of Los Angeles star Luka Doncic to end the Lakers' five-game winning streak.",
-      "bullets": [
-        "James, whose eight-year tenure with the Lakers included a title in 2020, scored 24 points and grabbed 12 rebounds as the Sixers took advantage of the absence of Los Angeles star Luka Doncic to end the Lakers' five-game winning streak.",
-        "Verified report tracked directly from official coverage on Wembanyama Leads Spurs Past Knicks, LeBron Makes Triump."
-      ],
-      "numbers": [
-        "2020",
-        "24",
-        "12"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/wembanyama-leads-spurs-past-knicks-lebron-makes-triumphant-return-to-la/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/a2363402a5b9.jpg"
-    },
-    {
-      "id": "498886c9ec7b",
-      "title": "Retirement Home Fire Kills 14, Injures 8 In Brazil",
-      "summary": "The coastal settlement, which has close to 32,000 residents, will mourn for seven days in response to the \"tragedy.\"",
-      "bullets": [
-        "The coastal settlement, which has close to 32,000 residents, will mourn for seven days in response to the \"tragedy.\"",
-        "Verified report tracked directly from official coverage on Retirement Home Fire Kills 14, Injures 8 In Brazil."
-      ],
-      "numbers": [
-        "14",
-        "32,000"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/retirement-home-fire-kills-14-injures-8-in-brazil/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/498886c9ec7b.jpg"
-    },
-    {
-      "id": "5c9c47fd767d",
-      "title": "Police arrest ADC senatorial candidate, three others over killing at APC office in Kebbi",
-      "summary": "The police alleged that Ibrahim Muhammadu Mera provided a vehicle to mobilise suspected political thugs and seized a civil defence officer’s phone over suspicions that he recorded their activities.",
-      "bullets": [
-        "The police alleged that Ibrahim Muhammadu Mera provided a vehicle to mobilise suspected political thugs and seized a civil defence officer’s phone over suspicions that he recorded their activities.",
-        "Verified report tracked directly from official coverage on Police arrest ADC senatorial candidate, three others ov."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/934932-police-arrest-adc-senatorial-candidate-three-others-over-killing-at-apc-office-in-kebbi.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/5c9c47fd767d.jpg"
-    },
-    {
-      "id": "396ef7609666",
-      "title": "Tinubu condoles with Cross River over deadly Christmas stampede",
-      "summary": "The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day.",
-      "bullets": [
-        "The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day.",
-        "Verified report tracked directly from official coverage on Tinubu condoles with Cross River over deadly Christmas ."
-      ],
-      "numbers": [
-        "19",
-        "12"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/396ef7609666.jpg"
-    },
-    {
-      "id": "93af3eb96050",
-      "title": "Pastor Bolaji Idowu: Police confirm Callistus Obinna’s arrest",
-      "summary": "Spokesperson Abimbola Adebisi spoke to PREMIUM TIMES on Saturday morning.",
-      "bullets": [
-        "Spokesperson Abimbola Adebisi spoke to PREMIUM TIMES on Saturday morning.",
-        "Verified report tracked directly from official coverage on Pastor Bolaji Idowu: Police confirm Callistus Obinna’s ."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934933-pastor-bolaji-idowu-police-confirm-callistus-obinnas-arrest.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/93af3eb96050.jpg"
-    },
-    {
-      "id": "76985160a5f9",
-      "title": "Giving a Gift Card at Christmas Is Normal – Paying a stranger with one is not",
-      "summary": "When you sell a card, money comes to you. When someone tells you to buy a card and send the code, money leaves you. That does not change because it is Christmas.",
-      "bullets": [
-        "When you sell a card, money comes to you.",
-        "When someone tells you to buy a card and send the code, money leaves you."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/934903-giving-a-gift-card-at-christmas-is-normal-paying-a-stranger-with-one-is-not.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/76985160a5f9.jpg"
-    },
-    {
-      "id": "adb2d500ac9a",
-      "title": "Peter Obi speaks on Calabar Christmas rice stampede, loss of 19 lives",
-      "summary": "PREMIUM TIMES earlier reported that apart from the 19 deceased victims, 12 others were injured at the stampede on 25 December",
-      "bullets": [
-        "PREMIUM TIMES earlier reported that apart from the 19 deceased victims, 12 others were injured at the stampede on 25 December",
-        "Verified report tracked directly from official coverage on Peter Obi speaks on Calabar Christmas rice stampede, lo."
-      ],
-      "numbers": [
-        "19",
-        "12",
-        "25"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/934924-peter-obi-speaks-on-calabar-christmas-rice-stampede-loss-of-19-lives.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/adb2d500ac9a.jpg"
-    },
-    {
-      "id": "24537e4c3d65",
-      "title": "Atiku demands release of detained ADC senatorial candidate in Kebbi",
-      "summary": "Atiku Abubakar demands the release of ADC Kebbi North senatorial candidate Ibrahim Mera, arrested by police over a Gulma killing, and accuses Governor Idri Read More: https://punchng.com/atiku-demands-release-of-detained-adc-senatorial-candidate-in-kebbi/",
-      "bullets": [
-        "Atiku Abubakar demands the release of ADC Kebbi North senatorial candidate Ibrahim Mera, arrested by police over a Gulma killing, and accuses Governor Idri Read More: https://punchng.com/atiku-demands-release-of-detained-adc-senatorial-candidate-in-kebbi/",
-        "Verified report tracked directly from official coverage on Atiku demands release of detained ADC senatorial candid."
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/atiku-demands-release-of-detained-adc-senatorial-candidate-in-kebbi/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/24537e4c3d65.jpg"
-    },
-    {
-      "id": "251c522251d1",
-      "title": "Adeleke hails police over arrest of suspected Accord party member’s killers",
-      "summary": "Governor Ademola Adeleke commends police for arresting suspects in the killing of Accord Party member Ajayi Aderogba in Esa Oke, Osun State. Read More: https://punchng.com/adeleke-hails-police-over-arrest-of-suspected-accord-party-members-killers/",
-      "bullets": [
-        "Governor Ademola Adeleke commends police for arresting suspects in the killing of Accord Party member Ajayi Aderogba in Esa Oke, Osun State.",
-        "Read More: https://punchng.com/adeleke-hails-police-over-arrest-of-suspected-accord-party-members-killers/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/adeleke-hails-police-over-arrest-of-suspected-accord-party-members-killers/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T13:52:04.656765+00:00",
-      "image": "images/251c522251d1.jpg"
+      "published_at": "2026-12-26T18:30:49.133739+00:00",
+      "image": "images/58c09d1990cc.jpg"
     }
   ]
 }
