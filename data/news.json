@@ -1,103 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-25T20:58:42.355708+00:00",
-  "count": 45,
+  "updated_at": "2026-12-26T00:54:58.649880+00:00",
+  "count": 39,
   "stories": [
-    {
-      "id": "0d1e71272f59",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "bullets": [
-        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/0d1e71272f59.jpg"
-    },
-    {
-      "id": "7f38968892a4",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "bullets": [
-        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/7f38968892a4.jpg"
-    },
-    {
-      "id": "ca1f4de30e4f",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "bullets": [
-        "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-        "Verified report tracked directly from official coverage on UN rights chief ‘appalled’ by US plan to deport Somali ."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "region": "West Africa",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/ca1f4de30e4f.jpg"
-    },
-    {
-      "id": "43be38d1ce8e",
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-      "bullets": [
-        "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
-        "Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/43be38d1ce8e.jpg"
-    },
-    {
-      "id": "3875ed116181",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-      "bullets": [
-        "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-        "Verified report tracked directly from official coverage on WHO supports national emergency medical teams in confli."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/3875ed116181.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -116,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -139,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -162,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -183,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -204,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -228,7 +133,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -247,7 +152,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -270,7 +175,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -294,7 +199,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/2911c18acaa9.jpg"
     },
     {
@@ -315,46 +220,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/47b71f0cd13f.jpg"
     },
     {
-      "id": "320311b6e46b",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
+      "id": "18148316900d",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "bullets": [
-        "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-        "Verified report tracked directly from official coverage on Russia and Ukraine Christmas truce holds but Kremlin re."
+        "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "Verified report tracked directly from official coverage on Russia launches missile attack on Kyiv after Christmas ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/320311b6e46b.jpg"
-    },
-    {
-      "id": "63ca1921d543",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "bullets": [
-        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-        "Verified report tracked directly from official coverage on 'We're on constant combat alert': Uneasy Christmas near."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/63ca1921d543.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/18148316900d.jpg"
     },
     {
       "id": "a0b0551780cb",
@@ -372,21 +258,20 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/a0b0551780cb.jpg"
     },
     {
-      "id": "56c407c4157d",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "id": "bc13042223f7",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "bullets": [
-        "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-        "Verified report tracked directly from official coverage on US storms leave over 200,000 without power and travel d."
+        "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+        "Verified report tracked directly from official coverage on US storms leave thousands without power and travel disr."
       ],
       "numbers": [
-        "200,000",
-        "1,800",
-        "360"
+        "2,700",
+        "400"
       ],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -395,8 +280,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/56c407c4157d.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/bc13042223f7.jpg"
     },
     {
       "id": "497b624a7593",
@@ -414,8 +299,48 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/497b624a7593.jpg"
+    },
+    {
+      "id": "3e5aaa3bdd8e",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "bullets": [
+        "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "Verified report tracked directly from official coverage on South African influencer Sbahle Mpisane, 33, found dead."
+      ],
+      "numbers": [
+        "33"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/3e5aaa3bdd8e.jpg"
+    },
+    {
+      "id": "835666c279d2",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "bullets": [
+        "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+        "Verified report tracked directly from official coverage on Love Is Blind South Africa fuels debate over paying bri."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/835666c279d2.jpg"
     },
     {
       "id": "c4188e4e8b81",
@@ -435,29 +360,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/c4188e4e8b81.jpg"
-    },
-    {
-      "id": "3e5aaa3bdd8e",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "bullets": [
-        "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "Verified report tracked directly from official coverage on South African influencer Sbahle Mpisane, 33, found dead."
-      ],
-      "numbers": [
-        "33"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/3e5aaa3bdd8e.jpg"
     },
     {
       "id": "e6bcf5089a14",
@@ -477,7 +381,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/e6bcf5089a14.jpg"
     },
     {
@@ -498,124 +402,148 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/4583b8471f49.jpg"
     },
     {
-      "id": "141acf653239",
-      "title": "Ghana's police deploy drones to tackle festive-season pickpockets",
-      "summary": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+      "id": "e36706507ae2",
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
       "bullets": [
-        "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
-        "Verified report tracked directly from official coverage on Ghana's police deploy drones to tackle festive-season p."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/141acf653239.jpg"
-    },
-    {
-      "id": "3a53eea1a1be",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "bullets": [
-        "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-        "Verified report tracked directly from official coverage on Ukrainians fear renewed attacks as Christmas ceasefire ."
+        "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+        "Verified report tracked directly from official coverage on King Charles warns of technology’s potential for harm i."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/3a53eea1a1be.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/e36706507ae2.jpg"
     },
     {
-      "id": "55b19c0fc2ca",
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "id": "1fa1525bf16b",
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran&#039;s navy says mines set two tankers ablaze near Hormuz.",
       "bullets": [
-        "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-        "Verified report tracked directly from official coverage on As Trump again threatens Iran, what are the war’s prosp."
+        "An air attack hits a Houthi-run Yemen fuel port as Iran&#039;s navy says mines set two tankers ablaze near Hormuz.",
+        "Verified report tracked directly from official coverage on Iran war live: Air strike hits vessel at Yemen’s Houthi."
       ],
       "numbers": [
-        "2027"
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/55b19c0fc2ca.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/1fa1525bf16b.jpg"
     },
     {
-      "id": "411e23dc2c95",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "id": "269ffeb097f8",
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "summary": "This is the first time since 2019 that the Turkish enclave&#039;s president and prime minister are aligned on reunification.",
       "bullets": [
-        "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-        "Verified report tracked directly from official coverage on Pakistan shuts Al Jazeera bureau in Islamabad."
+        "This is the first time since 2019 that the Turkish enclave&#039;s president and prime minister are aligned on reunification.",
+        "Verified report tracked directly from official coverage on Pro-unification parties agree to form Northern Cyprus g."
       ],
-      "numbers": [],
+      "numbers": [
+        "2019",
+        "039"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/411e23dc2c95.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/269ffeb097f8.jpg"
     },
     {
-      "id": "4275aff87efc",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "summary": "Israeli strikes leave widespread destruction across Gaza",
+      "id": "3703d4293f0b",
+      "title": "AI Disaster Deadlines",
+      "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
       "bullets": [
-        "Israeli strikes leave widespread destruction across Gaza",
-        "Verified report tracked directly from official coverage on Israeli strikes leave widespread destruction across Gaz."
+        "Four powerful people put a date on an AI disaster, all within two weeks.",
+        "Verified report tracked directly from official coverage on AI Disaster Deadlines."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/3703d4293f0b.jpg"
+    },
+    {
+      "id": "d0aa95a69f8a",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "summary": "Sao Paulo, country&#039;s most populous city, is also under heat alert, recording highest temperature in three years.",
+      "bullets": [
+        "Sao Paulo, country&#039;s most populous city, is also under heat alert, recording highest temperature in three years.",
+        "Verified report tracked directly from official coverage on Brazil swelters on Christmas Day as Rio hits its highes."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/4275aff87efc.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/d0aa95a69f8a.jpg"
     },
     {
-      "id": "e1caacbfb669",
-      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+      "id": "364042f8cb46",
+      "title": "ADC Ruling Leaves Atiku’s Ballot Status Unresolved",
+      "summary": "The ADC maintains that its nominations stand and says it instructed its lawyers to appeal to the Supreme Court and seek a stay of execution.",
       "bullets": [
-        "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
-        "Verified report tracked directly from official coverage on Trump says ‘MERRY CHRISTMAS’ while railing against crim."
+        "The ADC maintains that its nominations stand and says it instructed its lawyers to appeal to the Supreme Court and seek a stay of execution.",
+        "Verified report tracked directly from official coverage on ADC Ruling Leaves Atiku’s Ballot Status Unresolved."
       ],
       "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "region": "Global",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/e1caacbfb669.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/364042f8cb46.jpg"
+    },
+    {
+      "id": "163215b4997f",
+      "title": "[VIDEO] ‘We’ve Done Our Bit,’ Tunde Bakare Urges Youths To Speak Against Bad Governance",
+      "summary": "He also advised them to devise new approaches to achieve their objectives and recognise that strategies that worked in the past might no longer be effective.",
+      "bullets": [
+        "He also advised them to devise new approaches to achieve their objectives and recognise that strategies that worked in the past might no longer be effective.",
+        "Verified report tracked directly from official coverage on [VIDEO] ‘We’ve Done Our Bit,’ Tunde Bakare Urges Youths."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/25/video-weve-done-our-bit-tunde-bakare-urges-youths-to-speak-against-bad-governance/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/163215b4997f.jpg"
     },
     {
       "id": "2ca00dca6a8c",
@@ -635,7 +563,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/2ca00dca6a8c.jpg"
     },
     {
@@ -656,7 +584,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/bcce9e5848b9.jpg"
     },
     {
@@ -678,46 +606,70 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/2793bcf0d399.jpg"
     },
     {
-      "id": "7ba10e816fca",
-      "title": "Christmas: Shettima Reassures Nigerians Of FG’s Commitment To Security",
-      "summary": "Vice President Kashim Shettima also urged citizens to strengthen bonds of brotherhood, extend kindness to vulnerable people.",
+      "id": "b63e0dbb04df",
+      "title": "Christmas: Lawal greets Christians, urges prayers for peace in Zamfara",
+      "summary": "On Friday, the governor extended Christmas greetings to Christians in Zamfara State, describing the festive period as a time for reflection and a celebration of love, hope, faith, peace, humility, sacrifice and generosity.",
       "bullets": [
-        "Vice President Kashim Shettima also urged citizens to strengthen bonds of brotherhood, extend kindness to vulnerable people.",
-        "Verified report tracked directly from official coverage on Christmas: Shettima Reassures Nigerians Of FG’s Commitm."
+        "On Friday, the governor extended Christmas greetings to Christians in Zamfara State, describing the festive period as a time for reflection and a celebration of love, hope, faith, peace, humility, sacrifice and generosity.",
+        "Verified report tracked directly from official coverage on Christmas: Lawal greets Christians, urges prayers for p."
       ],
       "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/christmas-shettima-reassures-nigerians-of-fgs-commitment-to-security/",
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/934866-christmas-lawal-greets-christians-urges-prayers-for-peace-in-zamfara.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/7ba10e816fca.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/b63e0dbb04df.jpg"
     },
     {
-      "id": "1440795e3542",
-      "title": "Tinubu Condoles With Cross River Over Christmas Palliative Distribution Stampede",
-      "summary": "The President assured the government and people of Cross River State of his solidarity and support during this difficult period.",
+      "id": "c2464428ed67",
+      "title": "‘My administration spent over N38bn in Anka LGA,’ Lawal reveals at rally",
+      "summary": "The governor described Anka as one of the local government areas that voted massively for him in the 2023 general election, adding that their relationship had remained cordial ever since.",
       "bullets": [
-        "The President assured the government and people of Cross River State of his solidarity and support during this difficult period.",
-        "Verified report tracked directly from official coverage on Tinubu Condoles With Cross River Over Christmas Palliat."
+        "The governor described Anka as one of the local government areas that voted massively for him in the 2023 general election, adding that their relationship had remained cordial ever since.",
+        "Verified report tracked directly from official coverage on ‘My administration spent over N38bn in Anka LGA,’ Lawal."
       ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/25/tinubu-condoles-with-cross-river-over-christmas-palliative-distribution-stampede/",
+      "numbers": [
+        "38",
+        "2023"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/934865-my-administration-spent-over-n38bn-in-anka-lga-lawal-reveals-at-rally.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
-      "image": "images/1440795e3542.jpg"
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/c2464428ed67.jpg"
+    },
+    {
+      "id": "ce4e88557dbf",
+      "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians",
+      "summary": "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another.",
+      "bullets": [
+        "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another.",
+        "Verified report tracked directly from official coverage on Take the peace of Christmas into 2027 election, Mbah ch."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/ce4e88557dbf.jpg"
     },
     {
       "id": "e7799e488133",
@@ -737,8 +689,73 @@
       "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-25T20:58:42.355708+00:00",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
       "image": "images/e7799e488133.jpg"
+    },
+    {
+      "id": "de001588adf8",
+      "title": "2027 Politics Watch: Atiku’s nomination hangs in balance, seven governors survive suit",
+      "summary": "President Bola Tinubu assured Nigerians of better days ahead in his Christmas message, while opposition campaigns raised concerns over living costs.",
+      "bullets": [
+        "President Bola Tinubu assured Nigerians of better days ahead in his Christmas message, while opposition campaigns raised concerns over living costs.",
+        "Verified report tracked directly from official coverage on 2027 Politics Watch: Atiku’s nomination hangs in balanc."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/934812-2027-politics-watch-atikus-nomination-hangs-in-balance-seven-governors-survive-suit.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/de001588adf8.jpg"
+    },
+    {
+      "id": "60288d3e8e80",
+      "title": "Fear, heartbreak and glory: Nigerian sport’s roller-coaster 2026",
+      "summary": "Nigerian sport 2026 review: Anthony Joshua's recovery, Chinonso Obi's stabbing, bus crashes, NPFL violence and Super Eagles' AFCON 2027 qualifying struggle Read More: https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/",
+      "bullets": [
+        "Nigerian sport 2026 review: Anthony Joshua's recovery, Chinonso Obi's stabbing, bus crashes, NPFL violence and Super Eagles' AFCON 2027 qualifying struggle Read More: https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/",
+        "Verified report tracked directly from official coverage on Fear, heartbreak and glory: Nigerian sport’s roller-coa."
+      ],
+      "numbers": [
+        "2026",
+        "2027"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/60288d3e8e80.jpg"
+    },
+    {
+      "id": "d202187181ab",
+      "title": "2027: Yobe parties sign peace pact",
+      "summary": "Yobe peace pact: 20 political parties sign a charter in Damaturu to prevent illicit drug use and youth thuggery in the 2027 general elections. Read More: https://punchng.com/2027-yobe-parties-sign-peace-pact/",
+      "bullets": [
+        "Yobe peace pact: 20 political parties sign a charter in Damaturu to prevent illicit drug use and youth thuggery in the 2027 general elections.",
+        "Read More: https://punchng.com/2027-yobe-parties-sign-peace-pact/"
+      ],
+      "numbers": [
+        "2027",
+        "20"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/2027-yobe-parties-sign-peace-pact/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-26T00:54:58.649880+00:00",
+      "image": "images/d202187181ab.jpg"
     }
   ]
 }
