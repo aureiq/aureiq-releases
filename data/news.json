@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-27T02:05:00.907381+00:00",
+  "updated_at": "2026-12-27T09:36:56.680899+00:00",
   "count": 45,
   "stories": [
     {
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/743f08e2f552.jpg"
     },
     {
@@ -40,7 +40,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/0d1e71272f59.jpg"
     },
     {
@@ -59,7 +59,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/7f38968892a4.jpg"
     },
     {
@@ -78,7 +78,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/ca1f4de30e4f.jpg"
     },
     {
@@ -97,7 +97,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/43be38d1ce8e.jpg"
     },
     {
@@ -118,7 +118,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -141,7 +141,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -164,7 +164,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -185,7 +185,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -206,8 +206,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "2ccc1268ccdb",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "27",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/2ccc1268ccdb.jpg"
     },
     {
       "id": "d1ea2994b967",
@@ -229,7 +252,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/d1ea2994b967.jpg"
     },
     {
@@ -253,7 +276,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -272,7 +295,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -295,40 +318,16 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
-      "id": "2911c18acaa9",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-      "bullets": [
-        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
-        "21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams."
-      ],
-      "numbers": [
-        "5111",
-        "5124",
-        "21",
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/2911c18acaa9.jpg"
-    },
-    {
-      "id": "0c3f39f49e62",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "id": "e2d5c947955a",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "bullets": [
         "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "Verified report tracked directly from official coverage on Hezbollah's top military commander targeted in air stri."
+        "Verified report tracked directly from official coverage on Hezbollah's top military commander killed in Israeli ai."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -338,16 +337,16 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/0c3f39f49e62.jpg"
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/e2d5c947955a.jpg"
     },
     {
       "id": "839a8f8a16e8",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "bullets": [
         "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "Verified report tracked directly from official coverage on Scores injured as Pro-Netanyahu protesters clash with I."
+        "Verified report tracked directly from official coverage on Scores injured as pro-Netanyahu protesters clash with I."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -357,8 +356,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/839a8f8a16e8.jpg"
+    },
+    {
+      "id": "c40bf27dd24a",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "bullets": [
+        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+        "Verified report tracked directly from official coverage on US ambassador says Cuba's regime is 'shaky' as military."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/c40bf27dd24a.jpg"
     },
     {
       "id": "8c2e3fe129e3",
@@ -378,7 +396,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/8c2e3fe129e3.jpg"
     },
     {
@@ -397,27 +415,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/59d99f598d21.jpg"
     },
     {
-      "id": "914540188e0a",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "id": "13d990560ed9",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
       "bullets": [
-        "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "Verified report tracked directly from official coverage on Turkey put Hamas chief under protection over Israel ass."
+        "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+        "Verified report tracked directly from official coverage on Nine people killed in crush at Cameroon stadium before ."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/914540188e0a.jpg"
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/13d990560ed9.jpg"
     },
     {
       "id": "a5a91e6fa084",
@@ -435,30 +453,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/a5a91e6fa084.jpg"
-    },
-    {
-      "id": "ae098e097b86",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "bullets": [
-        "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-        "Verified report tracked directly from official coverage on Crowd crush kills 21 people waiting for food and Christ."
-      ],
-      "numbers": [
-        "21",
-        "19"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/ae098e097b86.jpg"
     },
     {
       "id": "889b7ca51a62",
@@ -478,8 +474,30 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/889b7ca51a62.jpg"
+    },
+    {
+      "id": "ae098e097b86",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "bullets": [
+        "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+        "Verified report tracked directly from official coverage on Crowd crush kills 21 people waiting for food and Christ."
+      ],
+      "numbers": [
+        "21",
+        "19"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/ae098e097b86.jpg"
     },
     {
       "id": "835666c279d2",
@@ -497,128 +515,151 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/835666c279d2.jpg"
     },
     {
-      "id": "25f76002c693",
-      "title": "Bavuma battles before England dismiss SA for 247",
-      "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "id": "410e01b30083",
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
       "bullets": [
-        "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "Verified report tracked directly from official coverage on Bavuma battles before England dismiss SA for 247."
+        "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+        "Verified report tracked directly from official coverage on Photos: Chaos lingers at Beirut airport despite road re."
       ],
-      "numbers": [
-        "247"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/25f76002c693.jpg"
-    },
-    {
-      "id": "931454b945ad",
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-      "bullets": [
-        "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-        "Verified report tracked directly from official coverage on Beirut airport to suspend flights as Hezbollah stages l."
-      ],
-      "numbers": [
-        "36"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/931454b945ad.jpg"
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/410e01b30083.jpg"
     },
     {
-      "id": "fac3349ba1b8",
-      "title": "Clashes erupt at anti-government protests in Israel",
-      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "id": "6017af10ce80",
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+      "summary": "Italian goalkeeper&#039;s mistake against Newcastle is his sixth error to lead directly to a goal this season.",
       "bullets": [
-        "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-        "Verified report tracked directly from official coverage on Clashes erupt at anti-government protests in Israel."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/fac3349ba1b8.jpg"
-    },
-    {
-      "id": "f6fa7ce83e33",
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-      "bullets": [
-        "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-        "Verified report tracked directly from official coverage on Arab bus driver attacked by group of yeshiva Jews."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/f6fa7ce83e33.jpg"
-    },
-    {
-      "id": "da87068d9011",
-      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-      "bullets": [
-        "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-        "Verified report tracked directly from official coverage on Dominican Republic seizes Cuba-bound fuel shipment."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/da87068d9011.jpg"
-    },
-    {
-      "id": "c7f0e216c2b3",
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "summary": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
-      "bullets": [
-        "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
-        "Verified report tracked directly from official coverage on Iran war live: Israel claims killing Hezbollah official."
+        "Italian goalkeeper&#039;s mistake against Newcastle is his sixth error to lead directly to a goal this season.",
+        "Verified report tracked directly from official coverage on City boss Maresca concedes error-prone keeper Donnarumm."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/6017af10ce80.jpg"
+    },
+    {
+      "id": "8aa2bb9a1261",
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "summary": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+      "bullets": [
+        "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+        "Verified report tracked directly from official coverage on Las Vegas continues sporting transformation with NBA ex."
+      ],
+      "numbers": [
+        "20"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "region": "Global",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/8aa2bb9a1261.jpg"
+    },
+    {
+      "id": "b5016320946b",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+      "bullets": [
+        "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+        "Verified report tracked directly from official coverage on Crowd crushes at Christmas charity events kill dozens i."
+      ],
+      "numbers": [
+        "39"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "region": "Nigeria",
       "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/b5016320946b.jpg"
+    },
+    {
+      "id": "f7b71d308d09",
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "summary": "UN migration agency says 5,000 people flee the town in a single day.",
+      "bullets": [
+        "UN migration agency says 5,000 people flee the town in a single day.",
+        "Verified report tracked directly from official coverage on Thousands flee Sudan’s Gallabat as army, RSF battle nea."
+      ],
+      "numbers": [
+        "5,000"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/f7b71d308d09.jpg"
+    },
+    {
+      "id": "198defa1fb39",
+      "title": "Nine Women Die In Stampede At French Rapper Tiakola’s Concert In Cameroon",
+      "summary": "Outside the venue, young concertgoers described the scenes of panic they had witnessed.",
+      "bullets": [
+        "Outside the venue, young concertgoers described the scenes of panic they had witnessed.",
+        "Verified report tracked directly from official coverage on Nine Women Die In Stampede At French Rapper Tiakola’s C."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/nine-women-die-in-stampede-at-french-rapper-tiakolas-concert-in-cameroon/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/198defa1fb39.jpg"
+    },
+    {
+      "id": "061fdaa84279",
+      "title": "11 Confirmed Dead, 11 Hospitalised As Stampede Rocks Ebonyi",
+      "summary": "Police Public Relations Officer in the state, SP Joshua Ukandu, noted that operatives of the Ebonyi State Police Command have been deployed to the scene to conduct an on-the-spot assessment and unravel the exact cause of the stampede.",
+      "bullets": [
+        "Police Public Relations Officer in the state, SP Joshua Ukandu, noted that operatives of the Ebonyi State Police Command have been deployed to the scene to conduct an on-the-spot assessment and unravel the exact cause of the stampede.",
+        "Verified report tracked directly from official coverage on 11 Confirmed Dead, 11 Hospitalised As Stampede Rocks Eb."
+      ],
+      "numbers": [
+        "11"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/11-confirmed-dead-11-hospitalised-as-stampede-rocks-ebonyi/",
+      "region": "Nigeria",
+      "category": "Health",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/c7f0e216c2b3.jpg"
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/061fdaa84279.jpg"
     },
     {
       "id": "c26029a594ad",
@@ -636,9 +677,9 @@
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/c26029a594ad.jpg"
     },
     {
@@ -657,7 +698,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/2ee0b8586ca0.jpg"
     },
     {
@@ -676,65 +717,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
       "image": "images/bf2364c5d49b.jpg"
     },
     {
-      "id": "652afef2f7a8",
-      "title": "[VIDEO] IK Ogbonna Pushes For Stronger Structures To Prevent Intellectual Theft In Nollywood",
-      "summary": "The nollywood actor called for clear regulations and penalties, arguing that intellectual property theft should be treated as a criminal offence.",
+      "id": "c514d24415cb",
+      "title": "JUST IN: Obinna: ‘I’ve never had sexual relations with any man’ – Pastor Bolaji Idowu",
+      "summary": "The cleric addressed his congregation on Sunday morning, a day after honouring an invitation from the Lagos State Police Command",
       "bullets": [
-        "The nollywood actor called for clear regulations and penalties, arguing that intellectual property theft should be treated as a criminal offence.",
-        "Verified report tracked directly from official coverage on [VIDEO] IK Ogbonna Pushes For Stronger Structures To Pr."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/ik-ogbonna-pushes-for-stronger-structures-to-prevent-intellectual-theft-in-nollywood/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/652afef2f7a8.jpg"
-    },
-    {
-      "id": "fcdbefa675ba",
-      "title": "Brighton Trash Fulham 4-0, Move To Second Place",
-      "summary": "Brighton have never won a major trophy but have emerged as the closest challengers to defending champions Arsenal with the Gunners' other rivals struggling for consistency.",
-      "bullets": [
-        "Brighton have never won a major trophy but have emerged as the closest challengers to defending champions Arsenal with the Gunners' other rivals struggling for consistency.",
-        "Verified report tracked directly from official coverage on Brighton Trash Fulham 4-0, Move To Second Place."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/26/brighton-trash-fulham-4-0-move-to-second-place/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/fcdbefa675ba.jpg"
-    },
-    {
-      "id": "2702e960e44f",
-      "title": "EPL: Ajayi enjoys Liverpool draw; Iwobi, Bassey suffer Boxing Day defeat",
-      "summary": "Semi Ajayi helped Hull City extend their unbeaten home run with a draw against Liverpool. Meanwhile, Alex Iwobi and Calvin Bassey endured a difficult afternoon as Fulham lost heavily to Brighton",
-      "bullets": [
-        "Semi Ajayi helped Hull City extend their unbeaten home run with a draw against Liverpool.",
-        "Meanwhile, Alex Iwobi and Calvin Bassey endured a difficult afternoon as Fulham lost heavily to Brighton"
+        "The cleric addressed his congregation on Sunday morning, a day after honouring an invitation from the Lagos State Police Command",
+        "Verified report tracked directly from official coverage on JUST IN: Obinna: ‘I’ve never had sexual relations with ."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/935032-epl-ajayi-enjoys-liverpool-draw-iwobi-bassey-suffer-boxing-day-defeat.html",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935059-just-in-obinna-ive-never-had-sexual-relations-with-any-man-pastor-bolaji-idowu.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T02:05:00.907381+00:00",
-      "image": "images/2702e960e44f.jpg"
+      "published_at": "2026-12-27T09:36:56.680899+00:00",
+      "image": "images/c514d24415cb.jpg"
     }
   ]
 }
