@@ -1,8 +1,105 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-27T16:43:26.708403+00:00",
-  "count": 40,
+  "updated_at": "2026-12-27T21:10:25.002832+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "c8f6680aaf12",
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+      "bullets": [
+        "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+        "Verified report tracked directly from official coverage on Escalating violence forces thousands to flee in Sudan."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/c8f6680aaf12.jpg"
+    },
+    {
+      "id": "5ea67052169b",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "bullets": [
+        "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+        "Verified report tracked directly from official coverage on ‘My baby cries day and night’: Mothers go hungry as fam."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/5ea67052169b.jpg"
+    },
+    {
+      "id": "743f08e2f552",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "bullets": [
+        "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+        "Verified report tracked directly from official coverage on ‘It is never the same work’: The field veterans behind ."
+      ],
+      "numbers": [
+        "22"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/743f08e2f552.jpg"
+    },
+    {
+      "id": "0d1e71272f59",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+      "bullets": [
+        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/0d1e71272f59.jpg"
+    },
+    {
+      "id": "7f38968892a4",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+      "bullets": [
+        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/7f38968892a4.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +118,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +141,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +164,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +185,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +206,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -132,7 +229,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/2ccc1268ccdb.jpg"
     },
     {
@@ -155,7 +252,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/d1ea2994b967.jpg"
     },
     {
@@ -179,7 +276,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -198,7 +295,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -221,16 +318,16 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
-      "id": "dc0379a7ad49",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "id": "cd7a83eb520f",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "bullets": [
         "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "Verified report tracked directly from official coverage on Funeral taking place for Hezbollah commander killed in ."
+        "Verified report tracked directly from official coverage on Funeral held for Hezbollah commander killed in Israeli ."
       ],
       "numbers": [],
       "source": "BBC World",
@@ -238,10 +335,31 @@
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/dc0379a7ad49.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/cd7a83eb520f.jpg"
+    },
+    {
+      "id": "befc3f67abe5",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "bullets": [
+        "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "Verified report tracked directly from official coverage on Serbia's student-led movement declares victory in presi."
+      ],
+      "numbers": [
+        "83.7%"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/befc3f67abe5.jpg"
     },
     {
       "id": "c40bf27dd24a",
@@ -259,27 +377,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/c40bf27dd24a.jpg"
-    },
-    {
-      "id": "839a8f8a16e8",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "bullets": [
-        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "Verified report tracked directly from official coverage on Scores injured as pro-Netanyahu protesters clash with I."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/839a8f8a16e8.jpg"
     },
     {
       "id": "1e704f379414",
@@ -300,7 +399,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/1e704f379414.jpg"
     },
     {
@@ -322,7 +421,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/1113f4cd59ef.jpg"
     },
     {
@@ -341,9 +440,9 @@
       "region": "Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/a1ab7f9c6055.jpg"
     },
     {
@@ -362,7 +461,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/a5a91e6fa084.jpg"
     },
     {
@@ -383,8 +482,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/889b7ca51a62.jpg"
+    },
+    {
+      "id": "35d318130c7a",
+      "title": "Atkinson keeps England alive in gripping Test",
+      "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "bullets": [
+        "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+        "Verified report tracked directly from official coverage on Atkinson keeps England alive in gripping Test."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/35d318130c7a.jpg"
     },
     {
       "id": "ae098e097b86",
@@ -405,348 +523,231 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
       "image": "images/ae098e097b86.jpg"
     },
     {
-      "id": "835666c279d2",
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "id": "4e8069cdd047",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
       "bullets": [
-        "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-        "Verified report tracked directly from official coverage on Love Is Blind South Africa fuels debate over paying bri."
+        "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+        "Verified report tracked directly from official coverage on Houthis launch 14 ballistic missiles, drones towards Ye."
+      ],
+      "numbers": [
+        "14"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/4e8069cdd047.jpg"
+    },
+    {
+      "id": "9a56e1522818",
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "summary": "He has pledged to end their activities within six months.",
+      "bullets": [
+        "He has pledged to end their activities within six months.",
+        "Verified report tracked directly from official coverage on Can Iraq’s PM bring armed factions under government con."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/9a56e1522818.jpg"
+    },
+    {
+      "id": "5eb470d78505",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "bullets": [
+        "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+        "Verified report tracked directly from official coverage on Sudan declares Ethiopia an aggressor state over alleged."
+      ],
+      "numbers": [
+        "25"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
       "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/835666c279d2.jpg"
-    },
-    {
-      "id": "eb94915053da",
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-      "bullets": [
-        "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-        "Verified report tracked directly from official coverage on Gaza’s displaced children share their wishes for 2027."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/eb94915053da.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/5eb470d78505.jpg"
     },
     {
-      "id": "8a61858ff92d",
-      "title": "Russian attacks kill at least 12 across Ukraine",
-      "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "id": "c83bef2dd9c9",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
       "bullets": [
-        "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-        "Verified report tracked directly from official coverage on Russian attacks kill at least 12 across Ukraine."
-      ],
-      "numbers": [
-        "12"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/8a61858ff92d.jpg"
-    },
-    {
-      "id": "01f7ccb0ec4e",
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "summary": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-      "bullets": [
-        "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-        "Verified report tracked directly from official coverage on Hezbollah holds funeral for commander killed in Israeli."
+        "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+        "Verified report tracked directly from official coverage on CARICOM offers to mediate between Cuba and the US amid ."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/01f7ccb0ec4e.jpg"
-    },
-    {
-      "id": "1efc21b922c7",
-      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "summary": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-      "bullets": [
-        "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-        "Verified report tracked directly from official coverage on El Nino floods cause destruction across Paraguay, Brazi."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/1efc21b922c7.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/c83bef2dd9c9.jpg"
     },
     {
-      "id": "29fc90acb6b7",
-      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "summary": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
+      "id": "c701ece419c6",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
       "bullets": [
-        "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-        "Verified report tracked directly from official coverage on ‘US pressure on Cuba is causing enormous mental health ."
+        "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+        "Verified report tracked directly from official coverage on Manchester United beat Nottingham Forest 2-0 to move ou."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
       "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/29fc90acb6b7.jpg"
-    },
-    {
-      "id": "1655e4678935",
-      "title": "Six Dead, Three Missing After Boat Sinks Off Ecuador",
-      "summary": "The boat, which was carrying passengers, sank Saturday night in rough seas in the Pacific Ocean off the northwestern province of Esmeraldas, Ecuador's national emergency response service, ECU 911, said.",
-      "bullets": [
-        "The boat, which was carrying passengers, sank Saturday night in rough seas in the Pacific Ocean off the northwestern province of Esmeraldas, Ecuador's national emergency response service, ECU 911, said.",
-        "Verified report tracked directly from official coverage on Six Dead, Three Missing After Boat Sinks Off Ecuador."
-      ],
-      "numbers": [
-        "911"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/six-dead-three-missing-after-boat-sinks-off-ecuador/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/1655e4678935.jpg"
-    },
-    {
-      "id": "b4e3280eabfb",
-      "title": "IGP Warns Against Unregulated Giveaways After Deadly Stampedes In Three States",
-      "summary": "The police chief said that giving and gathering should bring joy rather than grief, stressing that his warning was not intended to discourage acts of generosity but to prevent avoidable deaths.",
-      "bullets": [
-        "The police chief said that giving and gathering should bring joy rather than grief, stressing that his warning was not intended to discourage acts of generosity but to prevent avoidable deaths.",
-        "Verified report tracked directly from official coverage on IGP Warns Against Unregulated Giveaways After Deadly St."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/igp-warns-against-unregulated-giveaways-after-deadly-stampedes-in-three-states/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/b4e3280eabfb.jpg"
-    },
-    {
-      "id": "d931a7cda58c",
-      "title": "Ebonyi Stampede: Governor Nwifuru Condoles Families, Urges Better Safety Measures At Public Gatherings",
-      "summary": "The governor said the incident should serve as a reminder of the importance of adequate crowd management and safety arrangements at public gatherings.",
-      "bullets": [
-        "The governor said the incident should serve as a reminder of the importance of adequate crowd management and safety arrangements at public gatherings.",
-        "Verified report tracked directly from official coverage on Ebonyi Stampede: Governor Nwifuru Condoles Families, Ur."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/ebonyi-stampede-governor-nwifuru-condoles-families-urges-better-safety-measures-at-public-gatherings/",
-      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/d931a7cda58c.jpg"
-    },
-    {
-      "id": "58efb28cd172",
-      "title": "ISS Astronauts Undertake Second Spacewalk To Replace Cooling Pump",
-      "summary": "Sunday's sortie marked the 288th spacewalk humans have undertaken to build, upgrade or repair the orbiting laboratory.",
-      "bullets": [
-        "Sunday's sortie marked the 288th spacewalk humans have undertaken to build, upgrade or repair the orbiting laboratory.",
-        "Verified report tracked directly from official coverage on ISS Astronauts Undertake Second Spacewalk To Replace Co."
-      ],
-      "numbers": [
-        "288"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump/",
-      "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/58efb28cd172.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/c701ece419c6.jpg"
     },
     {
-      "id": "0b03be46641b",
-      "title": "Serbia Votes For President In Shadow Of Deadly Factory Blast",
-      "summary": "If no candidate secures more than 50 percent of the votes cast, the two leading contenders will face each other in a run-off.",
+      "id": "da16e3ae8f07",
+      "title": "Two Dead, Four Injured In Engine Oil Drum Explosion In Kano",
+      "summary": "The fire was reportedly triggered by the explosion of a large drum containing engine oil, putting six people at risk.",
       "bullets": [
-        "If no candidate secures more than 50 percent of the votes cast, the two leading contenders will face each other in a run-off.",
-        "Verified report tracked directly from official coverage on Serbia Votes For President In Shadow Of Deadly Factory ."
+        "The fire was reportedly triggered by the explosion of a large drum containing engine oil, putting six people at risk.",
+        "Verified report tracked directly from official coverage on Two Dead, Four Injured In Engine Oil Drum Explosion In ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/two-dead-four-injured-in-engine-oil-drum-explosion-in-kano/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/da16e3ae8f07.jpg"
+    },
+    {
+      "id": "9706b25e432b",
+      "title": "Man Utd Beat Forest To Climb Out Of Premier League Relegation Zone",
+      "summary": "United sat bottom of the table on Christmas Day for the first time since 1936.",
+      "bullets": [
+        "United sat bottom of the table on Christmas Day for the first time since 1936.",
+        "Verified report tracked directly from official coverage on Man Utd Beat Forest To Climb Out Of Premier League Rele."
       ],
       "numbers": [
-        "50 percent"
+        "1936"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/serbia-votes-for-president-in-shadow-of-deadly-factory-blast/",
+      "source_url": "https://www.channelstv.com/2026/12/27/man-utd-beat-forest-to-climb-out-of-premier-league-relegation-zone/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/0b03be46641b.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/9706b25e432b.jpg"
     },
     {
-      "id": "3fb3271fb419",
-      "title": "2027: Why Tinubu will win in Northern Nigeria — ex-Governor",
-      "summary": "The former Katsina governor, who backed Atiku Abubakar in 2023, speaks on President Bola Tinubu's reelection prospects",
+      "id": "79bd57c5b2c4",
+      "title": "Nigerian Politics in 2026: The Politics of Power",
+      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027. A Channels Television Special Report &#124; Part One.",
       "bullets": [
-        "The former Katsina governor, who backed Atiku Abubakar in 2023, speaks on President Bola Tinubu's reelection prospects",
-        "Verified report tracked directly from official coverage on 2027: Why Tinubu will win in Northern Nigeria — ex-Gove."
+        "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.",
+        "A Channels Television Special Report &#124; Part One."
       ],
       "numbers": [
+        "2026",
         "2027",
-        "2023"
+        "124"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/politics/935105-2027-why-tinubu-will-win-in-northern-nigeria-ex-governor.html",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/3fb3271fb419.jpg"
-    },
-    {
-      "id": "446ed14f7238",
-      "title": "Otu briefs Tinubu on deadly stampede",
-      "summary": "The Cross River governor said the president directed him to investigate the tragedy and consider additional support for those affected.",
-      "bullets": [
-        "The Cross River governor said the president directed him to investigate the tragedy and consider additional support for those affected.",
-        "Verified report tracked directly from official coverage on Otu briefs Tinubu on deadly stampede."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/south-south-regional/935102-otu-briefs-tinubu-on-deadly-stampede.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/446ed14f7238.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/79bd57c5b2c4.jpg"
     },
     {
-      "id": "ff67df46f9df",
-      "title": "12 killed during stampede as Ebonyi residents struggle for Christmas rice",
-      "summary": "PREMIUM TIMES gathered that the incident occurred on Saturday at Nsurakpa, a village in Ezzangbo Community in Ojukwu Local Government Area of the South-east state.",
+      "id": "3486d664dee9",
+      "title": "2027: ADC Warns Tinubu Against Alleged Moves To Block Atiku, Other Candidates",
+      "summary": "The ADC said it had received what it described as credible intelligence that Tinubu had been advised that \"heavens will not fall\" if his administration moved against the opposition party's candidates.",
       "bullets": [
-        "PREMIUM TIMES gathered that the incident occurred on Saturday at Nsurakpa, a village in Ezzangbo Community in Ojukwu Local Government Area of the South-east state.",
-        "Verified report tracked directly from official coverage on 12 killed during stampede as Ebonyi residents struggle ."
-      ],
-      "numbers": [
-        "12"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/ff67df46f9df.jpg"
-    },
-    {
-      "id": "8bb5b70d2513",
-      "title": "Nine women killed in stampede at concert in Cameroon",
-      "summary": "Witnesses said panic and overcrowding broke out as concertgoers struggled to enter the stadium, according to the BBC.",
-      "bullets": [
-        "Witnesses said panic and overcrowding broke out as concertgoers struggled to enter the stadium, according to the BBC.",
-        "Verified report tracked directly from official coverage on Nine women killed in stampede at concert in Cameroon."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/foreign/935093-nine-women-killed-in-stampede-at-concert-in-cameroon.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/8bb5b70d2513.jpg"
-    },
-    {
-      "id": "c8807cb0b1d2",
-      "title": "‘I have so much respect for this group’: Aluko reflects on historic EPL debut",
-      "summary": "Sone Aluko began his interim spell as Ipswich Town manager with a goalless draw against Brentford, becoming the first Nigerian to manage a team in a Premier League match.",
-      "bullets": [
-        "Sone Aluko began his interim spell as Ipswich Town manager with a goalless draw against Brentford, becoming the first Nigerian to manage a team in a Premier League match.",
-        "Verified report tracked directly from official coverage on ‘I have so much respect for this group’: Aluko reflects."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/935089-i-have-so-much-respect-for-this-group-aluko-reflects-on-historic-epl-debut.html",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/c8807cb0b1d2.jpg"
-    },
-    {
-      "id": "9c036c72cdde",
-      "title": "2027: Publicise Tinubu’s achievements, SGF urges ministers",
-      "summary": "SGF George Akume urges ministers and FEC members to publicise Tinubu's achievements, saying effective communication will strengthen public confidence. Read More: https://punchng.com/2027-publicise-tinubus-achievements-sgf-urges-ministers/",
-      "bullets": [
-        "SGF George Akume urges ministers and FEC members to publicise Tinubu's achievements, saying effective communication will strengthen public confidence.",
-        "Read More: https://punchng.com/2027-publicise-tinubus-achievements-sgf-urges-ministers/"
+        "The ADC said it had received what it described as credible intelligence that Tinubu had been advised that \"heavens will not fall\" if his administration moved against the opposition party's candidates.",
+        "Verified report tracked directly from official coverage on 2027: ADC Warns Tinubu Against Alleged Moves To Block A."
       ],
       "numbers": [
         "2027"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/2027-publicise-tinubus-achievements-sgf-urges-ministers/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/2027-adc-warns-tinubu-against-alleged-moves-to-block-atiku-other-candidates/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/3486d664dee9.jpg"
+    },
+    {
+      "id": "4e4298a523b7",
+      "title": "Fubara Cautions Against Violence Ahead Of 2027 Elections In Rivers",
+      "summary": "He said the priority should be a peaceful electoral process and transition, with no loss of lives.",
+      "bullets": [
+        "He said the priority should be a peaceful electoral process and transition, with no loss of lives.",
+        "Verified report tracked directly from official coverage on Fubara Cautions Against Violence Ahead Of 2027 Election."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/fubara-cautions-against-violence-ahead-of-2027-elections-in-rivers/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T16:43:26.708403+00:00",
-      "image": "images/9c036c72cdde.jpg"
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/4e4298a523b7.jpg"
+    },
+    {
+      "id": "9c06890fb2db",
+      "title": "High airfares reflect airline costs, not failed economic policy – Budget Office DG",
+      "summary": "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares.",
+      "bullets": [
+        "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares.",
+        "Verified report tracked directly from official coverage on High airfares reflect airline costs, not failed economi."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "image": "images/9c06890fb2db.jpg"
     }
   ]
 }
