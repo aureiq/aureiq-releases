@@ -1,8 +1,105 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-26T22:31:42.188228+00:00",
-  "count": 40,
+  "updated_at": "2026-12-27T02:05:00.907381+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "743f08e2f552",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "bullets": [
+        "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+        "Verified report tracked directly from official coverage on ‘It is never the same work’: The field veterans behind ."
+      ],
+      "numbers": [
+        "22"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/743f08e2f552.jpg"
+    },
+    {
+      "id": "0d1e71272f59",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+      "bullets": [
+        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/0d1e71272f59.jpg"
+    },
+    {
+      "id": "7f38968892a4",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+      "bullets": [
+        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/7f38968892a4.jpg"
+    },
+    {
+      "id": "ca1f4de30e4f",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "bullets": [
+        "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+        "Verified report tracked directly from official coverage on UN rights chief ‘appalled’ by US plan to deport Somali ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "region": "West Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/ca1f4de30e4f.jpg"
+    },
+    {
+      "id": "43be38d1ce8e",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+      "bullets": [
+        "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
+        "Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/43be38d1ce8e.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +118,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +141,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +164,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +185,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +206,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -132,7 +229,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/d1ea2994b967.jpg"
     },
     {
@@ -156,7 +253,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -175,7 +272,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -198,7 +295,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -222,8 +319,46 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/2911c18acaa9.jpg"
+    },
+    {
+      "id": "0c3f39f49e62",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "bullets": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "Verified report tracked directly from official coverage on Hezbollah's top military commander targeted in air stri."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/0c3f39f49e62.jpg"
+    },
+    {
+      "id": "839a8f8a16e8",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "bullets": [
+        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "Verified report tracked directly from official coverage on Scores injured as Pro-Netanyahu protesters clash with I."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/839a8f8a16e8.jpg"
     },
     {
       "id": "8c2e3fe129e3",
@@ -243,7 +378,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/8c2e3fe129e3.jpg"
     },
     {
@@ -262,27 +397,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/59d99f598d21.jpg"
-    },
-    {
-      "id": "0c3f39f49e62",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "bullets": [
-        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "Verified report tracked directly from official coverage on Hezbollah's top military commander targeted in air stri."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/0c3f39f49e62.jpg"
     },
     {
       "id": "914540188e0a",
@@ -300,27 +416,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/914540188e0a.jpg"
     },
     {
-      "id": "19d9e7840904",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "id": "a5a91e6fa084",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
       "bullets": [
-        "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-        "Verified report tracked directly from official coverage on Hezbollah protests hit airport again after Christmas pa."
+        "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+        "Verified report tracked directly from official coverage on Party people - Nigerians find ways to enjoy 'Detty Dece."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/19d9e7840904.jpg"
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/a5a91e6fa084.jpg"
     },
     {
       "id": "ae098e097b86",
@@ -341,7 +457,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/ae098e097b86.jpg"
     },
     {
@@ -362,7 +478,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/889b7ca51a62.jpg"
     },
     {
@@ -381,7 +497,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/835666c279d2.jpg"
     },
     {
@@ -402,126 +518,107 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/25f76002c693.jpg"
     },
     {
-      "id": "c4188e4e8b81",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "id": "931454b945ad",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
       "bullets": [
-        "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-        "Verified report tracked directly from official coverage on The Nairobi roundabout home to 50 churches."
+        "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+        "Verified report tracked directly from official coverage on Beirut airport to suspend flights as Hezbollah stages l."
       ],
       "numbers": [
-        "50"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/c4188e4e8b81.jpg"
-    },
-    {
-      "id": "9c4d65b7aa6e",
-      "title": "Halal butchery in France faces online Islamophobic attacks",
-      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-      "bullets": [
-        "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-        "Verified report tracked directly from official coverage on Halal butchery in France faces online Islamophobic atta."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/9c4d65b7aa6e.jpg"
-    },
-    {
-      "id": "a612a75550dc",
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "bullets": [
-        "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-        "Verified report tracked directly from official coverage on Israel says it targeted Hezbollah’s chief of staff ‌in ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/a612a75550dc.jpg"
-    },
-    {
-      "id": "19e80836f95b",
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-      "bullets": [
-        "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-        "Verified report tracked directly from official coverage on Poland and Finland report new Russian military airspace."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/19e80836f95b.jpg"
-    },
-    {
-      "id": "55d06fbb519b",
-      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-      "bullets": [
-        "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-        "Verified report tracked directly from official coverage on Hand signal saves pregnant domestic abuse victim in the."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/55d06fbb519b.jpg"
-    },
-    {
-      "id": "55119239f85c",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-      "bullets": [
-        "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-        "Verified report tracked directly from official coverage on Mexico announces seizure of 1.2 tonnes of cocaine off P."
-      ],
-      "numbers": [
-        "1.2"
+        "36"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/55119239f85c.jpg"
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/931454b945ad.jpg"
+    },
+    {
+      "id": "fac3349ba1b8",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "bullets": [
+        "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+        "Verified report tracked directly from official coverage on Clashes erupt at anti-government protests in Israel."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/fac3349ba1b8.jpg"
+    },
+    {
+      "id": "f6fa7ce83e33",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "bullets": [
+        "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+        "Verified report tracked directly from official coverage on Arab bus driver attacked by group of yeshiva Jews."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/f6fa7ce83e33.jpg"
+    },
+    {
+      "id": "da87068d9011",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "bullets": [
+        "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+        "Verified report tracked directly from official coverage on Dominican Republic seizes Cuba-bound fuel shipment."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/da87068d9011.jpg"
+    },
+    {
+      "id": "c7f0e216c2b3",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "summary": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "bullets": [
+        "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+        "Verified report tracked directly from official coverage on Iran war live: Israel claims killing Hezbollah official."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/c7f0e216c2b3.jpg"
     },
     {
       "id": "c26029a594ad",
@@ -539,9 +636,9 @@
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/c26029a594ad.jpg"
     },
     {
@@ -560,7 +657,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/2ee0b8586ca0.jpg"
     },
     {
@@ -579,7 +676,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/bf2364c5d49b.jpg"
     },
     {
@@ -598,7 +695,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/652afef2f7a8.jpg"
     },
     {
@@ -617,133 +714,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
       "image": "images/fcdbefa675ba.jpg"
     },
     {
-      "id": "22bad609be9a",
-      "title": "2027 Elections: NPFL extends mid-season break to 14 February",
-      "summary": "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars.",
+      "id": "2702e960e44f",
+      "title": "EPL: Ajayi enjoys Liverpool draw; Iwobi, Bassey suffer Boxing Day defeat",
+      "summary": "Semi Ajayi helped Hull City extend their unbeaten home run with a draw against Liverpool. Meanwhile, Alex Iwobi and Calvin Bassey endured a difficult afternoon as Fulham lost heavily to Brighton",
       "bullets": [
-        "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars.",
-        "Verified report tracked directly from official coverage on 2027 Elections: NPFL extends mid-season break to 14 Feb."
+        "Semi Ajayi helped Hull City extend their unbeaten home run with a draw against Liverpool.",
+        "Meanwhile, Alex Iwobi and Calvin Bassey endured a difficult afternoon as Fulham lost heavily to Brighton"
       ],
-      "numbers": [
-        "2027",
-        "14"
-      ],
+      "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/935032-epl-ajayi-enjoys-liverpool-draw-iwobi-bassey-suffer-boxing-day-defeat.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/22bad609be9a.jpg"
-    },
-    {
-      "id": "aacf1f9a7efa",
-      "title": "Pakistan bans Al Jazeera from operating in its territory",
-      "summary": "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December.",
-      "bullets": [
-        "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December.",
-        "Verified report tracked directly from official coverage on Pakistan bans Al Jazeera from operating in its territor."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/foreign/world-foreign/935026-pakistan-bans-al-jazeera-from-operating-in-its-territory.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/aacf1f9a7efa.jpg"
-    },
-    {
-      "id": "315066c7246f",
-      "title": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
-      "summary": "At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections.",
-      "bullets": [
-        "At least 39 people died in Christmas gatherings in Calabar and Bauchi.",
-        "Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections."
-      ],
-      "numbers": [
-        "2027",
-        "39",
-        "180",
-        "2023"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/315066c7246f.jpg"
-    },
-    {
-      "id": "d5a837a3663f",
-      "title": "Bauchi Stampede: Governor declares three-day mourning, to cover burial costs",
-      "summary": "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased",
-      "bullets": [
-        "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased",
-        "Verified report tracked directly from official coverage on Bauchi Stampede: Governor declares three-day mourning, ."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/d5a837a3663f.jpg"
-    },
-    {
-      "id": "67281ce510f1",
-      "title": "How ex-Nigeria U-23 defender Stephen Bitok died during football training",
-      "summary": "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia.",
-      "bullets": [
-        "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia.",
-        "Verified report tracked directly from official coverage on How ex-Nigeria U-23 defender Stephen Bitok died during ."
-      ],
-      "numbers": [
-        "23",
-        "26"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/sports/football/935016-how-ex-nigeria-u-23-defender-stephen-bitok-died-during-football-training.html",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/67281ce510f1.jpg"
-    },
-    {
-      "id": "0f7ca486448e",
-      "title": "EPL: Haaland, Doku score as Man City beat Newcastle 2-1",
-      "summary": "Man City beat Newcastle 2-1 at St James' Park as Haaland and Doku score, moving back to second in the Premier League despite a Donnarumma error. Read More: https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/",
-      "bullets": [
-        "Man City beat Newcastle 2-1 at St James' Park as Haaland and Doku score, moving back to second in the Premier League despite a Donnarumma error.",
-        "Read More: https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-26T22:31:42.188228+00:00",
-      "image": "images/0f7ca486448e.jpg"
+      "published_at": "2026-12-27T02:05:00.907381+00:00",
+      "image": "images/2702e960e44f.jpg"
     }
   ]
 }
