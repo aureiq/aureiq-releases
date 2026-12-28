@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-28T01:47:44.287490+00:00",
-  "count": 45,
+  "updated_at": "2026-12-28T08:58:12.101090+00:00",
+  "count": 39,
   "stories": [
     {
       "id": "2f78f95df34c",
@@ -22,7 +22,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/2f78f95df34c.jpg"
     },
     {
@@ -41,7 +41,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/c8f6680aaf12.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/5ea67052169b.jpg"
     },
     {
@@ -81,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/743f08e2f552.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/0d1e71272f59.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,139 +209,65 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "2ccc1268ccdb",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "id": "bf0e3557a794",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "27",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/2ccc1268ccdb.jpg"
-    },
-    {
-      "id": "d1ea2994b967",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "26",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/d1ea2994b967.jpg"
-    },
-    {
-      "id": "5eb2170b5fe6",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "25",
-        "106",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/5eb2170b5fe6.jpg"
-    },
-    {
-      "id": "2833d4a5f0c9",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "bullets": [
-        "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-        "Verified report tracked directly from official coverage on NASA’s Hubble Telescope Spots Host Star Stripping Plane."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/2833d4a5f0c9.jpg"
-    },
-    {
-      "id": "0ba4333c0131",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "24",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/0ba4333c0131.jpg"
-    },
-    {
-      "id": "cd7a83eb520f",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "bullets": [
-        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "Verified report tracked directly from official coverage on Funeral held for Hezbollah commander killed in Israeli ."
+        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+        "Verified report tracked directly from official coverage on Trump says he will not sign bill that puts tight limits."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/cd7a83eb520f.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/bf0e3557a794.jpg"
+    },
+    {
+      "id": "e5b2ec217893",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "bullets": [
+        "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "Verified report tracked directly from official coverage on Singapore becomes first country to charge Megaspeed in ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/e5b2ec217893.jpg"
+    },
+    {
+      "id": "51f8dd71514e",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "bullets": [
+        "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "Verified report tracked directly from official coverage on Zelensky hails strike on Russia using only Ukrainian ba."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/51f8dd71514e.jpg"
     },
     {
       "id": "befc3f67abe5",
@@ -359,73 +285,50 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/befc3f67abe5.jpg"
     },
     {
-      "id": "c40bf27dd24a",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "id": "cb2c8d79cc36",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
       "bullets": [
-        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-        "Verified report tracked directly from official coverage on US ambassador says Cuba's regime is 'shaky' as military."
+        "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+        "Verified report tracked directly from official coverage on Organisers detained after 21 die at Tiakola concert cru."
+      ],
+      "numbers": [
+        "21"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/cb2c8d79cc36.jpg"
+    },
+    {
+      "id": "1574a52bfeaf",
+      "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+      "summary": "The diplomatic row comes amid escalating fighting along the border between the two countries.",
+      "bullets": [
+        "The diplomatic row comes amid escalating fighting along the border between the two countries.",
+        "Verified report tracked directly from official coverage on Sudan accuses Ethiopia of backing paramilitary RSF figh."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/c40bf27dd24a.jpg"
-    },
-    {
-      "id": "1e704f379414",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "bullets": [
-        "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-        "Verified report tracked directly from official coverage on El Niño-linked heatwave in Bolivia kills 13, president ."
-      ],
-      "numbers": [
-        "13",
-        "40"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/1e704f379414.jpg"
-    },
-    {
-      "id": "1113f4cd59ef",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "bullets": [
-        "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-        "Verified report tracked directly from official coverage on Record Himalayan snow and rain raises threat of avalanc."
-      ],
-      "numbers": [
-        "12",
-        "48"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/1113f4cd59ef.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/1574a52bfeaf.jpg"
     },
     {
       "id": "09ad50672d44",
@@ -445,29 +348,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/09ad50672d44.jpg"
-    },
-    {
-      "id": "a1ab7f9c6055",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "bullets": [
-        "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-        "Verified report tracked directly from official coverage on More than 20 killed in crush at Cameroon stadium before."
-      ],
-      "numbers": [
-        "20"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/a1ab7f9c6055.jpg"
     },
     {
       "id": "a5a91e6fa084",
@@ -485,7 +367,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/a5a91e6fa084.jpg"
     },
     {
@@ -506,247 +388,360 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
       "image": "images/889b7ca51a62.jpg"
     },
     {
-      "id": "35d318130c7a",
-      "title": "Atkinson keeps England alive in gripping Test",
-      "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "id": "0645bc672812",
+      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "summary": "Smoke rises and explosions heard above Cuba after US strikes",
       "bullets": [
-        "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-        "Verified report tracked directly from official coverage on Atkinson keeps England alive in gripping Test."
-      ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/35d318130c7a.jpg"
-    },
-    {
-      "id": "2e567ad596b4",
-      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-      "bullets": [
-        "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-        "Verified report tracked directly from official coverage on Key Malaysian political coalition heeds king, agrees to."
+        "Smoke rises and explosions heard above Cuba after US strikes",
+        "Verified report tracked directly from official coverage on Smoke rises and explosions heard above Cuba after US st."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/2e567ad596b4.jpg"
-    },
-    {
-      "id": "acb8e2461c7b",
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "bullets": [
-        "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-        "Verified report tracked directly from official coverage on Serbia’s Saicic set to win presidential vote."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/acb8e2461c7b.jpg"
-    },
-    {
-      "id": "ba61b02ef82c",
-      "title": "After France, who will shape the Sahel?",
-      "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-      "bullets": [
-        "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-        "Verified report tracked directly from official coverage on After France, who will shape the Sahel?."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "region": "West Africa",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/ba61b02ef82c.jpg"
-    },
-    {
-      "id": "d2249c249c4d",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-      "bullets": [
-        "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-        "Verified report tracked directly from official coverage on How Trump’s fuel embargo is devastating healthcare in C."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/d2249c249c4d.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/0645bc672812.jpg"
     },
     {
-      "id": "6d74affddb3a",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
+      "id": "7f216e9cc492",
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "summary": "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
       "bullets": [
-        "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
-        "Verified report tracked directly from official coverage on Trump refuses to sign US Congress’s effort to restrict ."
+        "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
+        "Verified report tracked directly from official coverage on Political earthquake: Serbia elects student-backed prof."
       ],
       "numbers": [
-        "2026",
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/7f216e9cc492.jpg"
+    },
+    {
+      "id": "20fbf43a53ea",
+      "title": "Why Netanyahu needs chaos",
+      "summary": "The goal is to bring down the new government but not hold new elections.",
+      "bullets": [
+        "The goal is to bring down the new government but not hold new elections.",
+        "Verified report tracked directly from official coverage on Why Netanyahu needs chaos."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/6d74affddb3a.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/20fbf43a53ea.jpg"
     },
     {
-      "id": "79bd57c5b2c4",
-      "title": "Nigerian Politics In 2026: The Politics of Power",
-      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027. A Channels Television Special Report &#124; Part One.",
+      "id": "7522ecf2b5d1",
+      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
       "bullets": [
-        "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.",
-        "A Channels Television Special Report &#124; Part One."
+        "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+        "Verified report tracked directly from official coverage on Hezbollah MP says Beirut shoe factory blast was caused ."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/7522ecf2b5d1.jpg"
+    },
+    {
+      "id": "d6be0af9e738",
+      "title": "US strikes Cuba live: Trump announces Havana port attacks",
+      "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
+      "bullets": [
+        "US President Donald Trump has said the United States launched a strike against Cuba.",
+        "Verified report tracked directly from official coverage on US strikes Cuba live: Trump announces Havana port attac."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/d6be0af9e738.jpg"
+    },
+    {
+      "id": "357d2e67eeac",
+      "title": "US Launches ‘Precision’ Strike Against Cuba, Says Trump",
+      "summary": "For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government, and an AFP analysis of flight data on Saturday showed at least 22 tanker planes being repositioned to nearby Florida in recent days.",
+      "bullets": [
+        "For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government, and an AFP analysis of flight data on Saturday showed at least 22 tanker planes being repositioned to nearby Florida in recent days.",
+        "Verified report tracked directly from official coverage on US Launches ‘Precision’ Strike Against Cuba, Says Trump."
       ],
       "numbers": [
-        "2026",
+        "22"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/us-launches-precision-strike-against-cuba-says-trump/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/357d2e67eeac.jpg"
+    },
+    {
+      "id": "ab9968b227a7",
+      "title": "Police Rescue Four Abducted Women In Lokoja",
+      "summary": "The victims were reportedly abducted on December 18, 2026, when armed men dressed in military uniforms invaded their residence and whisked them away to an unknown destination.",
+      "bullets": [
+        "The victims were reportedly abducted on December 18, 2026, when armed men dressed in military uniforms invaded their residence and whisked them away to an unknown destination.",
+        "Verified report tracked directly from official coverage on Police Rescue Four Abducted Women In Lokoja."
+      ],
+      "numbers": [
+        "18",
+        "2026"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/police-rescue-four-abducted-women-in-lokoja/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/ab9968b227a7.jpg"
+    },
+    {
+      "id": "258d1bf042c5",
+      "title": "Haiti Bars Two Former Presidents From Running In 2027 Elections",
+      "summary": "The excluded candidates may challenge the CEP's decisions before the final list of candidates is published on January 18.",
+      "bullets": [
+        "The excluded candidates may challenge the CEP's decisions before the final list of candidates is published on January 18.",
+        "Verified report tracked directly from official coverage on Haiti Bars Two Former Presidents From Running In 2027 E."
+      ],
+      "numbers": [
         "2027",
-        "124"
+        "18"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
+      "source_url": "https://www.channelstv.com/2026/12/28/haiti-bars-two-former-presidents-from-running-in-2027-elections/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/79bd57c5b2c4.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/258d1bf042c5.jpg"
     },
     {
-      "id": "2ee67ceea0aa",
-      "title": "Disasi Scores Late Equaliser As Struggling Palace Hold Arsenal To A Draw",
-      "summary": "The Gunners are four points clear at the top of the table after second-placed Manchester City's win at Newcastle on Saturday.",
+      "id": "7a0eb6a7a0b5",
+      "title": "2027: Dapo Abiodun Warns Youths Against Political Violence, Calls For Peace",
+      "summary": "He gave the charge at the 2026 Remo Day celebration held at the Akarigbo Palace, Sagamu, where he appealed to the people of Remoland and Ogun State to approach the forthcoming elections with maturity, wisdom and a strong commitment to peaceful coexistence.",
       "bullets": [
-        "The Gunners are four points clear at the top of the table after second-placed Manchester City's win at Newcastle on Saturday.",
-        "Verified report tracked directly from official coverage on Disasi Scores Late Equaliser As Struggling Palace Hold ."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/disasi-scores-late-equaliser-as-struggling-palace-hold-arsenal-to-a-draw/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/2ee67ceea0aa.jpg"
-    },
-    {
-      "id": "40e8f9008528",
-      "title": "2027: Nobody Needs Court To Take Atiku Out Of Election, He’s Been Losing – Oshiomhole",
-      "summary": "The former Edo State governor said he would rather prefer to see Atiku contest and lose another election, questioning why anyone would want to take a shortcut to prevent him from participating.",
-      "bullets": [
-        "The former Edo State governor said he would rather prefer to see Atiku contest and lose another election, questioning why anyone would want to take a shortcut to prevent him from participating.",
-        "Verified report tracked directly from official coverage on 2027: Nobody Needs Court To Take Atiku Out Of Election,."
+        "He gave the charge at the 2026 Remo Day celebration held at the Akarigbo Palace, Sagamu, where he appealed to the people of Remoland and Ogun State to approach the forthcoming elections with maturity, wisdom and a strong commitment to peaceful coexistence.",
+        "Verified report tracked directly from official coverage on 2027: Dapo Abiodun Warns Youths Against Political Viole."
       ],
       "numbers": [
-        "2027"
+        "2027",
+        "2026"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/2027-nobody-needs-court-to-take-atiku-out-of-election-hes-been-losing-oshiomhole/",
+      "source_url": "https://www.channelstv.com/2026/12/28/2027-dapo-abiodun-warns-youths-against-political-violence-calls-for-peace/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/7a0eb6a7a0b5.jpg"
+    },
+    {
+      "id": "846b10db2021",
+      "title": "FG Begins New Petrol Test Exercise In Lagos, Abuja",
+      "summary": "The E10 petrol comprises 90 per cent Premium Motor Spirit and 10 per cent anhydrous ethanol. According to the registration document, the product is formulated in line with specifications and standards approved under the 2007 National Biofuels Policy and Incentives, the Standards Organisation of Nigeria and the NMDPRA.",
+      "bullets": [
+        "The E10 petrol comprises 90 per cent Premium Motor Spirit and 10 per cent anhydrous ethanol.",
+        "According to the registration document, the product is formulated in line with specifications and standards approved under the 2007 National Biofuels Policy and Incentives, the Standards Organisation of Nigeria and the NMDPRA."
+      ],
+      "numbers": [
+        "10",
+        "90",
+        "2007"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/fg-begins-new-petrol-test-exercise-in-lagos-abuja/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/40e8f9008528.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/846b10db2021.jpg"
     },
     {
-      "id": "da16e3ae8f07",
-      "title": "Two Dead, Four Injured In Engine Oil Drum Explosion In Kano",
-      "summary": "The fire was reportedly triggered by the explosion of a large drum containing engine oil, putting six people at risk.",
+      "id": "9c6d52a4dc17",
+      "title": "Kebbi government: Long on rhetoric but short on answers, By Bashir Jelani",
+      "summary": "After seven pages, the government has failed to answer the central questions raised in my article. It did not dispute the 20.8 per cent overall budget execution, the 11.7 per cent capital expenditure or the zero capital expenditure for the Ministry of Agriculture and Food Security after nine months. Nor did it explain why ₦10 [&#8230;]",
       "bullets": [
-        "The fire was reportedly triggered by the explosion of a large drum containing engine oil, putting six people at risk.",
-        "Verified report tracked directly from official coverage on Two Dead, Four Injured In Engine Oil Drum Explosion In ."
+        "After seven pages, the government has failed to answer the central questions raised in my article.",
+        "It did not dispute the 20.8 per cent overall budget execution, the 11.7 per cent capital expenditure or the zero capital expenditure for the Ministry of Agriculture and Food Security after nine months."
       ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/two-dead-four-injured-in-engine-oil-drum-explosion-in-kano/",
+      "numbers": [
+        "20.8",
+        "11.7",
+        "₦10",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/935215-kebbi-government-long-on-rhetoric-but-short-on-answers-by-bashir-jelani.html",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/da16e3ae8f07.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/9c6d52a4dc17.jpg"
     },
     {
-      "id": "9706b25e432b",
-      "title": "Man Utd Beat Forest To Climb Out Of Premier League Relegation Zone",
-      "summary": "United sat bottom of the table on Christmas Day for the first time since 1936.",
+      "id": "62509d929491",
+      "title": "BREAKING: US attacks Cuba",
+      "summary": "President Trump said the strike targeted a military facility and naval shipyard in the Port of Havana.",
       "bullets": [
-        "United sat bottom of the table on Christmas Day for the first time since 1936.",
-        "Verified report tracked directly from official coverage on Man Utd Beat Forest To Climb Out Of Premier League Rele."
-      ],
-      "numbers": [
-        "1936"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/man-utd-beat-forest-to-climb-out-of-premier-league-relegation-zone/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/9706b25e432b.jpg"
-    },
-    {
-      "id": "06bd60bb143f",
-      "title": "Abiodun warns youths against political violence, calls for peace",
-      "summary": "The governor said that Ogun’s development must transcend individual political ambitions",
-      "bullets": [
-        "The governor said that Ogun’s development must transcend individual political ambitions",
-        "Verified report tracked directly from official coverage on Abiodun warns youths against political violence, calls ."
+        "President Trump said the strike targeted a military facility and naval shipyard in the Port of Havana.",
+        "Verified report tracked directly from official coverage on BREAKING: US attacks Cuba."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/935189-abiodun-warns-youths-against-political-violence-calls-for-peace.html",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/935216-breaking-us-attacks-cuba.html",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T01:47:44.287490+00:00",
-      "image": "images/06bd60bb143f.jpg"
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/62509d929491.jpg"
+    },
+    {
+      "id": "324d10a301d2",
+      "title": "NPFL Preview: Kano Pillars host Rivers United in blockbuster top-of-the-table clash",
+      "summary": "With the first stanza ending, Matchday 19 offers the leading clubs an opportunity to consolidate their positions and the struggling sides a chance to revive their campaigns.",
+      "bullets": [
+        "With the first stanza ending, Matchday 19 offers the leading clubs an opportunity to consolidate their positions and the struggling sides a chance to revive their campaigns.",
+        "Verified report tracked directly from official coverage on NPFL Preview: Kano Pillars host Rivers United in blockb."
+      ],
+      "numbers": [
+        "19"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/935211-npfl-preview-kano-pillars-host-rivers-united-in-blockbuster-top-of-the-table-clash.html",
+      "region": "Nigeria",
+      "category": "Sports",
+      "impact": "Sports & Culture",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/324d10a301d2.jpg"
+    },
+    {
+      "id": "b94822aa5546",
+      "title": "Five tests the 2027 budget must pass, By Posi Olatubosun",
+      "summary": "The five tests set out here are not demanding by international standards. They ask for realistic assumptions, a single fiscal year, a sustainable debt path, discipline under electoral pressure and an honest record of what was spent. A budget that passes them would not solve Nigeria’s problems in one year. But it would begin [&#8230;]",
+      "bullets": [
+        "The five tests set out here are not demanding by international standards.",
+        "They ask for realistic assumptions, a single fiscal year, a sustainable debt path, discipline under electoral pressure and an honest record of what was spent."
+      ],
+      "numbers": [
+        "2027",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/935201-five-tests-the-2027-budget-must-pass-by-posi-olatubosun.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/b94822aa5546.jpg"
+    },
+    {
+      "id": "e1fd741777a1",
+      "title": "EDITORIAL: Mahamid Arabs in Yobe: A potential security nightmare?",
+      "summary": "The manner in which these migrants poured into Yobe State calls into question the rigour of our border management and the capacity of the National Intelligence Agency (NIA).",
+      "bullets": [
+        "The manner in which these migrants poured into Yobe State calls into question the rigour of our border management and the capacity of the National Intelligence Agency (NIA).",
+        "Verified report tracked directly from official coverage on EDITORIAL: Mahamid Arabs in Yobe: A potential security ."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/headlines/935202-editorial-mahamid-arabs-in-yobe-a-potential-security-nightmare.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/e1fd741777a1.jpg"
+    },
+    {
+      "id": "3b17d72a6beb",
+      "title": "Thailand arrests Nigerian over 90 swallowed cocaine packets",
+      "summary": "A Nigerian passenger was arrested at Suvarnabhumi Airport for allegedly swallowing 90 cocaine packets weighing about two kilogrammes, Thai customs say. Read More: https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/",
+      "bullets": [
+        "A Nigerian passenger was arrested at Suvarnabhumi Airport for allegedly swallowing 90 cocaine packets weighing about two kilogrammes, Thai customs say.",
+        "Read More: https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/"
+      ],
+      "numbers": [
+        "90"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/3b17d72a6beb.jpg"
+    },
+    {
+      "id": "b039b4770c9a",
+      "title": "Police issue strict safety directives to palliative organisers in Katsina",
+      "summary": "Katsina Police Command warns organisers of palliative distributions and giveaways to observe safety measures and notify police to prevent deadly stampedes. Read More: https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/",
+      "bullets": [
+        "Katsina Police Command warns organisers of palliative distributions and giveaways to observe safety measures and notify police to prevent deadly stampedes.",
+        "Read More: https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/"
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "image": "images/b039b4770c9a.jpg"
     }
   ]
 }
