@@ -1,8 +1,30 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-27T21:10:25.002832+00:00",
+  "updated_at": "2026-12-28T01:47:44.287490+00:00",
   "count": 45,
   "stories": [
+    {
+      "id": "2f78f95df34c",
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+      "bullets": [
+        "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+        "Verified report tracked directly from official coverage on Ecuador: El Niño-linked rains leave over 100 dead, trig."
+      ],
+      "numbers": [
+        "100",
+        "373,000"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/2f78f95df34c.jpg"
+    },
     {
       "id": "c8f6680aaf12",
       "title": "Escalating violence forces thousands to flee in Sudan",
@@ -19,7 +41,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/c8f6680aaf12.jpg"
     },
     {
@@ -38,7 +60,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/5ea67052169b.jpg"
     },
     {
@@ -59,7 +81,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/743f08e2f552.jpg"
     },
     {
@@ -78,27 +100,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/0d1e71272f59.jpg"
-    },
-    {
-      "id": "7f38968892a4",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "bullets": [
-        "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-        "Verified report tracked directly from official coverage on Yemen: Women forced into roadside births amid funding c."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/7f38968892a4.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -118,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -141,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -164,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -185,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -206,7 +209,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -229,7 +232,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/2ccc1268ccdb.jpg"
     },
     {
@@ -252,7 +255,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/d1ea2994b967.jpg"
     },
     {
@@ -276,7 +279,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/5eb2170b5fe6.jpg"
     },
     {
@@ -295,7 +298,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/2833d4a5f0c9.jpg"
     },
     {
@@ -318,7 +321,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/0ba4333c0131.jpg"
     },
     {
@@ -337,7 +340,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/cd7a83eb520f.jpg"
     },
     {
@@ -358,7 +361,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/befc3f67abe5.jpg"
     },
     {
@@ -377,7 +380,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/c40bf27dd24a.jpg"
     },
     {
@@ -399,7 +402,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/1e704f379414.jpg"
     },
     {
@@ -421,8 +424,29 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/1113f4cd59ef.jpg"
+    },
+    {
+      "id": "09ad50672d44",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+      "bullets": [
+        "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+        "Verified report tracked directly from official coverage on Trump says he plans to ban US cash transfers to Somalia."
+      ],
+      "numbers": [
+        "$2"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "region": "West Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/09ad50672d44.jpg"
     },
     {
       "id": "a1ab7f9c6055",
@@ -442,7 +466,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/a1ab7f9c6055.jpg"
     },
     {
@@ -461,7 +485,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/a5a91e6fa084.jpg"
     },
     {
@@ -482,7 +506,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/889b7ca51a62.jpg"
     },
     {
@@ -501,129 +525,169 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/35d318130c7a.jpg"
     },
     {
-      "id": "ae098e097b86",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "id": "2e567ad596b4",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
       "bullets": [
-        "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-        "Verified report tracked directly from official coverage on Crowd crush kills 21 people waiting for food and Christ."
+        "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+        "Verified report tracked directly from official coverage on Key Malaysian political coalition heeds king, agrees to."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/2e567ad596b4.jpg"
+    },
+    {
+      "id": "acb8e2461c7b",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+      "bullets": [
+        "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+        "Verified report tracked directly from official coverage on Serbia’s Saicic set to win presidential vote."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/acb8e2461c7b.jpg"
+    },
+    {
+      "id": "ba61b02ef82c",
+      "title": "After France, who will shape the Sahel?",
+      "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+      "bullets": [
+        "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+        "Verified report tracked directly from official coverage on After France, who will shape the Sahel?."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "region": "West Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/ba61b02ef82c.jpg"
+    },
+    {
+      "id": "d2249c249c4d",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "bullets": [
+        "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+        "Verified report tracked directly from official coverage on How Trump’s fuel embargo is devastating healthcare in C."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/d2249c249c4d.jpg"
+    },
+    {
+      "id": "6d74affddb3a",
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
+      "bullets": [
+        "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
+        "Verified report tracked directly from official coverage on Trump refuses to sign US Congress’s effort to restrict ."
       ],
       "numbers": [
-        "21",
-        "19"
+        "2026",
+        "039"
       ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/6d74affddb3a.jpg"
+    },
+    {
+      "id": "79bd57c5b2c4",
+      "title": "Nigerian Politics In 2026: The Politics of Power",
+      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027. A Channels Television Special Report &#124; Part One.",
+      "bullets": [
+        "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.",
+        "A Channels Television Special Report &#124; Part One."
+      ],
+      "numbers": [
+        "2026",
+        "2027",
+        "124"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/ae098e097b86.jpg"
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/79bd57c5b2c4.jpg"
     },
     {
-      "id": "4e8069cdd047",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "id": "2ee67ceea0aa",
+      "title": "Disasi Scores Late Equaliser As Struggling Palace Hold Arsenal To A Draw",
+      "summary": "The Gunners are four points clear at the top of the table after second-placed Manchester City's win at Newcastle on Saturday.",
       "bullets": [
-        "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-        "Verified report tracked directly from official coverage on Houthis launch 14 ballistic missiles, drones towards Ye."
+        "The Gunners are four points clear at the top of the table after second-placed Manchester City's win at Newcastle on Saturday.",
+        "Verified report tracked directly from official coverage on Disasi Scores Late Equaliser As Struggling Palace Hold ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/disasi-scores-late-equaliser-as-struggling-palace-hold-arsenal-to-a-draw/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/2ee67ceea0aa.jpg"
+    },
+    {
+      "id": "40e8f9008528",
+      "title": "2027: Nobody Needs Court To Take Atiku Out Of Election, He’s Been Losing – Oshiomhole",
+      "summary": "The former Edo State governor said he would rather prefer to see Atiku contest and lose another election, questioning why anyone would want to take a shortcut to prevent him from participating.",
+      "bullets": [
+        "The former Edo State governor said he would rather prefer to see Atiku contest and lose another election, questioning why anyone would want to take a shortcut to prevent him from participating.",
+        "Verified report tracked directly from official coverage on 2027: Nobody Needs Court To Take Atiku Out Of Election,."
       ],
       "numbers": [
-        "14"
+        "2027"
       ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/4e8069cdd047.jpg"
-    },
-    {
-      "id": "9a56e1522818",
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "summary": "He has pledged to end their activities within six months.",
-      "bullets": [
-        "He has pledged to end their activities within six months.",
-        "Verified report tracked directly from official coverage on Can Iraq’s PM bring armed factions under government con."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "region": "Global",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/27/2027-nobody-needs-court-to-take-atiku-out-of-election-hes-been-losing-oshiomhole/",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/9a56e1522818.jpg"
-    },
-    {
-      "id": "5eb470d78505",
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "bullets": [
-        "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-        "Verified report tracked directly from official coverage on Sudan declares Ethiopia an aggressor state over alleged."
-      ],
-      "numbers": [
-        "25"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/5eb470d78505.jpg"
-    },
-    {
-      "id": "c83bef2dd9c9",
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "bullets": [
-        "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-        "Verified report tracked directly from official coverage on CARICOM offers to mediate between Cuba and the US amid ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/c83bef2dd9c9.jpg"
-    },
-    {
-      "id": "c701ece419c6",
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "bullets": [
-        "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-        "Verified report tracked directly from official coverage on Manchester United beat Nottingham Forest 2-0 to move ou."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/c701ece419c6.jpg"
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/40e8f9008528.jpg"
     },
     {
       "id": "da16e3ae8f07",
@@ -641,7 +705,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/da16e3ae8f07.jpg"
     },
     {
@@ -662,92 +726,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
       "image": "images/9706b25e432b.jpg"
     },
     {
-      "id": "79bd57c5b2c4",
-      "title": "Nigerian Politics in 2026: The Politics of Power",
-      "summary": "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027. A Channels Television Special Report &#124; Part One.",
+      "id": "06bd60bb143f",
+      "title": "Abiodun warns youths against political violence, calls for peace",
+      "summary": "The governor said that Ogun’s development must transcend individual political ambitions",
       "bullets": [
-        "How defections, opposition realignments, electoral reforms and declining public confidence shaped Nigeria’s road to 2027.",
-        "A Channels Television Special Report &#124; Part One."
+        "The governor said that Ogun’s development must transcend individual political ambitions",
+        "Verified report tracked directly from official coverage on Abiodun warns youths against political violence, calls ."
       ],
-      "numbers": [
-        "2026",
-        "2027",
-        "124"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/nigerian-politics-in-2026-the-politics-of-power/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/79bd57c5b2c4.jpg"
-    },
-    {
-      "id": "3486d664dee9",
-      "title": "2027: ADC Warns Tinubu Against Alleged Moves To Block Atiku, Other Candidates",
-      "summary": "The ADC said it had received what it described as credible intelligence that Tinubu had been advised that \"heavens will not fall\" if his administration moved against the opposition party's candidates.",
-      "bullets": [
-        "The ADC said it had received what it described as credible intelligence that Tinubu had been advised that \"heavens will not fall\" if his administration moved against the opposition party's candidates.",
-        "Verified report tracked directly from official coverage on 2027: ADC Warns Tinubu Against Alleged Moves To Block A."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/2027-adc-warns-tinubu-against-alleged-moves-to-block-atiku-other-candidates/",
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/935189-abiodun-warns-youths-against-political-violence-calls-for-peace.html",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/3486d664dee9.jpg"
-    },
-    {
-      "id": "4e4298a523b7",
-      "title": "Fubara Cautions Against Violence Ahead Of 2027 Elections In Rivers",
-      "summary": "He said the priority should be a peaceful electoral process and transition, with no loss of lives.",
-      "bullets": [
-        "He said the priority should be a peaceful electoral process and transition, with no loss of lives.",
-        "Verified report tracked directly from official coverage on Fubara Cautions Against Violence Ahead Of 2027 Election."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/27/fubara-cautions-against-violence-ahead-of-2027-elections-in-rivers/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/4e4298a523b7.jpg"
-    },
-    {
-      "id": "9c06890fb2db",
-      "title": "High airfares reflect airline costs, not failed economic policy – Budget Office DG",
-      "summary": "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares.",
-      "bullets": [
-        "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares.",
-        "Verified report tracked directly from official coverage on High airfares reflect airline costs, not failed economi."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-27T21:10:25.002832+00:00",
-      "image": "images/9c06890fb2db.jpg"
+      "published_at": "2026-12-28T01:47:44.287490+00:00",
+      "image": "images/06bd60bb143f.jpg"
     }
   ]
 }
