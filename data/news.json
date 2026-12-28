@@ -1,8 +1,71 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-28T08:58:12.101090+00:00",
-  "count": 39,
+  "updated_at": "2026-12-28T19:44:04.029122+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "31bac30a684d",
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+      "bullets": [
+        "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+        "Verified report tracked directly from official coverage on Increasing attacks against LGBTIQ+ people harm us all: ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/31bac30a684d.jpg"
+    },
+    {
+      "id": "7bf072e07905",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+      "bullets": [
+        "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+        "Verified report tracked directly from official coverage on UN envoy urges stronger protection for children caught ."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/7bf072e07905.jpg"
+    },
+    {
+      "id": "f13b37d49961",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+      "bullets": [
+        "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+        "Verified report tracked directly from official coverage on 12 reasons to be optimistic about global health in 2027."
+      ],
+      "numbers": [
+        "12",
+        "2027",
+        "2026"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/f13b37d49961.jpg"
+    },
     {
       "id": "2f78f95df34c",
       "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -22,7 +85,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/2f78f95df34c.jpg"
     },
     {
@@ -41,67 +104,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/c8f6680aaf12.jpg"
-    },
-    {
-      "id": "5ea67052169b",
-      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-      "bullets": [
-        "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-        "Verified report tracked directly from official coverage on ‘My baby cries day and night’: Mothers go hungry as fam."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/5ea67052169b.jpg"
-    },
-    {
-      "id": "743f08e2f552",
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-      "bullets": [
-        "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-        "Verified report tracked directly from official coverage on ‘It is never the same work’: The field veterans behind ."
-      ],
-      "numbers": [
-        "22"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/743f08e2f552.jpg"
-    },
-    {
-      "id": "0d1e71272f59",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "bullets": [
-        "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-        "Verified report tracked directly from official coverage on Christmas in Gaza: Wishes of peace and justice for all."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/0d1e71272f59.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -121,7 +125,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -144,7 +148,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -167,7 +171,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -188,7 +192,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -209,8 +213,139 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "eda1ba525b6e",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "bullets": [
+        "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+        "Verified report tracked directly from official coverage on From Acquisition to Applications: How the CSDA Program ."
+      ],
+      "numbers": [],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/eda1ba525b6e.jpg"
+    },
+    {
+      "id": "b0b8cba93df0",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million [&#8230;]",
+      "bullets": [
+        "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.",
+        "18 image from NASA's James Webb Space Telescope."
+      ],
+      "numbers": [
+        "602",
+        "18",
+        "8 million",
+        "5 million"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/b0b8cba93df0.jpg"
+    },
+    {
+      "id": "b2de78161245",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "28",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/b2de78161245.jpg"
+    },
+    {
+      "id": "4d3ed1051472",
+      "title": "Counting Down to 2027: Four",
+      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "bullets": [
+        "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+        "Verified report tracked directly from official coverage on Counting Down to 2027: Four."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/4d3ed1051472.jpg"
+    },
+    {
+      "id": "2ccc1268ccdb",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "27",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/2ccc1268ccdb.jpg"
+    },
+    {
+      "id": "f08edb6c1e29",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "bullets": [
+        "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+        "Verified report tracked directly from official coverage on Ousted PM Sheikh Hasina vows to try again after failed ."
+      ],
+      "numbers": [
+        "79"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/f08edb6c1e29.jpg"
     },
     {
       "id": "bf0e3557a794",
@@ -228,7 +363,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/bf0e3557a794.jpg"
     },
     {
@@ -247,7 +382,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/e5b2ec217893.jpg"
     },
     {
@@ -266,7 +401,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/51f8dd71514e.jpg"
     },
     {
@@ -285,31 +420,10 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/befc3f67abe5.jpg"
-    },
-    {
-      "id": "cb2c8d79cc36",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "bullets": [
-        "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-        "Verified report tracked directly from official coverage on Organisers detained after 21 die at Tiakola concert cru."
-      ],
-      "numbers": [
-        "21"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/cb2c8d79cc36.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/befc3f67abe5.jpg"
     },
     {
       "id": "1574a52bfeaf",
@@ -327,8 +441,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/1574a52bfeaf.jpg"
+    },
+    {
+      "id": "cb2c8d79cc36",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "bullets": [
+        "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+        "Verified report tracked directly from official coverage on Organisers detained after 21 die at Tiakola concert cru."
+      ],
+      "numbers": [
+        "21"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/cb2c8d79cc36.jpg"
     },
     {
       "id": "09ad50672d44",
@@ -348,7 +483,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/09ad50672d44.jpg"
     },
     {
@@ -367,7 +502,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/a5a91e6fa084.jpg"
     },
     {
@@ -388,360 +523,232 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
       "image": "images/889b7ca51a62.jpg"
     },
     {
-      "id": "0645bc672812",
-      "title": "Smoke rises and explosions heard above Cuba after US strikes",
-      "summary": "Smoke rises and explosions heard above Cuba after US strikes",
+      "id": "d046a4c0f5fe",
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
       "bullets": [
-        "Smoke rises and explosions heard above Cuba after US strikes",
-        "Verified report tracked directly from official coverage on Smoke rises and explosions heard above Cuba after US st."
+        "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+        "Verified report tracked directly from official coverage on Thailand’s Supreme Court suspends 25 senators in allege."
+      ],
+      "numbers": [
+        "25",
+        "77",
+        "2024"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/d046a4c0f5fe.jpg"
+    },
+    {
+      "id": "e5c8366e13a0",
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+      "bullets": [
+        "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+        "Verified report tracked directly from official coverage on ‘Treacherous attack’: Cuba severs diplomatic ties with ."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/0645bc672812.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/e5c8366e13a0.jpg"
     },
     {
-      "id": "7f216e9cc492",
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "summary": "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
+      "id": "aa83e37da91f",
+      "title": "Damage and destruction at Cuban site after US strikes",
+      "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
       "bullets": [
-        "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
-        "Verified report tracked directly from official coverage on Political earthquake: Serbia elects student-backed prof."
+        "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+        "Verified report tracked directly from official coverage on Damage and destruction at Cuban site after US strikes."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/aa83e37da91f.jpg"
+    },
+    {
+      "id": "98becdc63a62",
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
+      "bullets": [
+        "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
+        "Verified report tracked directly from official coverage on Russian strikes kill 8 in Ukraine as Putin confirms mis."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/7f216e9cc492.jpg"
-    },
-    {
-      "id": "20fbf43a53ea",
-      "title": "Why Netanyahu needs chaos",
-      "summary": "The goal is to bring down the new government but not hold new elections.",
-      "bullets": [
-        "The goal is to bring down the new government but not hold new elections.",
-        "Verified report tracked directly from official coverage on Why Netanyahu needs chaos."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/20fbf43a53ea.jpg"
-    },
-    {
-      "id": "7522ecf2b5d1",
-      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-      "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-      "bullets": [
-        "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-        "Verified report tracked directly from official coverage on Hezbollah MP says Beirut shoe factory blast was caused ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/7522ecf2b5d1.jpg"
-    },
-    {
-      "id": "d6be0af9e738",
-      "title": "US strikes Cuba live: Trump announces Havana port attacks",
-      "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
-      "bullets": [
-        "US President Donald Trump has said the United States launched a strike against Cuba.",
-        "Verified report tracked directly from official coverage on US strikes Cuba live: Trump announces Havana port attac."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/d6be0af9e738.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/98becdc63a62.jpg"
     },
     {
-      "id": "357d2e67eeac",
-      "title": "US Launches ‘Precision’ Strike Against Cuba, Says Trump",
-      "summary": "For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government, and an AFP analysis of flight data on Saturday showed at least 22 tanker planes being repositioned to nearby Florida in recent days.",
+      "id": "bfab355a9052",
+      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
       "bullets": [
-        "For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government, and an AFP analysis of flight data on Saturday showed at least 22 tanker planes being repositioned to nearby Florida in recent days.",
-        "Verified report tracked directly from official coverage on US Launches ‘Precision’ Strike Against Cuba, Says Trump."
+        "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+        "Verified report tracked directly from official coverage on Trump: Cuba was ‘a direct threat to our homeland’."
       ],
-      "numbers": [
-        "22"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/us-launches-precision-strike-against-cuba-says-trump/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/357d2e67eeac.jpg"
-    },
-    {
-      "id": "ab9968b227a7",
-      "title": "Police Rescue Four Abducted Women In Lokoja",
-      "summary": "The victims were reportedly abducted on December 18, 2026, when armed men dressed in military uniforms invaded their residence and whisked them away to an unknown destination.",
-      "bullets": [
-        "The victims were reportedly abducted on December 18, 2026, when armed men dressed in military uniforms invaded their residence and whisked them away to an unknown destination.",
-        "Verified report tracked directly from official coverage on Police Rescue Four Abducted Women In Lokoja."
-      ],
-      "numbers": [
-        "18",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/police-rescue-four-abducted-women-in-lokoja/",
-      "region": "Nigeria",
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/ab9968b227a7.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/bfab355a9052.jpg"
     },
     {
-      "id": "258d1bf042c5",
-      "title": "Haiti Bars Two Former Presidents From Running In 2027 Elections",
-      "summary": "The excluded candidates may challenge the CEP's decisions before the final list of candidates is published on January 18.",
+      "id": "4a47f417f116",
+      "title": "Nigeria’s Economy in 2026: Between Reform and Reality",
+      "summary": "Growth returned, inflation moderated and investment confidence improved. But did economic recovery reach ordinary Nigerians? A Channels Television Special Report &#124; Part Two",
       "bullets": [
-        "The excluded candidates may challenge the CEP's decisions before the final list of candidates is published on January 18.",
-        "Verified report tracked directly from official coverage on Haiti Bars Two Former Presidents From Running In 2027 E."
+        "Growth returned, inflation moderated and investment confidence improved.",
+        "But did economic recovery reach ordinary Nigerians?"
       ],
       "numbers": [
-        "2027",
-        "18"
+        "2026",
+        "124"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/haiti-bars-two-former-presidents-from-running-in-2027-elections/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/258d1bf042c5.jpg"
-    },
-    {
-      "id": "7a0eb6a7a0b5",
-      "title": "2027: Dapo Abiodun Warns Youths Against Political Violence, Calls For Peace",
-      "summary": "He gave the charge at the 2026 Remo Day celebration held at the Akarigbo Palace, Sagamu, where he appealed to the people of Remoland and Ogun State to approach the forthcoming elections with maturity, wisdom and a strong commitment to peaceful coexistence.",
-      "bullets": [
-        "He gave the charge at the 2026 Remo Day celebration held at the Akarigbo Palace, Sagamu, where he appealed to the people of Remoland and Ogun State to approach the forthcoming elections with maturity, wisdom and a strong commitment to peaceful coexistence.",
-        "Verified report tracked directly from official coverage on 2027: Dapo Abiodun Warns Youths Against Political Viole."
-      ],
-      "numbers": [
-        "2027",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/2027-dapo-abiodun-warns-youths-against-political-violence-calls-for-peace/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/7a0eb6a7a0b5.jpg"
-    },
-    {
-      "id": "846b10db2021",
-      "title": "FG Begins New Petrol Test Exercise In Lagos, Abuja",
-      "summary": "The E10 petrol comprises 90 per cent Premium Motor Spirit and 10 per cent anhydrous ethanol. According to the registration document, the product is formulated in line with specifications and standards approved under the 2007 National Biofuels Policy and Incentives, the Standards Organisation of Nigeria and the NMDPRA.",
-      "bullets": [
-        "The E10 petrol comprises 90 per cent Premium Motor Spirit and 10 per cent anhydrous ethanol.",
-        "According to the registration document, the product is formulated in line with specifications and standards approved under the 2007 National Biofuels Policy and Incentives, the Standards Organisation of Nigeria and the NMDPRA."
-      ],
-      "numbers": [
-        "10",
-        "90",
-        "2007"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/fg-begins-new-petrol-test-exercise-in-lagos-abuja/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/846b10db2021.jpg"
-    },
-    {
-      "id": "9c6d52a4dc17",
-      "title": "Kebbi government: Long on rhetoric but short on answers, By Bashir Jelani",
-      "summary": "After seven pages, the government has failed to answer the central questions raised in my article. It did not dispute the 20.8 per cent overall budget execution, the 11.7 per cent capital expenditure or the zero capital expenditure for the Ministry of Agriculture and Food Security after nine months. Nor did it explain why ₦10 [&#8230;]",
-      "bullets": [
-        "After seven pages, the government has failed to answer the central questions raised in my article.",
-        "It did not dispute the 20.8 per cent overall budget execution, the 11.7 per cent capital expenditure or the zero capital expenditure for the Ministry of Agriculture and Food Security after nine months."
-      ],
-      "numbers": [
-        "20.8",
-        "11.7",
-        "₦10",
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/935215-kebbi-government-long-on-rhetoric-but-short-on-answers-by-bashir-jelani.html",
+      "source_url": "https://www.channelstv.com/2026/12/28/nigerias-economy-in-2026-between-reform-and-reality/",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/9c6d52a4dc17.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/4a47f417f116.jpg"
     },
     {
-      "id": "62509d929491",
-      "title": "BREAKING: US attacks Cuba",
-      "summary": "President Trump said the strike targeted a military facility and naval shipyard in the Port of Havana.",
+      "id": "6b44ba2bc3d9",
+      "title": "2027: We Have Revised Framework To Enable Displaced Nigerians Vote – Amupitan",
+      "summary": "He said the commission worked with its partners and officials in states affected by insecurity to review the framework over a three-day period.",
       "bullets": [
-        "President Trump said the strike targeted a military facility and naval shipyard in the Port of Havana.",
-        "Verified report tracked directly from official coverage on BREAKING: US attacks Cuba."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/935216-breaking-us-attacks-cuba.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/62509d929491.jpg"
-    },
-    {
-      "id": "324d10a301d2",
-      "title": "NPFL Preview: Kano Pillars host Rivers United in blockbuster top-of-the-table clash",
-      "summary": "With the first stanza ending, Matchday 19 offers the leading clubs an opportunity to consolidate their positions and the struggling sides a chance to revive their campaigns.",
-      "bullets": [
-        "With the first stanza ending, Matchday 19 offers the leading clubs an opportunity to consolidate their positions and the struggling sides a chance to revive their campaigns.",
-        "Verified report tracked directly from official coverage on NPFL Preview: Kano Pillars host Rivers United in blockb."
+        "He said the commission worked with its partners and officials in states affected by insecurity to review the framework over a three-day period.",
+        "Verified report tracked directly from official coverage on 2027: We Have Revised Framework To Enable Displaced Nig."
       ],
       "numbers": [
-        "19"
+        "2027"
       ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/935211-npfl-preview-kano-pillars-host-rivers-united-in-blockbuster-top-of-the-table-clash.html",
-      "region": "Nigeria",
-      "category": "Sports",
-      "impact": "Sports & Culture",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/324d10a301d2.jpg"
-    },
-    {
-      "id": "b94822aa5546",
-      "title": "Five tests the 2027 budget must pass, By Posi Olatubosun",
-      "summary": "The five tests set out here are not demanding by international standards. They ask for realistic assumptions, a single fiscal year, a sustainable debt path, discipline under electoral pressure and an honest record of what was spent. A budget that passes them would not solve Nigeria’s problems in one year. But it would begin [&#8230;]",
-      "bullets": [
-        "The five tests set out here are not demanding by international standards.",
-        "They ask for realistic assumptions, a single fiscal year, a sustainable debt path, discipline under electoral pressure and an honest record of what was spent."
-      ],
-      "numbers": [
-        "2027",
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/935201-five-tests-the-2027-budget-must-pass-by-posi-olatubosun.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/b94822aa5546.jpg"
-    },
-    {
-      "id": "e1fd741777a1",
-      "title": "EDITORIAL: Mahamid Arabs in Yobe: A potential security nightmare?",
-      "summary": "The manner in which these migrants poured into Yobe State calls into question the rigour of our border management and the capacity of the National Intelligence Agency (NIA).",
-      "bullets": [
-        "The manner in which these migrants poured into Yobe State calls into question the rigour of our border management and the capacity of the National Intelligence Agency (NIA).",
-        "Verified report tracked directly from official coverage on EDITORIAL: Mahamid Arabs in Yobe: A potential security ."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/headlines/935202-editorial-mahamid-arabs-in-yobe-a-potential-security-nightmare.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/2027-inec-revises-framework-to-enable-displaced-nigerians-vote/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/e1fd741777a1.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/6b44ba2bc3d9.jpg"
     },
     {
-      "id": "3b17d72a6beb",
-      "title": "Thailand arrests Nigerian over 90 swallowed cocaine packets",
-      "summary": "A Nigerian passenger was arrested at Suvarnabhumi Airport for allegedly swallowing 90 cocaine packets weighing about two kilogrammes, Thai customs say. Read More: https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/",
+      "id": "0f6430ab49af",
+      "title": "INEC Seeks Election Offences Task Force To Prosecute Perpetrators Of Violence",
+      "summary": "According to Amupitan, the proposed arrangement is particularly necessary to address violence ahead of elections, including cases involving murder.",
       "bullets": [
-        "A Nigerian passenger was arrested at Suvarnabhumi Airport for allegedly swallowing 90 cocaine packets weighing about two kilogrammes, Thai customs say.",
-        "Read More: https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/"
-      ],
-      "numbers": [
-        "90"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/thailand-arrests-nigerian-after-swallowing-90-cocaine-packets/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/3b17d72a6beb.jpg"
-    },
-    {
-      "id": "b039b4770c9a",
-      "title": "Police issue strict safety directives to palliative organisers in Katsina",
-      "summary": "Katsina Police Command warns organisers of palliative distributions and giveaways to observe safety measures and notify police to prevent deadly stampedes. Read More: https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/",
-      "bullets": [
-        "Katsina Police Command warns organisers of palliative distributions and giveaways to observe safety measures and notify police to prevent deadly stampedes.",
-        "Read More: https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/"
+        "According to Amupitan, the proposed arrangement is particularly necessary to address violence ahead of elections, including cases involving murder.",
+        "Verified report tracked directly from official coverage on INEC Seeks Election Offences Task Force To Prosecute Pe."
       ],
       "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/police-issue-strict-safety-directives-to-palliative-organisers-in-katsina/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/inec-seeks-election-offences-task-force-to-prosecute-perpetrators-of-violence/",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T08:58:12.101090+00:00",
-      "image": "images/b039b4770c9a.jpg"
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/0f6430ab49af.jpg"
+    },
+    {
+      "id": "894bdf5b60b4",
+      "title": "It Was A Difficult Decision, Amupitan Says On Accepting INEC Chairman Position",
+      "summary": "The INEC chairman explained that he began considering the offer after being approached on the strength of his experience as a senior lawyer and forensic practitioner.",
+      "bullets": [
+        "The INEC chairman explained that he began considering the offer after being approached on the strength of his experience as a senior lawyer and forensic practitioner.",
+        "Verified report tracked directly from official coverage on It Was A Difficult Decision, Amupitan Says On Accepting."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/it-was-a-difficult-decision-amupitan-says-on-accepting-inec-chairman-position/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/894bdf5b60b4.jpg"
+    },
+    {
+      "id": "5ba156f1c88b",
+      "title": "JUST IN: No Postponement Of 2027 Election, INEC Chairman Assures Nigerians",
+      "summary": "Amupitan explained that INEC had identified 14 major milestones in its revised election timetable and had completed 11 of them.",
+      "bullets": [
+        "Amupitan explained that INEC had identified 14 major milestones in its revised election timetable and had completed 11 of them.",
+        "Verified report tracked directly from official coverage on JUST IN: No Postponement Of 2027 Election, INEC Chairma."
+      ],
+      "numbers": [
+        "2027",
+        "14",
+        "11"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/just-in-no-postponement-of-2027-election-inec-chairman-assures-nigerians/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/5ba156f1c88b.jpg"
+    },
+    {
+      "id": "58f4fdd7d114",
+      "title": "A Christmas re-awakening message for Nigerian pastors & church leaders, By Ayo Akerele",
+      "summary": "Christianity is fundamentally rooted in love, forgiveness, mercy, and compassion. As we speak, I believe Satan has successfully penetrated significant sections of the Nigerian Church and introduced a distorted version of the gospel.",
+      "bullets": [
+        "Christianity is fundamentally rooted in love, forgiveness, mercy, and compassion.",
+        "As we speak, I believe Satan has successfully penetrated significant sections of the Nigerian Church and introduced a distorted version of the gospel."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/935327-a-christmas-re-awakening-message-for-nigerian-pastors-church-leaders-by-ayo-akerele.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "image": "images/58f4fdd7d114.jpg"
     }
   ]
 }
