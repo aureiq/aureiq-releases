@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-29T02:41:00.877436+00:00",
-  "count": 45,
+  "updated_at": "2026-12-29T10:12:20.406187+00:00",
+  "count": 43,
   "stories": [
     {
       "id": "dda7e83af6e3",
@@ -23,7 +23,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/dda7e83af6e3.jpg"
     },
     {
@@ -42,7 +42,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/08374d1cb88a.jpg"
     },
     {
@@ -61,7 +61,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/31bac30a684d.jpg"
     },
     {
@@ -82,7 +82,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/7bf072e07905.jpg"
     },
     {
@@ -105,7 +105,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/f13b37d49961.jpg"
     },
     {
@@ -126,7 +126,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -149,7 +149,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -172,7 +172,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -193,7 +193,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -214,8 +214,54 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "d76cb4f4cd6b",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2026",
+        "29",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/d76cb4f4cd6b.jpg"
+    },
+    {
+      "id": "d453942f3866",
+      "title": "Counting Down to 2027: Three",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "bullets": [
+        "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+        "Verified report tracked directly from official coverage on Counting Down to 2027: Three."
+      ],
+      "numbers": [
+        "2027",
+        "2014",
+        "2015"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/d453942f3866.jpg"
     },
     {
       "id": "7a194f9c1ebd",
@@ -238,7 +284,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/7a194f9c1ebd.jpg"
     },
     {
@@ -257,7 +303,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/eda1ba525b6e.jpg"
     },
     {
@@ -281,52 +327,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/b0b8cba93df0.jpg"
     },
     {
-      "id": "b2de78161245",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]",
+      "id": "78ca0165a451",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+        "Verified report tracked directly from official coverage on Democrats push war powers measure after Trump's strikes."
       ],
-      "numbers": [
-        "2026",
-        "28",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/b2de78161245.jpg"
-    },
-    {
-      "id": "4d3ed1051472",
-      "title": "Counting Down to 2027: Four",
-      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "bullets": [
-        "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-        "Verified report tracked directly from official coverage on Counting Down to 2027: Four."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/4d3ed1051472.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/78ca0165a451.jpg"
     },
     {
       "id": "0bd96558233e",
@@ -344,86 +365,65 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/0bd96558233e.jpg"
     },
     {
-      "id": "bf0e3557a794",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "id": "06759c132dad",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "bullets": [
-        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-        "Verified report tracked directly from official coverage on Trump says he will not sign bill that puts tight limits."
+        "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+        "Verified report tracked directly from official coverage on Putin admits Russian cruise missile entered Finnish air."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/bf0e3557a794.jpg"
-    },
-    {
-      "id": "e5b2ec217893",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "bullets": [
-        "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-        "Verified report tracked directly from official coverage on Singapore becomes first country to charge Megaspeed in ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/e5b2ec217893.jpg"
-    },
-    {
-      "id": "51f8dd71514e",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "bullets": [
-        "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-        "Verified report tracked directly from official coverage on Zelensky hails strike on Russia using only Ukrainian ba."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/06759c132dad.jpg"
+    },
+    {
+      "id": "8e785a821d60",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "bullets": [
+        "One survivor was recovered after the plane came down on Monday, authorities say.",
+        "Verified report tracked directly from official coverage on Ukrainian pilot among four killed in plane crash near N."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/51f8dd71514e.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/8e785a821d60.jpg"
     },
     {
-      "id": "befc3f67abe5",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "id": "f1a16e3755ba",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "bullets": [
-        "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-        "Verified report tracked directly from official coverage on Serbia's student-led movement declares victory in presi."
+        "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+        "Verified report tracked directly from official coverage on UN warns of 'alarming' reports from Sudan as fears rise."
       ],
-      "numbers": [
-        "83.7%"
-      ],
+      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/befc3f67abe5.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/f1a16e3755ba.jpg"
     },
     {
       "id": "1574a52bfeaf",
@@ -441,7 +441,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/1574a52bfeaf.jpg"
     },
     {
@@ -462,7 +462,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/cb2c8d79cc36.jpg"
     },
     {
@@ -483,275 +483,272 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
       "image": "images/09ad50672d44.jpg"
     },
     {
-      "id": "09eda134a02b",
-      "title": "Brilliant Bedingham leaves England needing history",
-      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "id": "4ced95731860",
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
       "bullets": [
-        "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-        "Verified report tracked directly from official coverage on Brilliant Bedingham leaves England needing history."
-      ],
-      "numbers": [
-        "182"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/09eda134a02b.jpg"
-    },
-    {
-      "id": "a5a91e6fa084",
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "bullets": [
-        "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-        "Verified report tracked directly from official coverage on Party people - Nigerians find ways to enjoy 'Detty Dece."
+        "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+        "Verified report tracked directly from official coverage on Iran officials denounce US attack on Cuba, warn of ‘urg."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/a5a91e6fa084.jpg"
-    },
-    {
-      "id": "869f6d1fc65b",
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "summary": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
-      "bullets": [
-        "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
-        "Verified report tracked directly from official coverage on Thousands flee Sudan border fighting as Ethiopia tensio."
-      ],
-      "numbers": [
-        "039"
-      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-      "region": "Africa",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/869f6d1fc65b.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/4ced95731860.jpg"
     },
     {
-      "id": "b5640ee036d9",
-      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "id": "8f940d7ff756",
+      "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+      "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
       "bullets": [
-        "Eastern Libya’s new military commander Saddam Haftar takes oath",
-        "Verified report tracked directly from official coverage on Eastern Libya’s new military commander Saddam Haftar ta."
+        "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+        "Verified report tracked directly from official coverage on Black Sun, Crusader cross: How far-right symbols spread."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/b5640ee036d9.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/8f940d7ff756.jpg"
     },
     {
-      "id": "f84fd78603cd",
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+      "id": "2de0bb89be54",
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
       "bullets": [
-        "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-        "Verified report tracked directly from official coverage on What does the US stand to gain from attacking Cuba?."
+        "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+        "Verified report tracked directly from official coverage on Seven killed as ethnic violence flares in India’s Manip."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/2de0bb89be54.jpg"
+    },
+    {
+      "id": "38bf322e6a97",
+      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+      "bullets": [
+        "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+        "Verified report tracked directly from official coverage on Cristiano Ronaldo makes plea for world peace: ‘Stop the."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/f84fd78603cd.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/38bf322e6a97.jpg"
     },
     {
-      "id": "703c797bbacc",
-      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "id": "23f2b6316346",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
       "bullets": [
-        "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
-        "Verified report tracked directly from official coverage on Southern Australia warned of ‘catastrophic’ bushfire ri."
+        "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+        "Verified report tracked directly from official coverage on Salva Kiir seeks to extend 15-year rule in South Sudan ."
+      ],
+      "numbers": [
+        "15"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/23f2b6316346.jpg"
+    },
+    {
+      "id": "cacc3a4987e3",
+      "title": "Nigeria Calls For De-Escalation Of Tension Between US, Cuba",
+      "summary": "It urged parties to embrace diplomacy and dialogue in addressing their differences, in line with international law and the United Nations Charter.",
+      "bullets": [
+        "It urged parties to embrace diplomacy and dialogue in addressing their differences, in line with international law and the United Nations Charter.",
+        "Verified report tracked directly from official coverage on Nigeria Calls For De-Escalation Of Tension Between US, ."
       ],
       "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "region": "Global",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/nigeria-calls-for-de-escalation-of-tension-between-us-cuba/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/cacc3a4987e3.jpg"
+    },
+    {
+      "id": "91ffac133e5a",
+      "title": "‘They Were Dedicated Professionals,’ XEJet Mourns Crew Killed In Fatal Air Crash",
+      "summary": "It also confirmed that there were no passengers on board the aircraft when the accident occurred.",
+      "bullets": [
+        "It also confirmed that there were no passengers on board the aircraft when the accident occurred.",
+        "Verified report tracked directly from official coverage on ‘They Were Dedicated Professionals,’ XEJet Mourns Crew ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/they-were-dedicated-professionals-xejet-mourns-crew-killed-in-fatal-air-crash/",
+      "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/703c797bbacc.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/91ffac133e5a.jpg"
     },
     {
-      "id": "b0e9eb42a5c4",
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "id": "ebdf39968d17",
+      "title": "Tinubu Condoles With Chad Over Killing Of 56 Soldiers By Boko Haram",
+      "summary": "The President noted that Nigeria and Chad share deep historical, cultural and security ties, and that an attack on Chadian forces is an attack on the collective peace and stability of the Lake Chad region.",
       "bullets": [
-        "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
-        "Verified report tracked directly from official coverage on Trump blames Cuba for funding Black Lives Matter protes."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/b0e9eb42a5c4.jpg"
-    },
-    {
-      "id": "37fe1b9441ba",
-      "title": "Summer Walker, Odeal, Fridayy Lead R&B Showcase At Detty December Fest In Lagos",
-      "summary": "The concert, held at the Detty December Village in Ilubirin, Lagos, brought together international and Nigerian performers as part of the festival’s 13-day programme, running from December 18 to 30.",
-      "bullets": [
-        "The concert, held at the Detty December Village in Ilubirin, Lagos, brought together international and Nigerian performers as part of the festival’s 13-day programme, running from December 18 to 30.",
-        "Verified report tracked directly from official coverage on Summer Walker, Odeal, Fridayy Lead R&B Showcase At Dett."
+        "The President noted that Nigeria and Chad share deep historical, cultural and security ties, and that an attack on Chadian forces is an attack on the collective peace and stability of the Lake Chad region.",
+        "Verified report tracked directly from official coverage on Tinubu Condoles With Chad Over Killing Of 56 Soldiers B."
       ],
       "numbers": [
-        "13",
-        "18",
-        "30"
+        "56"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/summer-walker-odeal-fridayy-lead-rb-showcase-at-detty-december-fest-in-lagos/",
+      "source_url": "https://www.channelstv.com/2026/12/29/tinubu-condoles-with-chad-over-killing-of-56-soldiers-by-boko-haram/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/37fe1b9441ba.jpg"
-    },
-    {
-      "id": "45de85a5b516",
-      "title": "‘You Gave Me Love More Than I Imagined,’ Adekunle Gold Thanks Fans After Sold-Out ‘Greatest Showman’ Concert",
-      "summary": "The two performances featured Adekunle Gold's 79th Element Band alongside the 55-piece Musical Society of Nigeria (MUSON) Orchestra, with orchestral arrangements of songs from his catalogue.",
-      "bullets": [
-        "The two performances featured Adekunle Gold's 79th Element Band alongside the 55-piece Musical Society of Nigeria (MUSON) Orchestra, with orchestral arrangements of songs from his catalogue.",
-        "Verified report tracked directly from official coverage on ‘You Gave Me Love More Than I Imagined,’ Adekunle Gold ."
-      ],
-      "numbers": [
-        "79",
-        "55"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/you-gave-me-love-more-than-i-imagined-adekunle-gold-thanks-fans-after-sold-out-greatest-showman-concert/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/45de85a5b516.jpg"
-    },
-    {
-      "id": "4d248de39dfd",
-      "title": "2027 Elections: Why Nigerians Should Trust INEC And Give Us A Chance – Amupitan",
-      "summary": "Amupitan said Nigerians should not hold the current leadership of the commission responsible for longstanding problems with the voters' register and shortcomings in previous elections.",
-      "bullets": [
-        "Amupitan said Nigerians should not hold the current leadership of the commission responsible for longstanding problems with the voters' register and shortcomings in previous elections.",
-        "Verified report tracked directly from official coverage on 2027 Elections: Why Nigerians Should Trust INEC And Giv."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/2027-elections-why-nigerians-should-trust-inec-and-give-us-a-chance-amupitan/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/4d248de39dfd.jpg"
-    },
-    {
-      "id": "4a47f417f116",
-      "title": "Nigeria’s Economy In 2026: Between Reform And Reality",
-      "summary": "Growth returned, inflation moderated and investment confidence improved. But did economic recovery reach ordinary Nigerians? A Channels Television Special Report &#124; Part Two",
-      "bullets": [
-        "Growth returned, inflation moderated and investment confidence improved.",
-        "But did economic recovery reach ordinary Nigerians?"
-      ],
-      "numbers": [
-        "2026",
-        "124"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/nigerias-economy-in-2026-between-reform-and-reality/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/4a47f417f116.jpg"
-    },
-    {
-      "id": "2b81abf006df",
-      "title": "INEC Suspends 19 Staff Over Voter Registration Irregularities, Vows Tough Action Against Errant Officials",
-      "summary": "Chairman of the Commission, Joash Amupitan, said the electoral body is determined to identify and sanction officials whose actions could undermine the credibility of the electoral process.",
-      "bullets": [
-        "Chairman of the Commission, Joash Amupitan, said the electoral body is determined to identify and sanction officials whose actions could undermine the credibility of the electoral process.",
-        "Verified report tracked directly from official coverage on INEC Suspends 19 Staff Over Voter Registration Irregula."
-      ],
-      "numbers": [
-        "19"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/inec-suspends-19-staff-over-voter-registration-irregularities-vows-tough-action-against-errant-officials/",
-      "region": "Nigeria",
-      "category": "Health",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/2b81abf006df.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/ebdf39968d17.jpg"
     },
     {
-      "id": "78d55a9aa334",
-      "title": "An appeal to Africans in 2027: Refuse to be the architect of your own misfortune, By Toyin Falola",
-      "summary": "My main advice to Africans at large in 2027 would be: do not be the authors of your own misfortune. Do not leave your future in the hands of people who have shown themselves incapable of running your present affairs satisfactorily.",
+      "id": "495ccc802dfa",
+      "title": "Troops Kill 19 Terrorists, Rescue 80 Kidnap Victims Nationwide",
+      "summary": "The operations, involving the Army, Navy and Air Force, also resulted in the surrender of terrorist fighters and their family members, the destruction of terrorist camps, the recovery of weapons and ammunition, and the dismantling of suspected improvised explosive device (IED) facilities.",
       "bullets": [
-        "My main advice to Africans at large in 2027 would be: do not be the authors of your own misfortune.",
-        "Do not leave your future in the hands of people who have shown themselves incapable of running your present affairs satisfactorily."
+        "The operations, involving the Army, Navy and Air Force, also resulted in the surrender of terrorist fighters and their family members, the destruction of terrorist camps, the recovery of weapons and ammunition, and the dismantling of suspected improvised explosive device (IED) facilities.",
+        "Verified report tracked directly from official coverage on Troops Kill 19 Terrorists, Rescue 80 Kidnap Victims Nat."
       ],
       "numbers": [
-        "2027"
+        "19",
+        "80"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/troops-kill-19-terrorists-rescue-80-kidnap-victims-nationwide/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/495ccc802dfa.jpg"
+    },
+    {
+      "id": "37a404ce3f9f",
+      "title": "Emir Of Ilorin’s Reception Of Atiku Not Political Endorsement – Palace",
+      "summary": "The clarification followed media publications and public interpretations of the former vice president’s visit to the Emir’s Palace on Sunday, December 27, 2026, which suggested possible political significance to the traditional ruler’s reception and remarks.",
+      "bullets": [
+        "The clarification followed media publications and public interpretations of the former vice president’s visit to the Emir’s Palace on Sunday, December 27, 2026, which suggested possible political significance to the traditional ruler’s reception and remarks.",
+        "Verified report tracked directly from official coverage on Emir Of Ilorin’s Reception Of Atiku Not Political Endor."
+      ],
+      "numbers": [
+        "27",
+        "2026"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/emir-of-ilorins-reception-of-atiku-not-political-endorsement-palace/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/37a404ce3f9f.jpg"
+    },
+    {
+      "id": "b43fc0eb6f8b",
+      "title": "Pastor Bolaji: Obinna breaks silence after release, launches $25,000 GoFundMe",
+      "summary": "“I have to hide myself for now; I am good.”",
+      "bullets": [
+        "“I have to hide myself for now; I am good.”",
+        "Verified report tracked directly from official coverage on Pastor Bolaji: Obinna breaks silence after release, lau."
+      ],
+      "numbers": [
+        "$25,000"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/columns/935329-an-appeal-to-africans-in-2027-refuse-to-be-the-architect-of-your-own-misfortune-by-toyin-falola.html",
-      "region": "Africa",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935424-pastor-bolaji-obinna-breaks-silence-after-release-launches-25000-gofundme.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T02:41:00.877436+00:00",
-      "image": "images/78d55a9aa334.jpg"
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/b43fc0eb6f8b.jpg"
+    },
+    {
+      "id": "4c350a1f2ac4",
+      "title": "Gunmen kill 21 in Zamfara a day before APC’s presidential campaign there",
+      "summary": "The killings occurred a day before Vice President Kashim Shettima promised to restore peace in Zamfara, as Amnesty International accused the authorities of failing to protect vulnerable communities.",
+      "bullets": [
+        "The killings occurred a day before Vice President Kashim Shettima promised to restore peace in Zamfara, as Amnesty International accused the authorities of failing to protect vulnerable communities.",
+        "Verified report tracked directly from official coverage on Gunmen kill 21 in Zamfara a day before APC’s presidenti."
+      ],
+      "numbers": [
+        "21"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935420-gunmen-kill-21-in-zamfara-a-day-before-apcs-presidential-campaign-there.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/4c350a1f2ac4.jpg"
+    },
+    {
+      "id": "bcfd4b5b8594",
+      "title": "Dozens killed, scores injured in Niger trailer crash",
+      "summary": "A trailer conveying passengers crashed along the Lapai-Lambata Road in Niger State, with the FRSC reporting 41 deaths and 71 injuries.",
+      "bullets": [
+        "A trailer conveying passengers crashed along the Lapai-Lambata Road in Niger State, with the FRSC reporting 41 deaths and 71 injuries.",
+        "Verified report tracked directly from official coverage on Dozens killed, scores injured in Niger trailer crash."
+      ],
+      "numbers": [
+        "41",
+        "71"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html",
+      "region": "West Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "image": "images/bcfd4b5b8594.jpg"
     }
   ]
 }
