@@ -1,113 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-29T10:12:20.406187+00:00",
-  "count": 43,
+  "updated_at": "2026-12-29T18:23:55.364814+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "dda7e83af6e3",
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-      "bullets": [
-        "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-        "Verified report tracked directly from official coverage on Afghanistan faces deepening humanitarian crisis in 2027."
-      ],
-      "numbers": [
-        "2027",
-        "16 million",
-        "7.5 million"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/dda7e83af6e3.jpg"
-    },
-    {
-      "id": "08374d1cb88a",
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-      "bullets": [
-        "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-        "Verified report tracked directly from official coverage on US military attack on Cuba violates international law s."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/08374d1cb88a.jpg"
-    },
-    {
-      "id": "31bac30a684d",
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-      "bullets": [
-        "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-        "Verified report tracked directly from official coverage on Increasing attacks against LGBTIQ+ people harm us all: ."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/31bac30a684d.jpg"
-    },
-    {
-      "id": "7bf072e07905",
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
-      "bullets": [
-        "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
-        "Verified report tracked directly from official coverage on UN envoy urges stronger protection for children caught ."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/7bf072e07905.jpg"
-    },
-    {
-      "id": "f13b37d49961",
-      "title": "12 reasons to be optimistic about global health in 2027",
-      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
-      "bullets": [
-        "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
-        "Verified report tracked directly from official coverage on 12 reasons to be optimistic about global health in 2027."
-      ],
-      "numbers": [
-        "12",
-        "2027",
-        "2026"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/f13b37d49961.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -126,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -149,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -172,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -193,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -214,8 +109,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "24d9a6379593",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA's (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out [&#8230;]",
+      "bullets": [
+        "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec.",
+        "Clouds like this are ideal locations for star formation."
+      ],
+      "numbers": [
+        "16",
+        "2026",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/24d9a6379593.jpg"
     },
     {
       "id": "d76cb4f4cd6b",
@@ -237,7 +155,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/d76cb4f4cd6b.jpg"
     },
     {
@@ -260,7 +178,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/d453942f3866.jpg"
     },
     {
@@ -284,7 +202,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/7a194f9c1ebd.jpg"
     },
     {
@@ -303,32 +221,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/eda1ba525b6e.jpg"
     },
     {
-      "id": "b0b8cba93df0",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million [&#8230;]",
+      "id": "cfcf2c7ce61b",
+      "title": "US strike on Havana in maps and images",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
       "bullets": [
-        "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.",
-        "18 image from NASA's James Webb Space Telescope."
+        "Satellite images showed at least one building had been almost entirely destroyed.",
+        "Verified report tracked directly from official coverage on US strike on Havana in maps and images."
       ],
-      "numbers": [
-        "602",
-        "18",
-        "8 million",
-        "5 million"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/b0b8cba93df0.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/cfcf2c7ce61b.jpg"
     },
     {
       "id": "78ca0165a451",
@@ -346,46 +259,67 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/78ca0165a451.jpg"
     },
     {
-      "id": "0bd96558233e",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "id": "018a58b3c0b7",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "bullets": [
-        "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-        "Verified report tracked directly from official coverage on Hasina's foiled homecoming tests India's gamble on Bang."
+        "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+        "Verified report tracked directly from official coverage on One dead and five injured after California Sikh temple ."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "source_url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/0bd96558233e.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/018a58b3c0b7.jpg"
     },
     {
-      "id": "06759c132dad",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "id": "84b69d53434c",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "bullets": [
-        "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-        "Verified report tracked directly from official coverage on Putin admits Russian cruise missile entered Finnish air."
+        "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+        "Verified report tracked directly from official coverage on Eleven-year-old becomes Mongolia's top Buddhist leader."
       ],
-      "numbers": [],
+      "numbers": [
+        "2023"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/06759c132dad.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/84b69d53434c.jpg"
+    },
+    {
+      "id": "95c2e93c1f0d",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "bullets": [
+        "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+        "Verified report tracked directly from official coverage on Pope welcomes Chow Chow puppy Max to Vatican."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/95c2e93c1f0d.jpg"
     },
     {
       "id": "8e785a821d60",
@@ -396,14 +330,14 @@
         "Verified report tracked directly from official coverage on Ukrainian pilot among four killed in plane crash near N."
       ],
       "numbers": [],
-      "source": "BBC World",
+      "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/8e785a821d60.jpg"
     },
     {
@@ -415,14 +349,14 @@
         "Verified report tracked directly from official coverage on UN warns of 'alarming' reports from Sudan as fears rise."
       ],
       "numbers": [],
-      "source": "BBC World",
+      "source": "BBC Africa",
       "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "region": "Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/f1a16e3755ba.jpg"
     },
     {
@@ -441,7 +375,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/1574a52bfeaf.jpg"
     },
     {
@@ -462,7 +396,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/cb2c8d79cc36.jpg"
     },
     {
@@ -483,272 +417,341 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
       "image": "images/09ad50672d44.jpg"
     },
     {
-      "id": "4ced95731860",
-      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+      "id": "6f73df4192d8",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "summary": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
       "bullets": [
-        "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-        "Verified report tracked directly from official coverage on Iran officials denounce US attack on Cuba, warn of ‘urg."
+        "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
+        "Verified report tracked directly from official coverage on Brazil, Canada and Mexico issue joint condemnation of U."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/6f73df4192d8.jpg"
+    },
+    {
+      "id": "3f93ae8b3fe1",
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+      "bullets": [
+        "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+        "Verified report tracked directly from official coverage on UK PM ‘can’t support’ but avoids condemning US attack o."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/4ced95731860.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/3f93ae8b3fe1.jpg"
     },
     {
-      "id": "8f940d7ff756",
-      "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-      "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+      "id": "d921161a91c3",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
       "bullets": [
-        "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
-        "Verified report tracked directly from official coverage on Black Sun, Crusader cross: How far-right symbols spread."
+        "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+        "Verified report tracked directly from official coverage on Why has Trump accused Cuba of funding Black Lives Matte."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/8f940d7ff756.jpg"
-    },
-    {
-      "id": "2de0bb89be54",
-      "title": "Seven killed as ethnic violence flares in India’s Manipur",
-      "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-      "bullets": [
-        "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-        "Verified report tracked directly from official coverage on Seven killed as ethnic violence flares in India’s Manip."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/2de0bb89be54.jpg"
-    },
-    {
-      "id": "38bf322e6a97",
-      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-      "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
-      "bullets": [
-        "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
-        "Verified report tracked directly from official coverage on Cristiano Ronaldo makes plea for world peace: ‘Stop the."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/38bf322e6a97.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/d921161a91c3.jpg"
     },
     {
-      "id": "23f2b6316346",
-      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-      "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+      "id": "550dddd84c2d",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
       "bullets": [
-        "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
-        "Verified report tracked directly from official coverage on Salva Kiir seeks to extend 15-year rule in South Sudan ."
+        "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+        "Verified report tracked directly from official coverage on Why is Trump doubling down on the Monroe Doctrine now?."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/550dddd84c2d.jpg"
+    },
+    {
+      "id": "832a5ab86c0f",
+      "title": "Russian attack on Ukraine kills three people",
+      "summary": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
+      "bullets": [
+        "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
+        "Verified report tracked directly from official coverage on Russian attack on Ukraine kills three people."
       ],
       "numbers": [
-        "15"
+        "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/23f2b6316346.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/832a5ab86c0f.jpg"
     },
     {
-      "id": "cacc3a4987e3",
-      "title": "Nigeria Calls For De-Escalation Of Tension Between US, Cuba",
-      "summary": "It urged parties to embrace diplomacy and dialogue in addressing their differences, in line with international law and the United Nations Charter.",
+      "id": "90417d271a3f",
+      "title": "‘Re-Election Campaign, Growing Tension On My Knees Are The Cause,’ Tinubu Presents 2027 Budget While Seated",
+      "summary": "President Bola Tinubu acknowledged that he was meant to stand to address the National Assembly.",
       "bullets": [
-        "It urged parties to embrace diplomacy and dialogue in addressing their differences, in line with international law and the United Nations Charter.",
-        "Verified report tracked directly from official coverage on Nigeria Calls For De-Escalation Of Tension Between US, ."
+        "President Bola Tinubu acknowledged that he was meant to stand to address the National Assembly.",
+        "Verified report tracked directly from official coverage on ‘Re-Election Campaign, Growing Tension On My Knees Are ."
       ],
-      "numbers": [],
+      "numbers": [
+        "2027"
+      ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/nigeria-calls-for-de-escalation-of-tension-between-us-cuba/",
+      "source_url": "https://www.channelstv.com/2026/12/29/re-election-campaign-growing-tension-on-my-knees-are-the-cause-tinubu-presents-2027-budget-while-seated/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/cacc3a4987e3.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/90417d271a3f.jpg"
     },
     {
-      "id": "91ffac133e5a",
-      "title": "‘They Were Dedicated Professionals,’ XEJet Mourns Crew Killed In Fatal Air Crash",
-      "summary": "It also confirmed that there were no passengers on board the aircraft when the accident occurred.",
+      "id": "489f7fa3f183",
+      "title": "FULL SPEECH: Tinubu Presents ₦69.38trn 2027 Budget To NASS",
+      "summary": "The proposed budget has an aggregate expenditure of ₦69.38 trillion.",
       "bullets": [
-        "It also confirmed that there were no passengers on board the aircraft when the accident occurred.",
-        "Verified report tracked directly from official coverage on ‘They Were Dedicated Professionals,’ XEJet Mourns Crew ."
+        "The proposed budget has an aggregate expenditure of ₦69.38 trillion.",
+        "Verified report tracked directly from official coverage on FULL SPEECH: Tinubu Presents ₦69.38trn 2027 Budget To N."
+      ],
+      "numbers": [
+        "₦69.38",
+        "2027",
+        "₦69.38 trillion"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/full-speech-tinubu-presents-%e2%82%a669-38trn-2027-budget-to-nass/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/489f7fa3f183.jpg"
+    },
+    {
+      "id": "f78e7df3a79d",
+      "title": "Abandoning Tinubu’s Reforms Will Set Nigeria Backwards, Abe Warns",
+      "summary": "The former Rivers South-East Senator said Nigeria must sustain its current policy direction, arguing that reversing the reforms would undermine the progress already made.",
+      "bullets": [
+        "The former Rivers South-East Senator said Nigeria must sustain its current policy direction, arguing that reversing the reforms would undermine the progress already made.",
+        "Verified report tracked directly from official coverage on Abandoning Tinubu’s Reforms Will Set Nigeria Backwards,."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/they-were-dedicated-professionals-xejet-mourns-crew-killed-in-fatal-air-crash/",
+      "source_url": "https://www.channelstv.com/2026/12/29/abandoning-tinubus-reforms-will-set-nigeria-backwards-abe-warns/",
       "region": "Nigeria",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/91ffac133e5a.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/f78e7df3a79d.jpg"
     },
     {
-      "id": "ebdf39968d17",
-      "title": "Tinubu Condoles With Chad Over Killing Of 56 Soldiers By Boko Haram",
-      "summary": "The President noted that Nigeria and Chad share deep historical, cultural and security ties, and that an attack on Chadian forces is an attack on the collective peace and stability of the Lake Chad region.",
+      "id": "7565086d43c0",
+      "title": "We’ve Laid Foundation For A Single, Coherent Annual Budget From Now On – Tinubu",
+      "summary": "Tinubu said this on Tuesday while presenting the 2027 Appropriation Bill to a joint session of the National Assembly in Abuja.",
       "bullets": [
-        "The President noted that Nigeria and Chad share deep historical, cultural and security ties, and that an attack on Chadian forces is an attack on the collective peace and stability of the Lake Chad region.",
-        "Verified report tracked directly from official coverage on Tinubu Condoles With Chad Over Killing Of 56 Soldiers B."
+        "Tinubu said this on Tuesday while presenting the 2027 Appropriation Bill to a joint session of the National Assembly in Abuja.",
+        "Verified report tracked directly from official coverage on We’ve Laid Foundation For A Single, Coherent Annual Bud."
       ],
       "numbers": [
-        "56"
+        "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/tinubu-condoles-with-chad-over-killing-of-56-soldiers-by-boko-haram/",
+      "source_url": "https://www.channelstv.com/2026/12/29/weve-laid-foundation-for-a-single-coherent-annual-budget-from-now-on-tinubu/",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/ebdf39968d17.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/7565086d43c0.jpg"
     },
     {
-      "id": "495ccc802dfa",
-      "title": "Troops Kill 19 Terrorists, Rescue 80 Kidnap Victims Nationwide",
-      "summary": "The operations, involving the Army, Navy and Air Force, also resulted in the surrender of terrorist fighters and their family members, the destruction of terrorist camps, the recovery of weapons and ammunition, and the dismantling of suspected improvised explosive device (IED) facilities.",
+      "id": "99d07a7c1825",
+      "title": "National Assembly Passed Over 121 Bills During Tinubu’s Tenure — Akpabio",
+      "summary": "Akpabio gave the achievement of both chambers at the presentation of the N68 trillion spending plan and 2027 budget proposal of Tinubu at the National Assembly on Tuesday.",
       "bullets": [
-        "The operations, involving the Army, Navy and Air Force, also resulted in the surrender of terrorist fighters and their family members, the destruction of terrorist camps, the recovery of weapons and ammunition, and the dismantling of suspected improvised explosive device (IED) facilities.",
-        "Verified report tracked directly from official coverage on Troops Kill 19 Terrorists, Rescue 80 Kidnap Victims Nat."
+        "Akpabio gave the achievement of both chambers at the presentation of the N68 trillion spending plan and 2027 budget proposal of Tinubu at the National Assembly on Tuesday.",
+        "Verified report tracked directly from official coverage on National Assembly Passed Over 121 Bills During Tinubu’s."
       ],
       "numbers": [
-        "19",
-        "80"
+        "121",
+        "68 trillion",
+        "2027"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/troops-kill-19-terrorists-rescue-80-kidnap-victims-nationwide/",
+      "source_url": "https://www.channelstv.com/2026/12/29/national-assembly-passed-over-121-bills-during-tinubus-tenure-akpabio/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/495ccc802dfa.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/99d07a7c1825.jpg"
     },
     {
-      "id": "37a404ce3f9f",
-      "title": "Emir Of Ilorin’s Reception Of Atiku Not Political Endorsement – Palace",
-      "summary": "The clarification followed media publications and public interpretations of the former vice president’s visit to the Emir’s Palace on Sunday, December 27, 2026, which suggested possible political significance to the traditional ruler’s reception and remarks.",
+      "id": "c30f66687f44",
+      "title": "2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates",
+      "summary": "Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired.",
       "bullets": [
-        "The clarification followed media publications and public interpretations of the former vice president’s visit to the Emir’s Palace on Sunday, December 27, 2026, which suggested possible political significance to the traditional ruler’s reception and remarks.",
-        "Verified report tracked directly from official coverage on Emir Of Ilorin’s Reception Of Atiku Not Political Endor."
+        "Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired.",
+        "Verified report tracked directly from official coverage on 2027: ADC appeals leadership judgement at Supreme Court."
       ],
       "numbers": [
-        "27",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/emir-of-ilorins-reception-of-atiku-not-political-endorsement-palace/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/37a404ce3f9f.jpg"
-    },
-    {
-      "id": "b43fc0eb6f8b",
-      "title": "Pastor Bolaji: Obinna breaks silence after release, launches $25,000 GoFundMe",
-      "summary": "“I have to hide myself for now; I am good.”",
-      "bullets": [
-        "“I have to hide myself for now; I am good.”",
-        "Verified report tracked directly from official coverage on Pastor Bolaji: Obinna breaks silence after release, lau."
-      ],
-      "numbers": [
-        "$25,000"
+        "2027",
+        "24"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935424-pastor-bolaji-obinna-breaks-silence-after-release-launches-25000-gofundme.html",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935547-2027-adc-appeals-leadership-judgement-at-supreme-court-warns-inec-against-delisting-candidates.html",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/b43fc0eb6f8b.jpg"
-    },
-    {
-      "id": "4c350a1f2ac4",
-      "title": "Gunmen kill 21 in Zamfara a day before APC’s presidential campaign there",
-      "summary": "The killings occurred a day before Vice President Kashim Shettima promised to restore peace in Zamfara, as Amnesty International accused the authorities of failing to protect vulnerable communities.",
-      "bullets": [
-        "The killings occurred a day before Vice President Kashim Shettima promised to restore peace in Zamfara, as Amnesty International accused the authorities of failing to protect vulnerable communities.",
-        "Verified report tracked directly from official coverage on Gunmen kill 21 in Zamfara a day before APC’s presidenti."
-      ],
-      "numbers": [
-        "21"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935420-gunmen-kill-21-in-zamfara-a-day-before-apcs-presidential-campaign-there.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/4c350a1f2ac4.jpg"
-    },
-    {
-      "id": "bcfd4b5b8594",
-      "title": "Dozens killed, scores injured in Niger trailer crash",
-      "summary": "A trailer conveying passengers crashed along the Lapai-Lambata Road in Niger State, with the FRSC reporting 41 deaths and 71 injuries.",
-      "bullets": [
-        "A trailer conveying passengers crashed along the Lapai-Lambata Road in Niger State, with the FRSC reporting 41 deaths and 71 injuries.",
-        "Verified report tracked directly from official coverage on Dozens killed, scores injured in Niger trailer crash."
-      ],
-      "numbers": [
-        "41",
-        "71"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html",
-      "region": "West Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T10:12:20.406187+00:00",
-      "image": "images/bcfd4b5b8594.jpg"
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/c30f66687f44.jpg"
+    },
+    {
+      "id": "54b8b63748ce",
+      "title": "2027 Budget: Tinubu promises more student loans, vocational training",
+      "summary": "President Tinubu identified education and skills acquisition as major priorities in the 2027 budget, promising to expand the student loan scheme and strengthen technical and vocational training.",
+      "bullets": [
+        "President Tinubu identified education and skills acquisition as major priorities in the 2027 budget, promising to expand the student loan scheme and strengthen technical and vocational training.",
+        "Verified report tracked directly from official coverage on 2027 Budget: Tinubu promises more student loans, vocati."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935545-2027-budget-tinubu-promises-more-student-loans-vocational-training.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/54b8b63748ce.jpg"
+    },
+    {
+      "id": "338d0591502d",
+      "title": "Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25%",
+      "summary": "“We want small businesses to become medium-sized, medium-sized businesses to become large enterprises, and Nigerian enterprises to become globally competitive multinationals,” Mr Tinubu said.",
+      "bullets": [
+        "“We want small businesses to become medium-sized, medium-sized businesses to become large enterprises, and Nigerian enterprises to become globally competitive multinationals,” Mr Tinubu said.",
+        "Verified report tracked directly from official coverage on Tinubu proposes raising tax-free income threshold to N1."
+      ],
+      "numbers": [
+        "1.2 million",
+        "25%"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935542-tinubu-proposes-raising-tax-free-income-threshold-to-n1-2-million-cutting-corporate-tax-to-25.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/338d0591502d.jpg"
+    },
+    {
+      "id": "28b18f071bb5",
+      "title": "How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA",
+      "summary": "The pilot involves testing a blend comprising 90 per cent Premium Motor Spirit (PMS) and 10 per cent anhydrous ethanol at selected filling stations in Lagos and Abuja.",
+      "bullets": [
+        "The pilot involves testing a blend comprising 90 per cent Premium Motor Spirit (PMS) and 10 per cent anhydrous ethanol at selected filling stations in Lagos and Abuja.",
+        "Verified report tracked directly from official coverage on How motorists can register for FG’s ethanol-blended pet."
+      ],
+      "numbers": [
+        "90",
+        "10"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935540-how-motorists-can-register-for-fgs-ethanol-blended-petrol-trial-nmdpra.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/28b18f071bb5.jpg"
+    },
+    {
+      "id": "36f39726f9e4",
+      "title": "Nigerian Navy renovates, equips hospital in Plateau, pledges continued support",
+      "summary": "The intervention included renovating and furnishing the hospital's general patients' ward, installing an ultrasound scanning machine, and providing a borehole to improve water supply, hygiene, and sanitation at the facility",
+      "bullets": [
+        "The intervention included renovating and furnishing the hospital's general patients' ward, installing an ultrasound scanning machine, and providing a borehole to improve water supply, hygiene, and sanitation at the facility",
+        "Verified report tracked directly from official coverage on Nigerian Navy renovates, equips hospital in Plateau, pl."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/regional/north-central/935538-nigerian-navy-renovates-equips-hospital-in-plateau-pledges-continued-support.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/36f39726f9e4.jpg"
+    },
+    {
+      "id": "9d91cbe8eeec",
+      "title": "Oil exploration to resume in Ogoniland after 2027 elections — NUPRC chair",
+      "summary": "Ogoniland oil exploration will resume after the 2027 elections, NUPRC board chairman Magnus Abe says, citing jobs, poverty reduction and Tinubu's backing. Read More: https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/",
+      "bullets": [
+        "Ogoniland oil exploration will resume after the 2027 elections, NUPRC board chairman Magnus Abe says, citing jobs, poverty reduction and Tinubu's backing.",
+        "Read More: https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/"
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "image": "images/9d91cbe8eeec.jpg"
     }
   ]
 }
