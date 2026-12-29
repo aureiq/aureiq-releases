@@ -1,8 +1,50 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-28T19:44:04.029122+00:00",
+  "updated_at": "2026-12-29T02:41:00.877436+00:00",
   "count": 45,
   "stories": [
+    {
+      "id": "dda7e83af6e3",
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+      "bullets": [
+        "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+        "Verified report tracked directly from official coverage on Afghanistan faces deepening humanitarian crisis in 2027."
+      ],
+      "numbers": [
+        "2027",
+        "16 million",
+        "7.5 million"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/dda7e83af6e3.jpg"
+    },
+    {
+      "id": "08374d1cb88a",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+      "bullets": [
+        "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+        "Verified report tracked directly from official coverage on US military attack on Cuba violates international law s."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/08374d1cb88a.jpg"
+    },
     {
       "id": "31bac30a684d",
       "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
@@ -19,7 +61,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/31bac30a684d.jpg"
     },
     {
@@ -40,7 +82,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/7bf072e07905.jpg"
     },
     {
@@ -63,49 +105,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/f13b37d49961.jpg"
-    },
-    {
-      "id": "2f78f95df34c",
-      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
-      "bullets": [
-        "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
-        "Verified report tracked directly from official coverage on Ecuador: El Niño-linked rains leave over 100 dead, trig."
-      ],
-      "numbers": [
-        "100",
-        "373,000"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/2f78f95df34c.jpg"
-    },
-    {
-      "id": "c8f6680aaf12",
-      "title": "Escalating violence forces thousands to flee in Sudan",
-      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
-      "bullets": [
-        "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
-        "Verified report tracked directly from official coverage on Escalating violence forces thousands to flee in Sudan."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/c8f6680aaf12.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -125,7 +126,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -148,7 +149,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -171,7 +172,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -192,7 +193,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -213,8 +214,32 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "7a194f9c1ebd",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations [&#8230;]",
+      "bullets": [
+        "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
+        "With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords."
+      ],
+      "numbers": [
+        "2027",
+        "40%",
+        "1967",
+        "20"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/7a194f9c1ebd.jpg"
     },
     {
       "id": "eda1ba525b6e",
@@ -232,7 +257,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/eda1ba525b6e.jpg"
     },
     {
@@ -256,7 +281,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/b0b8cba93df0.jpg"
     },
     {
@@ -279,7 +304,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/b2de78161245.jpg"
     },
     {
@@ -300,52 +325,27 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/4d3ed1051472.jpg"
     },
     {
-      "id": "2ccc1268ccdb",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "id": "0bd96558233e",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "Verified report tracked directly from official coverage on Hasina's foiled homecoming tests India's gamble on Bang."
       ],
-      "numbers": [
-        "2026",
-        "27",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/2ccc1268ccdb.jpg"
-    },
-    {
-      "id": "f08edb6c1e29",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "bullets": [
-        "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-        "Verified report tracked directly from official coverage on Ousted PM Sheikh Hasina vows to try again after failed ."
-      ],
-      "numbers": [
-        "79"
-      ],
+      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/f08edb6c1e29.jpg"
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/0bd96558233e.jpg"
     },
     {
       "id": "bf0e3557a794",
@@ -363,7 +363,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/bf0e3557a794.jpg"
     },
     {
@@ -382,7 +382,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/e5b2ec217893.jpg"
     },
     {
@@ -401,7 +401,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/51f8dd71514e.jpg"
     },
     {
@@ -422,7 +422,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/befc3f67abe5.jpg"
     },
     {
@@ -441,7 +441,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/1574a52bfeaf.jpg"
     },
     {
@@ -462,7 +462,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/cb2c8d79cc36.jpg"
     },
     {
@@ -483,8 +483,29 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/09ad50672d44.jpg"
+    },
+    {
+      "id": "09eda134a02b",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "bullets": [
+        "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+        "Verified report tracked directly from official coverage on Brilliant Bedingham leaves England needing history."
+      ],
+      "numbers": [
+        "182"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/09eda134a02b.jpg"
     },
     {
       "id": "a5a91e6fa084",
@@ -502,134 +523,175 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/a5a91e6fa084.jpg"
     },
     {
-      "id": "889b7ca51a62",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "id": "869f6d1fc65b",
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "summary": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
       "bullets": [
-        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-        "Verified report tracked directly from official coverage on Boko Haram kills 56 Chad soldiers near Niger border, ar."
-      ],
-      "numbers": [
-        "56"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "region": "West Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/889b7ca51a62.jpg"
-    },
-    {
-      "id": "d046a4c0f5fe",
-      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-      "bullets": [
-        "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-        "Verified report tracked directly from official coverage on Thailand’s Supreme Court suspends 25 senators in allege."
-      ],
-      "numbers": [
-        "25",
-        "77",
-        "2024"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/d046a4c0f5fe.jpg"
-    },
-    {
-      "id": "e5c8366e13a0",
-      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-      "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
-      "bullets": [
-        "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
-        "Verified report tracked directly from official coverage on ‘Treacherous attack’: Cuba severs diplomatic ties with ."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/e5c8366e13a0.jpg"
-    },
-    {
-      "id": "aa83e37da91f",
-      "title": "Damage and destruction at Cuban site after US strikes",
-      "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
-      "bullets": [
-        "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
-        "Verified report tracked directly from official coverage on Damage and destruction at Cuban site after US strikes."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/aa83e37da91f.jpg"
-    },
-    {
-      "id": "98becdc63a62",
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
-      "bullets": [
-        "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
-        "Verified report tracked directly from official coverage on Russian strikes kill 8 in Ukraine as Putin confirms mis."
+        "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
+        "Verified report tracked directly from official coverage on Thousands flee Sudan border fighting as Ethiopia tensio."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "region": "Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/98becdc63a62.jpg"
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/869f6d1fc65b.jpg"
     },
     {
-      "id": "bfab355a9052",
-      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-      "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+      "id": "b5640ee036d9",
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
       "bullets": [
-        "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
-        "Verified report tracked directly from official coverage on Trump: Cuba was ‘a direct threat to our homeland’."
+        "Eastern Libya’s new military commander Saddam Haftar takes oath",
+        "Verified report tracked directly from official coverage on Eastern Libya’s new military commander Saddam Haftar ta."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/bfab355a9052.jpg"
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/b5640ee036d9.jpg"
+    },
+    {
+      "id": "f84fd78603cd",
+      "title": "What does the US stand to gain from attacking Cuba?",
+      "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+      "bullets": [
+        "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+        "Verified report tracked directly from official coverage on What does the US stand to gain from attacking Cuba?."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/f84fd78603cd.jpg"
+    },
+    {
+      "id": "703c797bbacc",
+      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "bullets": [
+        "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+        "Verified report tracked directly from official coverage on Southern Australia warned of ‘catastrophic’ bushfire ri."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/703c797bbacc.jpg"
+    },
+    {
+      "id": "b0e9eb42a5c4",
+      "title": "Trump blames Cuba for funding Black Lives Matter protests",
+      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "bullets": [
+        "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+        "Verified report tracked directly from official coverage on Trump blames Cuba for funding Black Lives Matter protes."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/b0e9eb42a5c4.jpg"
+    },
+    {
+      "id": "37fe1b9441ba",
+      "title": "Summer Walker, Odeal, Fridayy Lead R&B Showcase At Detty December Fest In Lagos",
+      "summary": "The concert, held at the Detty December Village in Ilubirin, Lagos, brought together international and Nigerian performers as part of the festival’s 13-day programme, running from December 18 to 30.",
+      "bullets": [
+        "The concert, held at the Detty December Village in Ilubirin, Lagos, brought together international and Nigerian performers as part of the festival’s 13-day programme, running from December 18 to 30.",
+        "Verified report tracked directly from official coverage on Summer Walker, Odeal, Fridayy Lead R&B Showcase At Dett."
+      ],
+      "numbers": [
+        "13",
+        "18",
+        "30"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/summer-walker-odeal-fridayy-lead-rb-showcase-at-detty-december-fest-in-lagos/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/37fe1b9441ba.jpg"
+    },
+    {
+      "id": "45de85a5b516",
+      "title": "‘You Gave Me Love More Than I Imagined,’ Adekunle Gold Thanks Fans After Sold-Out ‘Greatest Showman’ Concert",
+      "summary": "The two performances featured Adekunle Gold's 79th Element Band alongside the 55-piece Musical Society of Nigeria (MUSON) Orchestra, with orchestral arrangements of songs from his catalogue.",
+      "bullets": [
+        "The two performances featured Adekunle Gold's 79th Element Band alongside the 55-piece Musical Society of Nigeria (MUSON) Orchestra, with orchestral arrangements of songs from his catalogue.",
+        "Verified report tracked directly from official coverage on ‘You Gave Me Love More Than I Imagined,’ Adekunle Gold ."
+      ],
+      "numbers": [
+        "79",
+        "55"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/you-gave-me-love-more-than-i-imagined-adekunle-gold-thanks-fans-after-sold-out-greatest-showman-concert/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/45de85a5b516.jpg"
+    },
+    {
+      "id": "4d248de39dfd",
+      "title": "2027 Elections: Why Nigerians Should Trust INEC And Give Us A Chance – Amupitan",
+      "summary": "Amupitan said Nigerians should not hold the current leadership of the commission responsible for longstanding problems with the voters' register and shortcomings in previous elections.",
+      "bullets": [
+        "Amupitan said Nigerians should not hold the current leadership of the commission responsible for longstanding problems with the voters' register and shortcomings in previous elections.",
+        "Verified report tracked directly from official coverage on 2027 Elections: Why Nigerians Should Trust INEC And Giv."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/2027-elections-why-nigerians-should-trust-inec-and-give-us-a-chance-amupitan/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/4d248de39dfd.jpg"
     },
     {
       "id": "4a47f417f116",
-      "title": "Nigeria’s Economy in 2026: Between Reform and Reality",
+      "title": "Nigeria’s Economy In 2026: Between Reform And Reality",
       "summary": "Growth returned, inflation moderated and investment confidence improved. But did economic recovery reach ordinary Nigerians? A Channels Television Special Report &#124; Part Two",
       "bullets": [
         "Growth returned, inflation moderated and investment confidence improved.",
@@ -646,109 +708,50 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
       "image": "images/4a47f417f116.jpg"
     },
     {
-      "id": "6b44ba2bc3d9",
-      "title": "2027: We Have Revised Framework To Enable Displaced Nigerians Vote – Amupitan",
-      "summary": "He said the commission worked with its partners and officials in states affected by insecurity to review the framework over a three-day period.",
+      "id": "2b81abf006df",
+      "title": "INEC Suspends 19 Staff Over Voter Registration Irregularities, Vows Tough Action Against Errant Officials",
+      "summary": "Chairman of the Commission, Joash Amupitan, said the electoral body is determined to identify and sanction officials whose actions could undermine the credibility of the electoral process.",
       "bullets": [
-        "He said the commission worked with its partners and officials in states affected by insecurity to review the framework over a three-day period.",
-        "Verified report tracked directly from official coverage on 2027: We Have Revised Framework To Enable Displaced Nig."
+        "Chairman of the Commission, Joash Amupitan, said the electoral body is determined to identify and sanction officials whose actions could undermine the credibility of the electoral process.",
+        "Verified report tracked directly from official coverage on INEC Suspends 19 Staff Over Voter Registration Irregula."
+      ],
+      "numbers": [
+        "19"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/28/inec-suspends-19-staff-over-voter-registration-irregularities-vows-tough-action-against-errant-officials/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/2b81abf006df.jpg"
+    },
+    {
+      "id": "78d55a9aa334",
+      "title": "An appeal to Africans in 2027: Refuse to be the architect of your own misfortune, By Toyin Falola",
+      "summary": "My main advice to Africans at large in 2027 would be: do not be the authors of your own misfortune. Do not leave your future in the hands of people who have shown themselves incapable of running your present affairs satisfactorily.",
+      "bullets": [
+        "My main advice to Africans at large in 2027 would be: do not be the authors of your own misfortune.",
+        "Do not leave your future in the hands of people who have shown themselves incapable of running your present affairs satisfactorily."
       ],
       "numbers": [
         "2027"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/2027-inec-revises-framework-to-enable-displaced-nigerians-vote/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/6b44ba2bc3d9.jpg"
-    },
-    {
-      "id": "0f6430ab49af",
-      "title": "INEC Seeks Election Offences Task Force To Prosecute Perpetrators Of Violence",
-      "summary": "According to Amupitan, the proposed arrangement is particularly necessary to address violence ahead of elections, including cases involving murder.",
-      "bullets": [
-        "According to Amupitan, the proposed arrangement is particularly necessary to address violence ahead of elections, including cases involving murder.",
-        "Verified report tracked directly from official coverage on INEC Seeks Election Offences Task Force To Prosecute Pe."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/inec-seeks-election-offences-task-force-to-prosecute-perpetrators-of-violence/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/0f6430ab49af.jpg"
-    },
-    {
-      "id": "894bdf5b60b4",
-      "title": "It Was A Difficult Decision, Amupitan Says On Accepting INEC Chairman Position",
-      "summary": "The INEC chairman explained that he began considering the offer after being approached on the strength of his experience as a senior lawyer and forensic practitioner.",
-      "bullets": [
-        "The INEC chairman explained that he began considering the offer after being approached on the strength of his experience as a senior lawyer and forensic practitioner.",
-        "Verified report tracked directly from official coverage on It Was A Difficult Decision, Amupitan Says On Accepting."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/it-was-a-difficult-decision-amupitan-says-on-accepting-inec-chairman-position/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/894bdf5b60b4.jpg"
-    },
-    {
-      "id": "5ba156f1c88b",
-      "title": "JUST IN: No Postponement Of 2027 Election, INEC Chairman Assures Nigerians",
-      "summary": "Amupitan explained that INEC had identified 14 major milestones in its revised election timetable and had completed 11 of them.",
-      "bullets": [
-        "Amupitan explained that INEC had identified 14 major milestones in its revised election timetable and had completed 11 of them.",
-        "Verified report tracked directly from official coverage on JUST IN: No Postponement Of 2027 Election, INEC Chairma."
-      ],
-      "numbers": [
-        "2027",
-        "14",
-        "11"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/28/just-in-no-postponement-of-2027-election-inec-chairman-assures-nigerians/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/5ba156f1c88b.jpg"
-    },
-    {
-      "id": "58f4fdd7d114",
-      "title": "A Christmas re-awakening message for Nigerian pastors & church leaders, By Ayo Akerele",
-      "summary": "Christianity is fundamentally rooted in love, forgiveness, mercy, and compassion. As we speak, I believe Satan has successfully penetrated significant sections of the Nigerian Church and introduced a distorted version of the gospel.",
-      "bullets": [
-        "Christianity is fundamentally rooted in love, forgiveness, mercy, and compassion.",
-        "As we speak, I believe Satan has successfully penetrated significant sections of the Nigerian Church and introduced a distorted version of the gospel."
-      ],
-      "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/935327-a-christmas-re-awakening-message-for-nigerian-pastors-church-leaders-by-ayo-akerele.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "source_url": "https://www.premiumtimesng.com/opinion/columns/935329-an-appeal-to-africans-in-2027-refuse-to-be-the-architect-of-your-own-misfortune-by-toyin-falola.html",
+      "region": "Africa",
+      "category": "Health",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-28T19:44:04.029122+00:00",
-      "image": "images/58f4fdd7d114.jpg"
+      "published_at": "2026-12-29T02:41:00.877436+00:00",
+      "image": "images/78d55a9aa334.jpg"
     }
   ]
 }
