@@ -1,8 +1,109 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-29T18:23:55.364814+00:00",
-  "count": 40,
+  "updated_at": "2026-12-29T23:59:28.381413+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "3f63c6d90133",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+      "bullets": [
+        "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+        "Verified report tracked directly from official coverage on Sudan: WFP reaches fewer people as funding falls short."
+      ],
+      "numbers": [
+        "900,000"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/3f63c6d90133.jpg"
+    },
+    {
+      "id": "5a4a2ee1c4cd",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+      "bullets": [
+        "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+        "Verified report tracked directly from official coverage on Security Council LIVE: US attack on Cuba."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/5a4a2ee1c4cd.jpg"
+    },
+    {
+      "id": "46486e5ee4d6",
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+      "bullets": [
+        "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+        "Verified report tracked directly from official coverage on Haitians want ‘future with hope’: UN deputy chief."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/46486e5ee4d6.jpg"
+    },
+    {
+      "id": "dda7e83af6e3",
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+      "bullets": [
+        "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+        "Verified report tracked directly from official coverage on Afghanistan faces deepening humanitarian crisis in 2027."
+      ],
+      "numbers": [
+        "2027",
+        "16 million",
+        "7.5 million"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/dda7e83af6e3.jpg"
+    },
+    {
+      "id": "08374d1cb88a",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+      "bullets": [
+        "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+        "Verified report tracked directly from official coverage on US military attack on Cuba violates international law s."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/08374d1cb88a.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +122,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +145,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +168,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +189,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +210,31 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "241ed91e79ec",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]",
+      "bullets": [
+        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+        "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million."
+      ],
+      "numbers": [
+        "$1 million",
+        "$495 million",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/241ed91e79ec.jpg"
     },
     {
       "id": "24d9a6379593",
@@ -132,7 +256,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/24d9a6379593.jpg"
     },
     {
@@ -155,7 +279,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/d76cb4f4cd6b.jpg"
     },
     {
@@ -178,7 +302,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/d453942f3866.jpg"
     },
     {
@@ -202,46 +326,46 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/7a194f9c1ebd.jpg"
     },
     {
-      "id": "eda1ba525b6e",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "id": "0a49563351ff",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "bullets": [
-        "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-        "Verified report tracked directly from official coverage on From Acquisition to Applications: How the CSDA Program ."
-      ],
-      "numbers": [],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/eda1ba525b6e.jpg"
-    },
-    {
-      "id": "cfcf2c7ce61b",
-      "title": "US strike on Havana in maps and images",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "bullets": [
-        "Satellite images showed at least one building had been almost entirely destroyed.",
-        "Verified report tracked directly from official coverage on US strike on Havana in maps and images."
+        "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "Verified report tracked directly from official coverage on US defends attack on Cuba after fierce criticism from C."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/0a49563351ff.jpg"
+    },
+    {
+      "id": "92fcf46f8c52",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "bullets": [
+        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "Verified report tracked directly from official coverage on Cubans tell of anxiety and fears over what could follow."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/cfcf2c7ce61b.jpg"
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/92fcf46f8c52.jpg"
     },
     {
       "id": "78ca0165a451",
@@ -259,7 +383,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/78ca0165a451.jpg"
     },
     {
@@ -278,7 +402,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/018a58b3c0b7.jpg"
     },
     {
@@ -299,27 +423,8 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/84b69d53434c.jpg"
-    },
-    {
-      "id": "95c2e93c1f0d",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "bullets": [
-        "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-        "Verified report tracked directly from official coverage on Pope welcomes Chow Chow puppy Max to Vatican."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/95c2e93c1f0d.jpg"
     },
     {
       "id": "8e785a821d60",
@@ -337,7 +442,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/8e785a821d60.jpg"
     },
     {
@@ -356,8 +461,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/f1a16e3755ba.jpg"
+    },
+    {
+      "id": "b475bed00b20",
+      "title": "England crumble to huge defeat in second Test",
+      "summary": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "bullets": [
+        "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+        "Verified report tracked directly from official coverage on England crumble to huge defeat in second Test."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/b475bed00b20.jpg"
     },
     {
       "id": "1574a52bfeaf",
@@ -375,7 +499,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/1574a52bfeaf.jpg"
     },
     {
@@ -396,362 +520,228 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
       "image": "images/cb2c8d79cc36.jpg"
     },
     {
-      "id": "09ad50672d44",
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+      "id": "1346dc867914",
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "summary": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
       "bullets": [
-        "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-        "Verified report tracked directly from official coverage on Trump says he plans to ban US cash transfers to Somalia."
+        "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+        "Verified report tracked directly from official coverage on Iran warns Seoul over expanding naval operations near S."
       ],
       "numbers": [
-        "$2"
+        "039"
       ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/1346dc867914.jpg"
+    },
+    {
+      "id": "40edfd3046db",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "bullets": [
+        "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+        "Verified report tracked directly from official coverage on Zelenskyy warns Russia planning significant New Year’s ."
+      ],
+      "numbers": [
+        "70"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/40edfd3046db.jpg"
+    },
+    {
+      "id": "20d2836bd16d",
+      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+      "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+      "bullets": [
+        "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+        "Verified report tracked directly from official coverage on Palestinian-American father held in Israel’s Ofer priso."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/20d2836bd16d.jpg"
+    },
+    {
+      "id": "ada5c2b4cb5b",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+      "bullets": [
+        "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+        "Verified report tracked directly from official coverage on Could Havana invoke Cuba’s ‘War of the Whole People’ do."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/ada5c2b4cb5b.jpg"
+    },
+    {
+      "id": "b281bb004c2b",
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+      "bullets": [
+        "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+        "Verified report tracked directly from official coverage on Hezbollah supporters block Beirut roads over push to di."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/b281bb004c2b.jpg"
+    },
+    {
+      "id": "ca93f3944eab",
+      "title": "2027: ‘Stop Obi, Atiku Or Makinde From Contesting, You’re Calling For Revolution’ — Uzokwe",
+      "summary": "He said political leaders should be allowed to test their popularity at the polls rather than have their participation in the election blocked.",
+      "bullets": [
+        "He said political leaders should be allowed to test their popularity at the polls rather than have their participation in the election blocked.",
+        "Verified report tracked directly from official coverage on 2027: ‘Stop Obi, Atiku Or Makinde From Contesting, You’."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/2027-stop-obi-atiku-or-makinde-from-contesting-youre-calling-for-revolution-uzokwe/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/ca93f3944eab.jpg"
+    },
+    {
+      "id": "47351e3de9fd",
+      "title": "XEJet Suspends Scheduled Flights After Fatal Owerri Crash",
+      "summary": "According to the airline, the temporary suspension will allow it to review its operational systems, processes and procedures following the crash.",
+      "bullets": [
+        "According to the airline, the temporary suspension will allow it to review its operational systems, processes and procedures following the crash.",
+        "Verified report tracked directly from official coverage on XEJet Suspends Scheduled Flights After Fatal Owerri Cra."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/xejet-suspends-scheduled-flights-after-fatal-owerri-crash/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/47351e3de9fd.jpg"
+    },
+    {
+      "id": "2e2666e1ad4a",
+      "title": "Tinubu Condemns Zamfara Attack, Orders Security Operations In Affected Communities",
+      "summary": "He directed security agencies to intensify operations in Bukkuyum, Kauran Namoda and other communities recently affected by banditry.",
+      "bullets": [
+        "He directed security agencies to intensify operations in Bukkuyum, Kauran Namoda and other communities recently affected by banditry.",
+        "Verified report tracked directly from official coverage on Tinubu Condemns Zamfara Attack, Orders Security Operati."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/tinubu-condemns-zamfara-attack-orders-security-operations-in-affected-communities/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/2e2666e1ad4a.jpg"
+    },
+    {
+      "id": "c94cee53bc1d",
+      "title": "26 Years After ECOMOG, Nigerian Navy Ship Arrives In Sierra Leone With ECOWAS Supplies",
+      "summary": "The Commander of NNS Kada, Navy Captain Ali Ejeh, described the voyage as smooth despite the challenges encountered during the journey.",
+      "bullets": [
+        "The Commander of NNS Kada, Navy Captain Ali Ejeh, described the voyage as smooth despite the challenges encountered during the journey.",
+        "Verified report tracked directly from official coverage on 26 Years After ECOMOG, Nigerian Navy Ship Arrives In Si."
+      ],
+      "numbers": [
+        "26"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/26-years-after-ecomog-nigerian-navy-ship-arrives-in-sierra-leone-with-ecowas-supplies/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/c94cee53bc1d.jpg"
+    },
+    {
+      "id": "3e975b63be87",
+      "title": "Gas Explosion Kills Three At Panel Beater’s Workshop In Niger",
+      "summary": "The explosion reportedly caused extensive damage, affecting vehicles and parts of nearby properties.",
+      "bullets": [
+        "The explosion reportedly caused extensive damage, affecting vehicles and parts of nearby properties.",
+        "Verified report tracked directly from official coverage on Gas Explosion Kills Three At Panel Beater’s Workshop In."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/29/gas-explosion-kills-three-at-panel-beaters-workshop-in-niger/",
       "region": "West Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/09ad50672d44.jpg"
-    },
-    {
-      "id": "6f73df4192d8",
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "summary": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
-      "bullets": [
-        "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
-        "Verified report tracked directly from official coverage on Brazil, Canada and Mexico issue joint condemnation of U."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/6f73df4192d8.jpg"
-    },
-    {
-      "id": "3f93ae8b3fe1",
-      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-      "bullets": [
-        "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-        "Verified report tracked directly from official coverage on UK PM ‘can’t support’ but avoids condemning US attack o."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/3f93ae8b3fe1.jpg"
-    },
-    {
-      "id": "d921161a91c3",
-      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-      "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
-      "bullets": [
-        "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
-        "Verified report tracked directly from official coverage on Why has Trump accused Cuba of funding Black Lives Matte."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/d921161a91c3.jpg"
-    },
-    {
-      "id": "550dddd84c2d",
-      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-      "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-      "bullets": [
-        "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-        "Verified report tracked directly from official coverage on Why is Trump doubling down on the Monroe Doctrine now?."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/550dddd84c2d.jpg"
-    },
-    {
-      "id": "832a5ab86c0f",
-      "title": "Russian attack on Ukraine kills three people",
-      "summary": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
-      "bullets": [
-        "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
-        "Verified report tracked directly from official coverage on Russian attack on Ukraine kills three people."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/832a5ab86c0f.jpg"
-    },
-    {
-      "id": "90417d271a3f",
-      "title": "‘Re-Election Campaign, Growing Tension On My Knees Are The Cause,’ Tinubu Presents 2027 Budget While Seated",
-      "summary": "President Bola Tinubu acknowledged that he was meant to stand to address the National Assembly.",
-      "bullets": [
-        "President Bola Tinubu acknowledged that he was meant to stand to address the National Assembly.",
-        "Verified report tracked directly from official coverage on ‘Re-Election Campaign, Growing Tension On My Knees Are ."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/re-election-campaign-growing-tension-on-my-knees-are-the-cause-tinubu-presents-2027-budget-while-seated/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/90417d271a3f.jpg"
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/3e975b63be87.jpg"
     },
     {
-      "id": "489f7fa3f183",
-      "title": "FULL SPEECH: Tinubu Presents ₦69.38trn 2027 Budget To NASS",
-      "summary": "The proposed budget has an aggregate expenditure of ₦69.38 trillion.",
+      "id": "78965e7ae03f",
+      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
+      "summary": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027.",
       "bullets": [
-        "The proposed budget has an aggregate expenditure of ₦69.38 trillion.",
-        "Verified report tracked directly from official coverage on FULL SPEECH: Tinubu Presents ₦69.38trn 2027 Budget To N."
-      ],
-      "numbers": [
-        "₦69.38",
-        "2027",
-        "₦69.38 trillion"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/full-speech-tinubu-presents-%e2%82%a669-38trn-2027-budget-to-nass/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/489f7fa3f183.jpg"
-    },
-    {
-      "id": "f78e7df3a79d",
-      "title": "Abandoning Tinubu’s Reforms Will Set Nigeria Backwards, Abe Warns",
-      "summary": "The former Rivers South-East Senator said Nigeria must sustain its current policy direction, arguing that reversing the reforms would undermine the progress already made.",
-      "bullets": [
-        "The former Rivers South-East Senator said Nigeria must sustain its current policy direction, arguing that reversing the reforms would undermine the progress already made.",
-        "Verified report tracked directly from official coverage on Abandoning Tinubu’s Reforms Will Set Nigeria Backwards,."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/abandoning-tinubus-reforms-will-set-nigeria-backwards-abe-warns/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/f78e7df3a79d.jpg"
-    },
-    {
-      "id": "7565086d43c0",
-      "title": "We’ve Laid Foundation For A Single, Coherent Annual Budget From Now On – Tinubu",
-      "summary": "Tinubu said this on Tuesday while presenting the 2027 Appropriation Bill to a joint session of the National Assembly in Abuja.",
-      "bullets": [
-        "Tinubu said this on Tuesday while presenting the 2027 Appropriation Bill to a joint session of the National Assembly in Abuja.",
-        "Verified report tracked directly from official coverage on We’ve Laid Foundation For A Single, Coherent Annual Bud."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/weve-laid-foundation-for-a-single-coherent-annual-budget-from-now-on-tinubu/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/7565086d43c0.jpg"
-    },
-    {
-      "id": "99d07a7c1825",
-      "title": "National Assembly Passed Over 121 Bills During Tinubu’s Tenure — Akpabio",
-      "summary": "Akpabio gave the achievement of both chambers at the presentation of the N68 trillion spending plan and 2027 budget proposal of Tinubu at the National Assembly on Tuesday.",
-      "bullets": [
-        "Akpabio gave the achievement of both chambers at the presentation of the N68 trillion spending plan and 2027 budget proposal of Tinubu at the National Assembly on Tuesday.",
-        "Verified report tracked directly from official coverage on National Assembly Passed Over 121 Bills During Tinubu’s."
-      ],
-      "numbers": [
-        "121",
-        "68 trillion",
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/29/national-assembly-passed-over-121-bills-during-tinubus-tenure-akpabio/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/99d07a7c1825.jpg"
-    },
-    {
-      "id": "c30f66687f44",
-      "title": "2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates",
-      "summary": "Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired.",
-      "bullets": [
-        "Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired.",
-        "Verified report tracked directly from official coverage on 2027: ADC appeals leadership judgement at Supreme Court."
+        "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027.",
+        "Verified report tracked directly from official coverage on 2027: Court sacks NDC’s Reps candidate in Lagos."
       ],
       "numbers": [
         "2027",
-        "24"
+        "16"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935547-2027-adc-appeals-leadership-judgement-at-supreme-court-warns-inec-against-delisting-candidates.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/c30f66687f44.jpg"
-    },
-    {
-      "id": "54b8b63748ce",
-      "title": "2027 Budget: Tinubu promises more student loans, vocational training",
-      "summary": "President Tinubu identified education and skills acquisition as major priorities in the 2027 budget, promising to expand the student loan scheme and strengthen technical and vocational training.",
-      "bullets": [
-        "President Tinubu identified education and skills acquisition as major priorities in the 2027 budget, promising to expand the student loan scheme and strengthen technical and vocational training.",
-        "Verified report tracked directly from official coverage on 2027 Budget: Tinubu promises more student loans, vocati."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935545-2027-budget-tinubu-promises-more-student-loans-vocational-training.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/54b8b63748ce.jpg"
-    },
-    {
-      "id": "338d0591502d",
-      "title": "Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25%",
-      "summary": "“We want small businesses to become medium-sized, medium-sized businesses to become large enterprises, and Nigerian enterprises to become globally competitive multinationals,” Mr Tinubu said.",
-      "bullets": [
-        "“We want small businesses to become medium-sized, medium-sized businesses to become large enterprises, and Nigerian enterprises to become globally competitive multinationals,” Mr Tinubu said.",
-        "Verified report tracked directly from official coverage on Tinubu proposes raising tax-free income threshold to N1."
-      ],
-      "numbers": [
-        "1.2 million",
-        "25%"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/935542-tinubu-proposes-raising-tax-free-income-threshold-to-n1-2-million-cutting-corporate-tax-to-25.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/338d0591502d.jpg"
-    },
-    {
-      "id": "28b18f071bb5",
-      "title": "How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA",
-      "summary": "The pilot involves testing a blend comprising 90 per cent Premium Motor Spirit (PMS) and 10 per cent anhydrous ethanol at selected filling stations in Lagos and Abuja.",
-      "bullets": [
-        "The pilot involves testing a blend comprising 90 per cent Premium Motor Spirit (PMS) and 10 per cent anhydrous ethanol at selected filling stations in Lagos and Abuja.",
-        "Verified report tracked directly from official coverage on How motorists can register for FG’s ethanol-blended pet."
-      ],
-      "numbers": [
-        "90",
-        "10"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/935540-how-motorists-can-register-for-fgs-ethanol-blended-petrol-trial-nmdpra.html",
+      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/28b18f071bb5.jpg"
-    },
-    {
-      "id": "36f39726f9e4",
-      "title": "Nigerian Navy renovates, equips hospital in Plateau, pledges continued support",
-      "summary": "The intervention included renovating and furnishing the hospital's general patients' ward, installing an ultrasound scanning machine, and providing a borehole to improve water supply, hygiene, and sanitation at the facility",
-      "bullets": [
-        "The intervention included renovating and furnishing the hospital's general patients' ward, installing an ultrasound scanning machine, and providing a borehole to improve water supply, hygiene, and sanitation at the facility",
-        "Verified report tracked directly from official coverage on Nigerian Navy renovates, equips hospital in Plateau, pl."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/935538-nigerian-navy-renovates-equips-hospital-in-plateau-pledges-continued-support.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/36f39726f9e4.jpg"
-    },
-    {
-      "id": "9d91cbe8eeec",
-      "title": "Oil exploration to resume in Ogoniland after 2027 elections — NUPRC chair",
-      "summary": "Ogoniland oil exploration will resume after the 2027 elections, NUPRC board chairman Magnus Abe says, citing jobs, poverty reduction and Tinubu's backing. Read More: https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/",
-      "bullets": [
-        "Ogoniland oil exploration will resume after the 2027 elections, NUPRC board chairman Magnus Abe says, citing jobs, poverty reduction and Tinubu's backing.",
-        "Read More: https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/"
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T18:23:55.364814+00:00",
-      "image": "images/9d91cbe8eeec.jpg"
+      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "image": "images/78965e7ae03f.jpg"
     }
   ]
 }
