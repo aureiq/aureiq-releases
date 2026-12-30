@@ -1,109 +1,8 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-29T23:59:28.381413+00:00",
-  "count": 45,
+  "updated_at": "2026-12-30T05:12:18.700978+00:00",
+  "count": 40,
   "stories": [
-    {
-      "id": "3f63c6d90133",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "bullets": [
-        "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-        "Verified report tracked directly from official coverage on Sudan: WFP reaches fewer people as funding falls short."
-      ],
-      "numbers": [
-        "900,000"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/3f63c6d90133.jpg"
-    },
-    {
-      "id": "5a4a2ee1c4cd",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-      "bullets": [
-        "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-        "Verified report tracked directly from official coverage on Security Council LIVE: US attack on Cuba."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/5a4a2ee1c4cd.jpg"
-    },
-    {
-      "id": "46486e5ee4d6",
-      "title": "Haitians want ‘future with hope’: UN deputy chief",
-      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
-      "bullets": [
-        "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
-        "Verified report tracked directly from official coverage on Haitians want ‘future with hope’: UN deputy chief."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/46486e5ee4d6.jpg"
-    },
-    {
-      "id": "dda7e83af6e3",
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-      "bullets": [
-        "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-        "Verified report tracked directly from official coverage on Afghanistan faces deepening humanitarian crisis in 2027."
-      ],
-      "numbers": [
-        "2027",
-        "16 million",
-        "7.5 million"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/dda7e83af6e3.jpg"
-    },
-    {
-      "id": "08374d1cb88a",
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-      "bullets": [
-        "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-        "Verified report tracked directly from official coverage on US military attack on Cuba violates international law s."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/08374d1cb88a.jpg"
-    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -122,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -145,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -168,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -189,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -210,7 +109,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -233,7 +132,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/241ed91e79ec.jpg"
     },
     {
@@ -256,7 +155,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/24d9a6379593.jpg"
     },
     {
@@ -279,7 +178,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/d76cb4f4cd6b.jpg"
     },
     {
@@ -302,7 +201,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/d453942f3866.jpg"
     },
     {
@@ -326,27 +225,46 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/7a194f9c1ebd.jpg"
     },
     {
-      "id": "0a49563351ff",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "id": "7ba5b14b3bbc",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "bullets": [
-        "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-        "Verified report tracked directly from official coverage on US defends attack on Cuba after fierce criticism from C."
+        "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+        "Verified report tracked directly from official coverage on Trump suggests Iran could have supplied weaponry to Cub."
       ],
       "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/7ba5b14b3bbc.jpg"
+    },
+    {
+      "id": "4fb73c23fb3a",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "bullets": [
+        "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+        "Verified report tracked directly from official coverage on Cuba backlash puts distance between US and European all."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/0a49563351ff.jpg"
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/4fb73c23fb3a.jpg"
     },
     {
       "id": "92fcf46f8c52",
@@ -364,67 +282,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/92fcf46f8c52.jpg"
     },
     {
-      "id": "78ca0165a451",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "id": "351363b9e55b",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "bullets": [
-        "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-        "Verified report tracked directly from official coverage on Democrats push war powers measure after Trump's strikes."
+        "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+        "Verified report tracked directly from official coverage on Google says cutting-edge AI code stolen in Christmas ha."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/78ca0165a451.jpg"
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/351363b9e55b.jpg"
     },
     {
-      "id": "018a58b3c0b7",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "id": "4b8089670010",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "bullets": [
-        "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-        "Verified report tracked directly from official coverage on One dead and five injured after California Sikh temple ."
+        "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+        "Verified report tracked directly from official coverage on Adoption rights campaigner Philomena Lee dies."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/018a58b3c0b7.jpg"
-    },
-    {
-      "id": "84b69d53434c",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "bullets": [
-        "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-        "Verified report tracked directly from official coverage on Eleven-year-old becomes Mongolia's top Buddhist leader."
-      ],
-      "numbers": [
-        "2023"
-      ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/84b69d53434c.jpg"
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/4b8089670010.jpg"
     },
     {
       "id": "8e785a821d60",
@@ -442,7 +339,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/8e785a821d60.jpg"
     },
     {
@@ -461,7 +358,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/f1a16e3755ba.jpg"
     },
     {
@@ -480,7 +377,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/b475bed00b20.jpg"
     },
     {
@@ -499,7 +396,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/1574a52bfeaf.jpg"
     },
     {
@@ -520,107 +417,111 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/cb2c8d79cc36.jpg"
     },
     {
-      "id": "1346dc867914",
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "summary": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+      "id": "6aef72a7aaf7",
+      "title": "At least 41 killed in truck crash in central Nigeria",
+      "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
       "bullets": [
-        "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
-        "Verified report tracked directly from official coverage on Iran warns Seoul over expanding naval operations near S."
+        "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+        "Verified report tracked directly from official coverage on At least 41 killed in truck crash in central Nigeria."
       ],
       "numbers": [
+        "41",
+        "100"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/6aef72a7aaf7.jpg"
+    },
+    {
+      "id": "3737783ace25",
+      "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+      "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+      "bullets": [
+        "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+        "Verified report tracked directly from official coverage on Two F-16 fighter jets collide on tarmac at US airport i."
+      ],
+      "numbers": [
+        "16"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/3737783ace25.jpg"
+    },
+    {
+      "id": "3d2e9227361e",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+      "bullets": [
+        "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+        "Verified report tracked directly from official coverage on Trump says Rubio holding daily talks with Cuba after US."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/3d2e9227361e.jpg"
+    },
+    {
+      "id": "c5024e510b4e",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "bullets": [
+        "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+        "Verified report tracked directly from official coverage on Yemen’s Houthis claim attacks on Saudi energy sites, wa."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/c5024e510b4e.jpg"
+    },
+    {
+      "id": "821797c7d055",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.",
+      "bullets": [
+        "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.",
+        "Verified report tracked directly from official coverage on Nigerian presidential candidate pledges to restore fuel."
+      ],
+      "numbers": [
+        "80",
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/1346dc867914.jpg"
-    },
-    {
-      "id": "40edfd3046db",
-      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-      "bullets": [
-        "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-        "Verified report tracked directly from official coverage on Zelenskyy warns Russia planning significant New Year’s ."
-      ],
-      "numbers": [
-        "70"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/40edfd3046db.jpg"
-    },
-    {
-      "id": "20d2836bd16d",
-      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-      "bullets": [
-        "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-        "Verified report tracked directly from official coverage on Palestinian-American father held in Israel’s Ofer priso."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/20d2836bd16d.jpg"
-    },
-    {
-      "id": "ada5c2b4cb5b",
-      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-      "bullets": [
-        "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-        "Verified report tracked directly from official coverage on Could Havana invoke Cuba’s ‘War of the Whole People’ do."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/ada5c2b4cb5b.jpg"
-    },
-    {
-      "id": "b281bb004c2b",
-      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-      "bullets": [
-        "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-        "Verified report tracked directly from official coverage on Hezbollah supporters block Beirut roads over push to di."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/b281bb004c2b.jpg"
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/821797c7d055.jpg"
     },
     {
       "id": "ca93f3944eab",
@@ -640,7 +541,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/ca93f3944eab.jpg"
     },
     {
@@ -659,7 +560,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/47351e3de9fd.jpg"
     },
     {
@@ -678,7 +579,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/2e2666e1ad4a.jpg"
     },
     {
@@ -699,7 +600,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/c94cee53bc1d.jpg"
     },
     {
@@ -718,30 +619,126 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
       "image": "images/3e975b63be87.jpg"
     },
     {
-      "id": "78965e7ae03f",
-      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
-      "summary": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027.",
+      "id": "1dec3da10602",
+      "title": "FlexMobile unveiled in Lagos as govt and industry stakeholders champion greater competition in Nigeria’s telecoms sector",
+      "summary": "FlexMobile’s entry into the telecommunications market comes at a time when connectivity has become increasingly central to economic participation, education, entrepreneurship, financial inclusion and everyday life.",
       "bullets": [
-        "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027.",
-        "Verified report tracked directly from official coverage on 2027: Court sacks NDC’s Reps candidate in Lagos."
+        "FlexMobile’s entry into the telecommunications market comes at a time when connectivity has become increasingly central to economic participation, education, entrepreneurship, financial inclusion and everyday life.",
+        "Verified report tracked directly from official coverage on FlexMobile unveiled in Lagos as govt and industry stake."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/935616-flexmobile-unveiled-in-lagos-as-govt-and-industry-stakeholders-champion-greater-competition-in-nigerias-telecoms-sector.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/1dec3da10602.jpg"
+    },
+    {
+      "id": "178760b2e84f",
+      "title": "Investors gain N2.10 trillion as stock market extends bullish run",
+      "summary": "On Tuesday, the Nigerian stock market closed positively with 49 gainers and 15 losers.",
+      "bullets": [
+        "On Tuesday, the Nigerian stock market closed positively with 49 gainers and 15 losers.",
+        "Verified report tracked directly from official coverage on Investors gain N2.10 trillion as stock market extends b."
       ],
       "numbers": [
-        "2027",
-        "16"
+        "2.10 trillion",
+        "49",
+        "15"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935613-investors-gain-n2-10-trillion-as-stock-market-extends-bullish-run.html",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/178760b2e84f.jpg"
+    },
+    {
+      "id": "c1cbd1ab8768",
+      "title": "Canada, Brazil, Mexico express ‘deep concern’ about US strikes on Cuba",
+      "summary": "The governments said they were “deeply concerned” about the situation in Cuba following the US military strikes on the country.",
+      "bullets": [
+        "The governments said they were “deeply concerned” about the situation in Cuba following the US military strikes on the country.",
+        "Verified report tracked directly from official coverage on Canada, Brazil, Mexico express ‘deep concern’ about US ."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/foreign/935607-canada-brazil-mexico-express-deep-concern-about-us-strikes-on-cuba.html",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/c1cbd1ab8768.jpg"
+    },
+    {
+      "id": "bd1879a8c7e9",
+      "title": "Appeal: Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate",
+      "summary": "The panel of judges held that excluding Mr Adebutu’s name was unconstitutional, unlawful, ultra vires, and of no effect.",
+      "bullets": [
+        "The panel of judges held that excluding Mr Adebutu’s name was unconstitutional, unlawful, ultra vires, and of no effect.",
+        "Verified report tracked directly from official coverage on Appeal: Court overturns judgment compelling INEC to rei."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935606-appeal-court-overturns-judgment-compelling-inec-to-reinstate-adebutu-as-pdp-candidate.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-29T23:59:28.381413+00:00",
-      "image": "images/78965e7ae03f.jpg"
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/bd1879a8c7e9.jpg"
+    },
+    {
+      "id": "73192d4bfeb5",
+      "title": "Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for",
+      "summary": "The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity.",
+      "bullets": [
+        "The key to the refineries is not being handed over blindly.",
+        "It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/73192d4bfeb5.jpg"
+    },
+    {
+      "id": "14d21d4c59fd",
+      "title": "When love turns deadly: The men killed by intimate partners",
+      "summary": "Four men reportedly died in three weeks in Oyo, Gombe, Abuja and Ekiti, allegedly at the hands of wives or partners, raising focus on male domestic abuse v Read More: https://punchng.com/when-love-turns-deadly-the-men-killed-by-intimate-partners/",
+      "bullets": [
+        "Four men reportedly died in three weeks in Oyo, Gombe, Abuja and Ekiti, allegedly at the hands of wives or partners, raising focus on male domestic abuse v Read More: https://punchng.com/when-love-turns-deadly-the-men-killed-by-intimate-partners/",
+        "Verified report tracked directly from official coverage on When love turns deadly: The men killed by intimate part."
+      ],
+      "numbers": [],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/when-love-turns-deadly-the-men-killed-by-intimate-partners/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T05:12:18.700978+00:00",
+      "image": "images/14d21d4c59fd.jpg"
     }
   ]
 }
