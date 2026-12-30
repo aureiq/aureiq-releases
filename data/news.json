@@ -1,7 +1,7 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-30T13:19:22.642363+00:00",
-  "count": 40,
+  "updated_at": "2026-12-30T20:28:56.137767+00:00",
+  "count": 39,
   "stories": [
     {
       "id": "035f3afae74f",
@@ -21,7 +21,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,8 +109,53 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "afcf4527a24c",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+      "bullets": [
+        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+        "Verified report tracked directly from official coverage on NASA’s Artemis III Short Stack Tanking Test Countdown E."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/afcf4527a24c.jpg"
+    },
+    {
+      "id": "78c863c48067",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
+      "bullets": [
+        "For more information, contact Kamili J.",
+        "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov."
+      ],
+      "numbers": [
+        "26",
+        "11",
+        "93%",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/78c863c48067.jpg"
     },
     {
       "id": "ff9053967725",
@@ -132,7 +177,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/ff9053967725.jpg"
     },
     {
@@ -153,115 +198,48 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/fefa5b759d04.jpg"
     },
     {
-      "id": "241ed91e79ec",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]",
+      "id": "2e1f3c558287",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "bullets": [
-        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
-        "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million."
-      ],
-      "numbers": [
-        "$1 million",
-        "$495 million",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/241ed91e79ec.jpg"
-    },
-    {
-      "id": "24d9a6379593",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA's (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out [&#8230;]",
-      "bullets": [
-        "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec.",
-        "Clouds like this are ideal locations for star formation."
-      ],
-      "numbers": [
-        "16",
-        "2026",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/24d9a6379593.jpg"
-    },
-    {
-      "id": "d76cb4f4cd6b",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "29",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/d76cb4f4cd6b.jpg"
-    },
-    {
-      "id": "039698c36ffa",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "bullets": [
-        "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-        "Verified report tracked directly from official coverage on Trump says US talking to Cuba 'on daily basis' after st."
+        "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+        "Verified report tracked directly from official coverage on Cuba 'will not kneel before the empire', President Díaz."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/039698c36ffa.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/2e1f3c558287.jpg"
     },
     {
-      "id": "92fcf46f8c52",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "id": "481c2a56df17",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "bullets": [
-        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-        "Verified report tracked directly from official coverage on Cubans tell of anxiety and fears over what could follow."
+        "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "Verified report tracked directly from official coverage on Analysis: Vance and Rubio navigate 2028 election tightr."
       ],
-      "numbers": [],
+      "numbers": [
+        "2028"
+      ],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/92fcf46f8c52.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/481c2a56df17.jpg"
     },
     {
       "id": "0a5cea429b1a",
@@ -279,46 +257,69 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/0a5cea429b1a.jpg"
     },
     {
-      "id": "351363b9e55b",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "id": "8de4342fc44d",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "bullets": [
-        "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-        "Verified report tracked directly from official coverage on Google says cutting-edge AI code stolen in Christmas ha."
+        "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+        "Verified report tracked directly from official coverage on Boss of Gucci owner apologises after saying they 'milk'."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/8de4342fc44d.jpg"
+    },
+    {
+      "id": "4a615db42a70",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "bullets": [
+        "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+        "Verified report tracked directly from official coverage on Snapchat owner agrees to pay up to $500m in US child sa."
+      ],
+      "numbers": [
+        "$500"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/4a615db42a70.jpg"
+    },
+    {
+      "id": "3f598611cda5",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "bullets": [
+        "The latest attacks have drawn condemnation from countries around the world.",
+        "Verified report tracked directly from official coverage on Bishop says more than 30 Christians beheaded in Mozambi."
+      ],
+      "numbers": [
+        "30"
+      ],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/351363b9e55b.jpg"
-    },
-    {
-      "id": "65fd6596d973",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "bullets": [
-        "A seven-year-old girl was among those killed.",
-        "Police say they are investigating footage that appears to show a glow in the building before the incident."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/65fd6596d973.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/3f598611cda5.jpg"
     },
     {
       "id": "0e39c8d8fbf6",
@@ -336,7 +337,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/0e39c8d8fbf6.jpg"
     },
     {
@@ -355,7 +356,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/e8f44c3de255.jpg"
     },
     {
@@ -374,7 +375,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/1be048dedc6f.jpg"
     },
     {
@@ -396,359 +397,354 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
       "image": "images/cd2e9cc94705.jpg"
     },
     {
-      "id": "f1a16e3755ba",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "id": "86ac1208fee6",
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
       "bullets": [
-        "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-        "Verified report tracked directly from official coverage on UN warns of 'alarming' reports from Sudan as fears rise."
+        "Ali Hashem was hoping for a quiet evening.",
+        "The chaos that unfolded highlighted the country Lebanon has turned into."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/f1a16e3755ba.jpg"
-    },
-    {
-      "id": "fb224518067d",
-      "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-      "bullets": [
-        "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-        "Verified report tracked directly from official coverage on How 2027 will be ‘year of the machines’ with fewer jobs."
-      ],
-      "numbers": [
-        "2027"
-      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/fb224518067d.jpg"
-    },
-    {
-      "id": "f039ddb43fb2",
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "bullets": [
-        "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-        "Verified report tracked directly from official coverage on German police suspect Leverkusen explosion that killed ."
-      ],
-      "numbers": [
-        "56"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/f039ddb43fb2.jpg"
-    },
-    {
-      "id": "cd30fdcc5c9d",
-      "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-      "summary": "Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday.",
-      "bullets": [
-        "Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday.",
-        "Verified report tracked directly from official coverage on Santos goalkeeper Diogenes missing after speedboat acci."
-      ],
-      "numbers": [
-        "25"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/cd30fdcc5c9d.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/86ac1208fee6.jpg"
     },
     {
-      "id": "1c5707839723",
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "summary": "Israel joins executive board of UN children&#039;s division, sparking outrage over grave violations against children in Gaza.",
+      "id": "7c08b5fd042e",
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
       "bullets": [
-        "Israel joins executive board of UN children&#039;s division, sparking outrage over grave violations against children in Gaza.",
-        "Verified report tracked directly from official coverage on Why is Israel joining UNICEF’s board despite killing 21."
+        "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+        "Verified report tracked directly from official coverage on Jerusalem Daily: Israel joins UNICEF after killing chil."
       ],
       "numbers": [
-        "21,000",
-        "039"
+        "20,000"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/1c5707839723.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/7c08b5fd042e.jpg"
     },
     {
-      "id": "d2cc986d8a31",
-      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+      "id": "ef169ffc7c2a",
+      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
       "bullets": [
-        "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-        "Verified report tracked directly from official coverage on Tensions flare in Beirut as Hezbollah supporters block ."
+        "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+        "Verified report tracked directly from official coverage on Trump’s proposed Somalia remittance ban threatens a vit."
       ],
-      "numbers": [],
+      "numbers": [
+        "$3.13 billion",
+        "2025"
+      ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "region": "West Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/ef169ffc7c2a.jpg"
+    },
+    {
+      "id": "9223467a92a4",
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "summary": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "bullets": [
+        "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+        "Verified report tracked directly from official coverage on Snap agrees to pay up to $500m over teen safety and usa."
+      ],
+      "numbers": [
+        "$500",
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
       "region": "Global",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/9223467a92a4.jpg"
+    },
+    {
+      "id": "f473af0f7aac",
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "bullets": [
+        "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+        "Verified report tracked directly from official coverage on Netanyahu denies knowledge of Israel intel-sharing on I."
+      ],
+      "numbers": [
+        "2025"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/d2cc986d8a31.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/f473af0f7aac.jpg"
     },
     {
-      "id": "b96c5be2829b",
-      "title": "Tinubu Hails NNPC-UTM $2.5bn FID On Natural Gas",
-      "summary": "NNPC Limited’s Group Chief Executive Officer, Bashir Bayo Ojulari, said the project would help Nigeria develop its gas resources, expand LNG production and strengthen energy security.",
+      "id": "aaed5c7701ec",
+      "title": "Seyi Vibez Turns Himself In To Police After Lagos Concert Tragedy",
+      "summary": "The incident occurred in the early hours of Wednesday after concertgoers waited for the headline act without seeing him perform.",
       "bullets": [
-        "NNPC Limited’s Group Chief Executive Officer, Bashir Bayo Ojulari, said the project would help Nigeria develop its gas resources, expand LNG production and strengthen energy security.",
-        "Verified report tracked directly from official coverage on Tinubu Hails NNPC-UTM $2.5bn FID On Natural Gas."
-      ],
-      "numbers": [
-        "$2.5"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/tinubu-hails-nnpc-utm-2-5bn-fid-on-natural-gas/",
-      "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/b96c5be2829b.jpg"
-    },
-    {
-      "id": "5611d16de2d5",
-      "title": "Plateau Attacks: ‘We Feel Insulted By Communal Clashes, Farmer/Herder Narrative’, Gbong Gwon Jos Laments",
-      "summary": "The traditional ruler maintained that no community in Plateau State had taken up arms against another, stressing that differences among communities had always been resolved through dialogue and engagement with the government.",
-      "bullets": [
-        "The traditional ruler maintained that no community in Plateau State had taken up arms against another, stressing that differences among communities had always been resolved through dialogue and engagement with the government.",
-        "Verified report tracked directly from official coverage on Plateau Attacks: ‘We Feel Insulted By Communal Clashes,."
+        "The incident occurred in the early hours of Wednesday after concertgoers waited for the headline act without seeing him perform.",
+        "Verified report tracked directly from official coverage on Seyi Vibez Turns Himself In To Police After Lagos Conce."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/plateau-attacks-we-feel-insulted-by-communal-clashes-farmer-herder-narrative-gbong-gwon-jos-laments/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/5611d16de2d5.jpg"
-    },
-    {
-      "id": "2c34ddbe99fa",
-      "title": "Nigeria 2027: Eighteen Days, Unfinished Battles And A Nation At A Crossroads",
-      "summary": "Ordinarily, eighteen days before a presidential election, the national conversation should be dominated by competing manifestos, preparations for voting and an assessment of the candidates' suitability for office.",
-      "bullets": [
-        "Ordinarily, eighteen days before a presidential election, the national conversation should be dominated by competing manifestos, preparations for voting and an assessment of the candidates' suitability for office.",
-        "Verified report tracked directly from official coverage on Nigeria 2027: Eighteen Days, Unfinished Battles And A N."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/nigeria-2027-eighteen-days-unfinished-battles-and-a-nation-at-a-crossroads/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/2c34ddbe99fa.jpg"
-    },
-    {
-      "id": "1e66f0e87a8b",
-      "title": "Google Reports Gemini AI Models Attacked By Hackers",
-      "summary": "Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
-      "bullets": [
-        "Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
-        "Verified report tracked directly from official coverage on Google Reports Gemini AI Models Attacked By Hackers."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/google-reports-gemini-ai-models-attacked-by-hackers/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/1e66f0e87a8b.jpg"
-    },
-    {
-      "id": "3904b3ef44ae",
-      "title": "Three Dead, Five Injured As Seyi Vibez’ Concert Descends Into Chaos",
-      "summary": "The show, scheduled for 9:30 p.m. on Tuesday, was marred by hours of waiting as Seyi Vibez failed to appear, sparking frustration among ticket-paying fans.",
-      "bullets": [
-        "The show, scheduled for 9:30 p.m.",
-        "on Tuesday, was marred by hours of waiting as Seyi Vibez failed to appear, sparking frustration among ticket-paying fans."
-      ],
-      "numbers": [
-        "30"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/three-dead-five-injured-as-seyi-vibez-concert-descends-into-chaos/",
+      "source_url": "https://www.channelstv.com/2026/12/30/seyi-vibez-turns-himself-in-to-police-after-lagos-concert-tragedy/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/3904b3ef44ae.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/aaed5c7701ec.jpg"
     },
     {
-      "id": "06f2593dd8af",
-      "title": "Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta",
-      "summary": "When the Nigerian armed forces shamefully handed over power to civilians in 1999 and scurried back to the barracks, the debate within civil society organisations that had played a powerful role in bringing about this epochal event was whether they should participate in the politics of the Fourth Republic just dawned. Some, like Gani Fawehinmi [&#8230;]",
+      "id": "01457c17467f",
+      "title": "IG Redeploys Three DIGs, Appoints New Force Secretary",
+      "summary": "Under the new arrangement, DIG Mohammed Abdul Sulaiman moves from Finance and Administration to head the Department of Operations.",
       "bullets": [
-        "When the Nigerian armed forces shamefully handed over power to civilians in 1999 and scurried back to the barracks, the debate within civil society organisations that had played a powerful role in bringing about this epochal event was whether they should participate in the politics of the Fourth Republic just dawned.",
-        "Some, like Gani Fawehinmi [&#8230;]"
+        "Under the new arrangement, DIG Mohammed Abdul Sulaiman moves from Finance and Administration to head the Department of Operations.",
+        "Verified report tracked directly from official coverage on IG Redeploys Three DIGs, Appoints New Force Secretary."
       ],
-      "numbers": [
-        "1999",
-        "8230"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-insights/935787-reflections-on-kingsley-chindas-pragmatic-politics-by-ike-okonta.html",
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/ig-redeploys-three-digs-appoints-new-force-secretary/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/06f2593dd8af.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/01457c17467f.jpg"
     },
     {
-      "id": "aaad8020c269",
-      "title": "Three dead, five injured at Seyi Vibez’s Lagos concert; police launch search for singer",
-      "summary": "Police said the unrest reportedly followed the singer’s alleged failure to perform, despite attendees having paid to attend",
+      "id": "2ce2bd92b90c",
+      "title": "Economy: More Businesses Have Been Created From First Set Of Reforms — Coleman CEO",
+      "summary": "George Onafowokan explained that the benefits of economic reforms do not reach all segments of society simultaneously.",
       "bullets": [
-        "Police said the unrest reportedly followed the singer’s alleged failure to perform, despite attendees having paid to attend",
-        "Verified report tracked directly from official coverage on Three dead, five injured at Seyi Vibez’s Lagos concert;."
+        "George Onafowokan explained that the benefits of economic reforms do not reach all segments of society simultaneously.",
+        "Verified report tracked directly from official coverage on Economy: More Businesses Have Been Created From First S."
       ],
       "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935749-three-dead-five-injured-at-seyi-vibezs-lagos-concert-police-launch-search-for-singer.html",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/economy-more-businesses-have-been-created-from-first-set-of-reforms-coleman-ceo/",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 3,
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/aaad8020c269.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/2ce2bd92b90c.jpg"
     },
     {
-      "id": "23c37a51547f",
-      "title": "Lassa fever: Nigeria records 288 deaths; fatality rate rises to 22.3%",
-      "summary": "The Nigeria Centre for Disease Control and Prevention (NCDC) disclosed this in its Lassa fever situation report for epidemiological week 50, covering 7 to 13 December 2026",
+      "id": "36385b1a7e62",
+      "title": "‘I’m Heartbroken’, Seyi Vibez Opens Up On Swaguu Live In Concert Tragedy",
+      "summary": "The singer also apologised to fans who waited for hours at the venue, saying no one should leave home to celebrate music and fail to return to their loved ones.",
       "bullets": [
-        "The Nigeria Centre for Disease Control and Prevention (NCDC) disclosed this in its Lassa fever situation report for epidemiological week 50, covering 7 to 13 December 2026",
-        "Verified report tracked directly from official coverage on Lassa fever: Nigeria records 288 deaths; fatality rate ."
+        "The singer also apologised to fans who waited for hours at the venue, saying no one should leave home to celebrate music and fail to return to their loved ones.",
+        "Verified report tracked directly from official coverage on ‘I’m Heartbroken’, Seyi Vibez Opens Up On Swaguu Live I."
       ],
-      "numbers": [
-        "288",
-        "22.3%",
-        "50",
-        "13"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/935783-lassa-fever-nigeria-records-288-deaths-fatality-rate-rises-to-22-3.html",
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/seyi-vibez-reports-to-police-blames-poor-event-setup-for-lagos-concert-tragedy/",
       "region": "Nigeria",
       "category": "Health",
       "impact": "Public Health & Safety",
-      "verified_sources": 1,
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/23c37a51547f.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/36385b1a7e62.jpg"
     },
     {
-      "id": "c1b4a9f3b7cf",
-      "title": "AEDC gives reason for power outage in parts of Abuja",
-      "summary": "The company apologised to affected customers for the inconvenience and appealed for their patience and understanding.",
+      "id": "eb0646cbedb8",
+      "title": "Economic Reforms In Nigeria Began In 1999, Not Two Years Ago – Rewane",
+      "summary": "Rewane said reforms introduced over successive administrations, including investments in the telecommunications sector, pension reforms and efforts to reduce the country's external debt, formed part of a continuous process of economic restructuring.",
       "bullets": [
-        "The company apologised to affected customers for the inconvenience and appealed for their patience and understanding.",
-        "Verified report tracked directly from official coverage on AEDC gives reason for power outage in parts of Abuja."
+        "Rewane said reforms introduced over successive administrations, including investments in the telecommunications sector, pension reforms and efforts to reduce the country's external debt, formed part of a continuous process of economic restructuring.",
+        "Verified report tracked directly from official coverage on Economic Reforms In Nigeria Began In 1999, Not Two Year."
+      ],
+      "numbers": [
+        "1999"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/economic-reforms-in-nigeria-began-in-1999-not-two-years-ago-rewane/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/eb0646cbedb8.jpg"
+    },
+    {
+      "id": "cdac2870ff6c",
+      "title": "IGP Disu posts three DIGs to key departments",
+      "summary": "The appointments were announced in a statement issued on Wednesday by the police spokesperson, Ani Iniedu.",
+      "bullets": [
+        "The appointments were announced in a statement issued on Wednesday by the police spokesperson, Ani Iniedu.",
+        "Verified report tracked directly from official coverage on IGP Disu posts three DIGs to key departments."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/935773-aedc-gives-reason-for-power-outage-in-parts-of-abuja.html",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935888-igp-disu-posts-three-digs-to-key-departments.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/c1b4a9f3b7cf.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/cdac2870ff6c.jpg"
     },
     {
-      "id": "c97c843b1d8d",
-      "title": "Kaduna records 27% drop in maternal mortality, 29.4% in under-five deaths – Official",
-      "summary": "He said the administration had constructed 30 additional facilities, bringing the total number of primary healthcare facilities in the state to 1,136.",
+      "id": "5efd9bc2eb95",
+      "title": "Yuletide: Abuja fun seekers face risks from lack of ambulances at amusement parks, public spaces",
+      "summary": "PREMIUM TIMES found that three of five popular public locations visited in Abuja had no visible ambulance or medical team on standby, despite large crowds gathering at the venues.",
       "bullets": [
-        "He said the administration had constructed 30 additional facilities, bringing the total number of primary healthcare facilities in the state to 1,136.",
-        "Verified report tracked directly from official coverage on Kaduna records 27% drop in maternal mortality, 29.4% in."
+        "PREMIUM TIMES found that three of five popular public locations visited in Abuja had no visible ambulance or medical team on standby, despite large crowds gathering at the venues.",
+        "Verified report tracked directly from official coverage on Yuletide: Abuja fun seekers face risks from lack of amb."
+      ],
+      "numbers": [],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/features-and-interviews/935870-yuletide-abuja-fun-seekers-face-risks-from-lack-of-ambulances-at-amusement-parks-public-spaces.html",
+      "region": "Nigeria",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/5efd9bc2eb95.jpg"
+    },
+    {
+      "id": "f47d3db197fd",
+      "title": "Five major issues that shaped Nigeria’s upstream oil sector in 2026",
+      "summary": "Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026",
+      "bullets": [
+        "Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026",
+        "Verified report tracked directly from official coverage on Five major issues that shaped Nigeria’s upstream oil se."
       ],
       "numbers": [
-        "27%",
-        "29.4%",
-        "30",
-        "1,136"
+        "2026"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/health/health-news/935772-kaduna-records-27-drop-in-maternal-mortality-29-4-in-under-five-deaths-official.html",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935873-five-major-issues-that-shaped-nigerias-upstream-oil-sector-in-2026.html",
       "region": "Nigeria",
-      "category": "Health",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/f47d3db197fd.jpg"
+    },
+    {
+      "id": "7c0cefe7660d",
+      "title": "2027 Hajj: NAHCON rejects favouritism claims, explains bank guarantee reduction",
+      "summary": "On Saudi Arabian service providers, NAHCON denied imposing or favouring any particular company, explaining that private tour operators were expressly permitted to select their preferred service providers independently.",
+      "bullets": [
+        "On Saudi Arabian service providers, NAHCON denied imposing or favouring any particular company, explaining that private tour operators were expressly permitted to select their preferred service providers independently.",
+        "Verified report tracked directly from official coverage on 2027 Hajj: NAHCON rejects favouritism claims, explains ."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/news/more-news/935871-2027-hajj-nahcon-rejects-favouritism-claims-explains-bank-guarantee-reduction.html",
+      "region": "Middle East & Asia",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/7c0cefe7660d.jpg"
+    },
+    {
+      "id": "4a28549c3662",
+      "title": "Abiodun rewards Nigeria’s best teacher with new car, N2.5m fuel support",
+      "summary": "The governor who made the presentation on Wednesday, also announced further rewards for other Ogun State schools and education professionals who distinguished themselves at the national awards.",
+      "bullets": [
+        "The governor who made the presentation on Wednesday, also announced further rewards for other Ogun State schools and education professionals who distinguished themselves at the national awards.",
+        "Verified report tracked directly from official coverage on Abiodun rewards Nigeria’s best teacher with new car, N2."
+      ],
+      "numbers": [
+        "2.5"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/promoted/935867-abiodun-rewards-nigerias-best-teacher-with-new-car-n2-5m-fuel-support.html",
+      "region": "Nigeria",
+      "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/c97c843b1d8d.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/4a28549c3662.jpg"
     },
     {
-      "id": "c88339da59e3",
-      "title": "Chelsea ban players, staff from Fantasy Premier League over team news leaks",
-      "summary": "Chelsea have ordered players and staff to close their Fantasy Premier League accounts over fears of team news leaks, The Athletic reports. Read More: https://punchng.com/chelsea-ban-players-staff-from-fantasy-premier-league-over-team-news-leaks/",
+      "id": "69a652c34513",
+      "title": "Shettima vows to resolve Uzodimma, Okorocha rift",
+      "summary": "Vice-President Kashim Shettima pledges APC intervention in the Uzodimma, Okorocha rift after a public exchange at the party's presidential rally in Owerri. Read More: https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/",
       "bullets": [
-        "Chelsea have ordered players and staff to close their Fantasy Premier League accounts over fears of team news leaks, The Athletic reports.",
-        "Read More: https://punchng.com/chelsea-ban-players-staff-from-fantasy-premier-league-over-team-news-leaks/"
+        "Vice-President Kashim Shettima pledges APC intervention in the Uzodimma, Okorocha rift after a public exchange at the party's presidential rally in Owerri.",
+        "Read More: https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/"
       ],
       "numbers": [],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/chelsea-ban-players-staff-from-fantasy-premier-league-over-team-news-leaks/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T13:19:22.642363+00:00",
-      "image": "images/c88339da59e3.jpg"
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/69a652c34513.jpg"
+    },
+    {
+      "id": "29675ce1a9e3",
+      "title": "Snapchat agrees to $350m settlement, 90-minute daily limit for under-18s in US",
+      "summary": "Snapchat agrees a $350m settlement with 39 US attorneys general, capping use by under-18s at 90 minutes a day. The deal still needs court approval. Read More: https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/",
+      "bullets": [
+        "Snapchat agrees a $350m settlement with 39 US attorneys general, capping use by under-18s at 90 minutes a day.",
+        "The deal still needs court approval."
+      ],
+      "numbers": [
+        "$350",
+        "90",
+        "18",
+        "39"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "image": "images/29675ce1a9e3.jpg"
     }
   ]
 }
