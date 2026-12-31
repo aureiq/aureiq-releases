@@ -1,8 +1,114 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-30T20:28:56.137767+00:00",
-  "count": 39,
+  "updated_at": "2026-12-31T01:24:44.798565+00:00",
+  "count": 40,
   "stories": [
+    {
+      "id": "6503a288b5c9",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+      "bullets": [
+        "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+        "Verified report tracked directly from official coverage on Ebola outbreak surpasses 14,000 cases and 7,000 deaths ."
+      ],
+      "numbers": [
+        "14,000",
+        "7,000",
+        "7,184"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/6503a288b5c9.jpg"
+    },
+    {
+      "id": "a9a9fe349922",
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
+      "bullets": [
+        "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
+        "Verified report tracked directly from official coverage on UN agencies assist 240 people rescued off southern Thai."
+      ],
+      "numbers": [
+        "240"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/a9a9fe349922.jpg"
+    },
+    {
+      "id": "5210a5dddd27",
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+      "bullets": [
+        "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+        "Verified report tracked directly from official coverage on UN upholds commitment to Lebanon as peacekeeping force ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/5210a5dddd27.jpg"
+    },
+    {
+      "id": "fa82bed2b55b",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+      "bullets": [
+        "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+        "Verified report tracked directly from official coverage on World News in Brief: More people displaced in Yemen, ‘d."
+      ],
+      "numbers": [
+        "450,000",
+        "53,000"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/fa82bed2b55b.jpg"
+    },
+    {
+      "id": "3f63c6d90133",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+      "bullets": [
+        "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+        "Verified report tracked directly from official coverage on Sudan: WFP reaches fewer people as funding falls short."
+      ],
+      "numbers": [
+        "900,000"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/3f63c6d90133.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +127,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +150,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +173,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +194,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,97 +215,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "afcf4527a24c",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+      "id": "ce80a26a9905",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "bullets": [
-        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
-        "Verified report tracked directly from official coverage on NASA’s Artemis III Short Stack Tanking Test Countdown E."
+        "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "Verified report tracked directly from official coverage on Second 48-hour ceasefire between Ukraine and Russia tak."
       ],
       "numbers": [
-        "8230"
+        "48"
       ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/afcf4527a24c.jpg"
-    },
-    {
-      "id": "78c863c48067",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
-      "bullets": [
-        "For more information, contact Kamili J.",
-        "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov."
-      ],
-      "numbers": [
-        "26",
-        "11",
-        "93%",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/78c863c48067.jpg"
-    },
-    {
-      "id": "ff9053967725",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the [&#8230;]",
-      "bullets": [
-        "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
-      ],
-      "numbers": [
-        "2026",
-        "30",
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/ff9053967725.jpg"
-    },
-    {
-      "id": "fefa5b759d04",
-      "title": "Counting Down to 2027: Two",
-      "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-      "bullets": [
-        "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-        "Verified report tracked directly from official coverage on Counting Down to 2027: Two."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/fefa5b759d04.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/ce80a26a9905.jpg"
     },
     {
       "id": "2e1f3c558287",
@@ -217,7 +255,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/2e1f3c558287.jpg"
     },
     {
@@ -238,27 +276,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/481c2a56df17.jpg"
-    },
-    {
-      "id": "0a5cea429b1a",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "bullets": [
-        "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "Verified report tracked directly from official coverage on Russia and Ukraine carry out deadly strikes ahead of ne."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/0a5cea429b1a.jpg"
     },
     {
       "id": "8de4342fc44d",
@@ -276,7 +295,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/8de4342fc44d.jpg"
     },
     {
@@ -295,9 +314,9 @@
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/4a615db42a70.jpg"
     },
     {
@@ -318,7 +337,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/3f598611cda5.jpg"
     },
     {
@@ -337,7 +356,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/0e39c8d8fbf6.jpg"
     },
     {
@@ -356,7 +375,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/e8f44c3de255.jpg"
     },
     {
@@ -375,7 +394,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/1be048dedc6f.jpg"
     },
     {
@@ -397,113 +416,143 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/cd2e9cc94705.jpg"
     },
     {
-      "id": "86ac1208fee6",
-      "title": "In Lebanon’s capital, one crisis bleeds into the next",
-      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "id": "d0bae4b8aba0",
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
       "bullets": [
-        "Ali Hashem was hoping for a quiet evening.",
-        "The chaos that unfolded highlighted the country Lebanon has turned into."
+        "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+        "Verified report tracked directly from official coverage on Israeli drone strikes Syrian passenger bus in north Leb."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/d0bae4b8aba0.jpg"
+    },
+    {
+      "id": "8defb30a56d2",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "summary": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan. Verified coverage compiled directly from Al Jazeera official dispatches.",
+      "bullets": [
+        "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan.",
+        "Verified coverage compiled directly from Al Jazeera official dispatches."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/86ac1208fee6.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/8defb30a56d2.jpg"
     },
     {
-      "id": "7c08b5fd042e",
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+      "id": "898c79fa9d7c",
+      "title": "California hit with record breaking storm, impacting millions",
+      "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
       "bullets": [
-        "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-        "Verified report tracked directly from official coverage on Jerusalem Daily: Israel joins UNICEF after killing chil."
+        "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+        "Verified report tracked directly from official coverage on California hit with record breaking storm, impacting mi."
       ],
-      "numbers": [
-        "20,000"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/7c08b5fd042e.jpg"
-    },
-    {
-      "id": "ef169ffc7c2a",
-      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-      "bullets": [
-        "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-        "Verified report tracked directly from official coverage on Trump’s proposed Somalia remittance ban threatens a vit."
-      ],
-      "numbers": [
-        "$3.13 billion",
-        "2025"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "region": "West Africa",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/ef169ffc7c2a.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/898c79fa9d7c.jpg"
     },
     {
-      "id": "9223467a92a4",
-      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "summary": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "id": "928bf2ddf885",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
       "bullets": [
-        "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-        "Verified report tracked directly from official coverage on Snap agrees to pay up to $500m over teen safety and usa."
+        "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+        "Verified report tracked directly from official coverage on Why does Gadarif matter in Sudan’s war?."
       ],
-      "numbers": [
-        "$500",
-        "039"
-      ],
+      "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
       "region": "Global",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/9223467a92a4.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/928bf2ddf885.jpg"
     },
     {
-      "id": "f473af0f7aac",
-      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "id": "782a2dc871c1",
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
       "bullets": [
-        "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-        "Verified report tracked directly from official coverage on Netanyahu denies knowledge of Israel intel-sharing on I."
+        "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+        "Verified report tracked directly from official coverage on Hong Kong lights up skies with its largest-ever drone s."
       ],
       "numbers": [
-        "2025"
+        "5,000"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/f473af0f7aac.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/782a2dc871c1.jpg"
+    },
+    {
+      "id": "22ffca4fda40",
+      "title": "Rashford Leads Man Utd Charge Clear Of Relegation Trouble",
+      "summary": "The England international ended a wait of over two years to score a United goal in Sunday's 2-0 win over Nottingham Forest and struck again inside the opening two minutes.",
+      "bullets": [
+        "The England international ended a wait of over two years to score a United goal in Sunday's 2-0 win over Nottingham Forest and struck again inside the opening two minutes.",
+        "Verified report tracked directly from official coverage on Rashford Leads Man Utd Charge Clear Of Relegation Troub."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/rashford-leads-man-utd-charge-clear-of-relegation-trouble/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/22ffca4fda40.jpg"
+    },
+    {
+      "id": "2388c2ece121",
+      "title": "Arsenal Beat Fulham Despited Calvin Bassey’s Early Goal, Move Six Points Clear",
+      "summary": "Arsenal sit six points clear of second-placed Manchester City, who were held to a 0-0 draw at Everton on Tuesday.",
+      "bullets": [
+        "Arsenal sit six points clear of second-placed Manchester City, who were held to a 0-0 draw at Everton on Tuesday.",
+        "Verified report tracked directly from official coverage on Arsenal Beat Fulham Despited Calvin Bassey’s Early Goal."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/30/arsenal-beat-fulham-despited-calvin-basseys-early-goal-move-six-points-clear/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/2388c2ece121.jpg"
     },
     {
       "id": "aaed5c7701ec",
@@ -521,7 +570,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/aaed5c7701ec.jpg"
     },
     {
@@ -540,7 +589,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/01457c17467f.jpg"
     },
     {
@@ -559,192 +608,139 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
       "image": "images/2ce2bd92b90c.jpg"
     },
     {
-      "id": "36385b1a7e62",
-      "title": "‘I’m Heartbroken’, Seyi Vibez Opens Up On Swaguu Live In Concert Tragedy",
-      "summary": "The singer also apologised to fans who waited for hours at the venue, saying no one should leave home to celebrate music and fail to return to their loved ones.",
+      "id": "fcffae1b7d96",
+      "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
+      "summary": "The additional share purchase represents 0.25 per cent of the company’s outstanding shares and was made through Calvados Global Services Limited.",
       "bullets": [
-        "The singer also apologised to fans who waited for hours at the venue, saying no one should leave home to celebrate music and fail to return to their loved ones.",
-        "Verified report tracked directly from official coverage on ‘I’m Heartbroken’, Seyi Vibez Opens Up On Swaguu Live I."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/seyi-vibez-reports-to-police-blames-poor-event-setup-for-lagos-concert-tragedy/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/36385b1a7e62.jpg"
-    },
-    {
-      "id": "eb0646cbedb8",
-      "title": "Economic Reforms In Nigeria Began In 1999, Not Two Years Ago – Rewane",
-      "summary": "Rewane said reforms introduced over successive administrations, including investments in the telecommunications sector, pension reforms and efforts to reduce the country's external debt, formed part of a continuous process of economic restructuring.",
-      "bullets": [
-        "Rewane said reforms introduced over successive administrations, including investments in the telecommunications sector, pension reforms and efforts to reduce the country's external debt, formed part of a continuous process of economic restructuring.",
-        "Verified report tracked directly from official coverage on Economic Reforms In Nigeria Began In 1999, Not Two Year."
+        "The additional share purchase represents 0.25 per cent of the company’s outstanding shares and was made through Calvados Global Services Limited.",
+        "Verified report tracked directly from official coverage on Otedola acquires N12.63 billion-worth of FirstHoldCo sh."
       ],
       "numbers": [
-        "1999"
+        "12.63 billion",
+        "0.25"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/economic-reforms-in-nigeria-began-in-1999-not-two-years-ago-rewane/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/eb0646cbedb8.jpg"
-    },
-    {
-      "id": "cdac2870ff6c",
-      "title": "IGP Disu posts three DIGs to key departments",
-      "summary": "The appointments were announced in a statement issued on Wednesday by the police spokesperson, Ani Iniedu.",
-      "bullets": [
-        "The appointments were announced in a statement issued on Wednesday by the police spokesperson, Ani Iniedu.",
-        "Verified report tracked directly from official coverage on IGP Disu posts three DIGs to key departments."
-      ],
-      "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935888-igp-disu-posts-three-digs-to-key-departments.html",
+      "source_url": "https://www.premiumtimesng.com/business/business-news/935903-otedola-acquires-n12-63-billion-worth-of-firstholdco-shares.html",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/cdac2870ff6c.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/fcffae1b7d96.jpg"
     },
     {
-      "id": "5efd9bc2eb95",
-      "title": "Yuletide: Abuja fun seekers face risks from lack of ambulances at amusement parks, public spaces",
-      "summary": "PREMIUM TIMES found that three of five popular public locations visited in Abuja had no visible ambulance or medical team on standby, despite large crowds gathering at the venues.",
+      "id": "460fb8d32fa0",
+      "title": "Seyi Vibez breaks silence on fatal TBS concert incident",
+      "summary": "PREMIUM TIMES earlier reported that the Lagos State Police Command arrested the concert organiser, Tobi Muhammed, and began searching for the singer.",
       "bullets": [
-        "PREMIUM TIMES found that three of five popular public locations visited in Abuja had no visible ambulance or medical team on standby, despite large crowds gathering at the venues.",
-        "Verified report tracked directly from official coverage on Yuletide: Abuja fun seekers face risks from lack of amb."
+        "PREMIUM TIMES earlier reported that the Lagos State Police Command arrested the concert organiser, Tobi Muhammed, and began searching for the singer.",
+        "Verified report tracked directly from official coverage on Seyi Vibez breaks silence on fatal TBS concert incident."
       ],
       "numbers": [],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/features-and-interviews/935870-yuletide-abuja-fun-seekers-face-risks-from-lack-of-ambulances-at-amusement-parks-public-spaces.html",
+      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935899-seyi-vibez-breaks-silence-on-fatal-tbs-concert-incident.html",
       "region": "Nigeria",
-      "category": "Science",
-      "impact": "Tech & Science",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/5efd9bc2eb95.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/460fb8d32fa0.jpg"
     },
     {
-      "id": "f47d3db197fd",
-      "title": "Five major issues that shaped Nigeria’s upstream oil sector in 2026",
-      "summary": "Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026",
+      "id": "11d10e4bbe01",
+      "title": "Katsina announces N107.25bn in new investment commitments",
+      "summary": "Four of the eight investments announced in 2025 are operational; three are at various stages of implementation, while a proposed $150 million partnership with COVEC failed to materialise.",
       "bullets": [
-        "Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026",
-        "Verified report tracked directly from official coverage on Five major issues that shaped Nigeria’s upstream oil se."
+        "Four of the eight investments announced in 2025 are operational; three are at various stages of implementation, while a proposed $150 million partnership with COVEC failed to materialise.",
+        "Verified report tracked directly from official coverage on Katsina announces N107.25bn in new investment commitmen."
       ],
       "numbers": [
-        "2026"
+        "107.25",
+        "2025",
+        "$150 million"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/935873-five-major-issues-that-shaped-nigerias-upstream-oil-sector-in-2026.html",
+      "source_url": "https://www.premiumtimesng.com/regional/north-central/935897-katsina-announces-n107-25bn-in-new-investment-commitments.html",
       "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/f47d3db197fd.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/11d10e4bbe01.jpg"
     },
     {
-      "id": "7c0cefe7660d",
-      "title": "2027 Hajj: NAHCON rejects favouritism claims, explains bank guarantee reduction",
-      "summary": "On Saudi Arabian service providers, NAHCON denied imposing or favouring any particular company, explaining that private tour operators were expressly permitted to select their preferred service providers independently.",
+      "id": "9fc0c4d41921",
+      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
+      "summary": "Mr Adebutu said the legal battle would proceed to the Supreme Court.",
       "bullets": [
-        "On Saudi Arabian service providers, NAHCON denied imposing or favouring any particular company, explaining that private tour operators were expressly permitted to select their preferred service providers independently.",
-        "Verified report tracked directly from official coverage on 2027 Hajj: NAHCON rejects favouritism claims, explains ."
+        "Mr Adebutu said the legal battle would proceed to the Supreme Court.",
+        "Verified report tracked directly from official coverage on Ogun 2027: Adebutu vows to challenge appeal court judge."
       ],
       "numbers": [
         "2027"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/more-news/935871-2027-hajj-nahcon-rejects-favouritism-claims-explains-bank-guarantee-reduction.html",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/9fc0c4d41921.jpg"
+    },
+    {
+      "id": "766d932081f2",
+      "title": "The professor who gave me his office, By Babajide Fowowe",
+      "summary": "A Tribute to Professor Ademola Ariyo (1948–2026) Among those who have mourned him in public, more than one has spoken of him as a father. It is an old instinct. When Elijah was taken from him, the Second Book of Kings tells us (2 Kgs 2:12), Elisha did not cry out for his teacher. He [&#8230;]",
+      "bullets": [
+        "A Tribute to Professor Ademola Ariyo (1948–2026) Among those who have mourned him in public, more than one has spoken of him as a father.",
+        "It is an old instinct."
+      ],
+      "numbers": [
+        "1948",
+        "2026",
+        "12",
+        "8230"
+      ],
+      "source": "Premium Times",
+      "source_url": "https://www.premiumtimesng.com/opinion/935742-the-professor-who-gave-me-his-office-by-babajide-fowowe.html",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/766d932081f2.jpg"
+    },
+    {
+      "id": "441e997a08d0",
+      "title": "DisCos’ NERC penalty concerns threaten $439m W’Bank project",
+      "summary": "World Bank says DisCos' reluctance to allow outages over NERC penalties delayed commissioning in the $439m Nigeria Electricity Transmission Project. Read More: https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/",
+      "bullets": [
+        "World Bank says DisCos' reluctance to allow outages over NERC penalties delayed commissioning in the $439m Nigeria Electricity Transmission Project.",
+        "Read More: https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/"
+      ],
+      "numbers": [
+        "$439",
+        "439"
+      ],
+      "source": "Punch Nigeria",
+      "source_url": "https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Nigeria",
       "category": "Economy",
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/7c0cefe7660d.jpg"
-    },
-    {
-      "id": "4a28549c3662",
-      "title": "Abiodun rewards Nigeria’s best teacher with new car, N2.5m fuel support",
-      "summary": "The governor who made the presentation on Wednesday, also announced further rewards for other Ogun State schools and education professionals who distinguished themselves at the national awards.",
-      "bullets": [
-        "The governor who made the presentation on Wednesday, also announced further rewards for other Ogun State schools and education professionals who distinguished themselves at the national awards.",
-        "Verified report tracked directly from official coverage on Abiodun rewards Nigeria’s best teacher with new car, N2."
-      ],
-      "numbers": [
-        "2.5"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/promoted/935867-abiodun-rewards-nigerias-best-teacher-with-new-car-n2-5m-fuel-support.html",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/4a28549c3662.jpg"
-    },
-    {
-      "id": "69a652c34513",
-      "title": "Shettima vows to resolve Uzodimma, Okorocha rift",
-      "summary": "Vice-President Kashim Shettima pledges APC intervention in the Uzodimma, Okorocha rift after a public exchange at the party's presidential rally in Owerri. Read More: https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/",
-      "bullets": [
-        "Vice-President Kashim Shettima pledges APC intervention in the Uzodimma, Okorocha rift after a public exchange at the party's presidential rally in Owerri.",
-        "Read More: https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/shettima-vows-to-resolve-uzodimma-okorocha-rift/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/69a652c34513.jpg"
-    },
-    {
-      "id": "29675ce1a9e3",
-      "title": "Snapchat agrees to $350m settlement, 90-minute daily limit for under-18s in US",
-      "summary": "Snapchat agrees a $350m settlement with 39 US attorneys general, capping use by under-18s at 90 minutes a day. The deal still needs court approval. Read More: https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/",
-      "bullets": [
-        "Snapchat agrees a $350m settlement with 39 US attorneys general, capping use by under-18s at 90 minutes a day.",
-        "The deal still needs court approval."
-      ],
-      "numbers": [
-        "$350",
-        "90",
-        "18",
-        "39"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/snapchat-agrees-to-350m-settlement-90-minute-daily-limit-for-under-18s-in-us/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-30T20:28:56.137767+00:00",
-      "image": "images/29675ce1a9e3.jpg"
+      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "image": "images/441e997a08d0.jpg"
     }
   ]
 }
