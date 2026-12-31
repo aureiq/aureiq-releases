@@ -1,8 +1,46 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-31T16:51:36.984282+00:00",
+  "updated_at": "2026-12-31T22:23:43.878684+00:00",
   "count": 40,
   "stories": [
+    {
+      "id": "c1e95c1e9cad",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "bullets": [
+        "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+        "Verified report tracked directly from official coverage on World News in Brief: Escalating violence in Sudan’s Ged."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/c1e95c1e9cad.jpg"
+    },
+    {
+      "id": "3105d0102baf",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "bullets": [
+        "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+        "Verified report tracked directly from official coverage on Gaza and West Bank: Palestinians still facing death and."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/3105d0102baf.jpg"
+    },
     {
       "id": "1362d3b4c74f",
       "title": "Gaza farmers slowly return to damaged fields",
@@ -19,7 +57,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/1362d3b4c74f.jpg"
     },
     {
@@ -41,7 +79,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/6e7969e4b9be.jpg"
     },
     {
@@ -63,50 +101,8 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/6fd933737191.jpg"
-    },
-    {
-      "id": "bcbd521e99a1",
-      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
-      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
-      "bullets": [
-        "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
-        "Verified report tracked directly from official coverage on UN chief lays wreath in honour of fallen UN personnel a."
-      ],
-      "numbers": [],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
-      "region": "Global",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/bcbd521e99a1.jpg"
-    },
-    {
-      "id": "6503a288b5c9",
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
-      "bullets": [
-        "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
-        "Verified report tracked directly from official coverage on Ebola outbreak surpasses 14,000 cases and 7,000 deaths ."
-      ],
-      "numbers": [
-        "14,000",
-        "7,000",
-        "7,184"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/6503a288b5c9.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -126,7 +122,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -149,7 +145,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -172,7 +168,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -193,7 +189,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -214,8 +210,29 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "02d2b6f86460",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+      "bullets": [
+        "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon.",
+        "Then, look for comet Encke!"
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/02d2b6f86460.jpg"
     },
     {
       "id": "62351f2cfe75",
@@ -236,9 +253,9 @@
       "region": "Global",
       "category": "Science",
       "impact": "Tech & Science",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/62351f2cfe75.jpg"
     },
     {
@@ -261,7 +278,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/c389f363bbea.jpg"
     },
     {
@@ -282,7 +299,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/5087e8cea2c9.jpg"
     },
     {
@@ -303,29 +320,46 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/44b226f380db.jpg"
     },
     {
-      "id": "afcf4527a24c",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+      "id": "0cbac2bba651",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "bullets": [
-        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
-        "Verified report tracked directly from official coverage on NASA’s Artemis III Short Stack Tanking Test Countdown E."
+        "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "Verified report tracked directly from official coverage on 'The toughest year for Cubans' - BBC reports from Havan."
       ],
-      "numbers": [
-        "8230"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "region": "US & Europe",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 2,
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/afcf4527a24c.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/0cbac2bba651.jpg"
+    },
+    {
+      "id": "c35470a6ee1d",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "bullets": [
+        "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+        "Verified report tracked directly from official coverage on Trump says US working to get stranded Americans out of ."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/c35470a6ee1d.jpg"
     },
     {
       "id": "2708bfc4c596",
@@ -345,7 +379,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/2708bfc4c596.jpg"
     },
     {
@@ -366,16 +400,16 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/1924eb42baa8.jpg"
     },
     {
-      "id": "69bb7ef473fd",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "id": "e0997620ef24",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "bullets": [
-        "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-        "Verified report tracked directly from official coverage on Russia and Ukraine swap hundreds more prisoners as new ."
+        "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "Verified report tracked directly from official coverage on Russia and Ukraine exchange more prisoners as new year ."
       ],
       "numbers": [
         "48"
@@ -385,48 +419,10 @@
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/69bb7ef473fd.jpg"
-    },
-    {
-      "id": "d55835d9083d",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "bullets": [
-        "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-        "Verified report tracked directly from official coverage on Cubans tell BBC in Havana they want lives to improve bu."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/d55835d9083d.jpg"
-    },
-    {
-      "id": "1a1b12c10f1d",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "bullets": [
-        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "Verified report tracked directly from official coverage on Trump signs legislation to ban Chinese cars from US mar."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "region": "US & Europe",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/1a1b12c10f1d.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/e0997620ef24.jpg"
     },
     {
       "id": "8defb30a56d2",
@@ -444,7 +440,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/8defb30a56d2.jpg"
     },
     {
@@ -465,7 +461,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/250ec4ada16d.jpg"
     },
     {
@@ -484,7 +480,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/e3446db2989b.jpg"
     },
     {
@@ -505,7 +501,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/3f598611cda5.jpg"
     },
     {
@@ -524,243 +520,236 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
       "image": "images/0e39c8d8fbf6.jpg"
     },
     {
-      "id": "41992d67eea4",
-      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "summary": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
+      "id": "06cead458e7b",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
       "bullets": [
-        "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
-        "Verified report tracked directly from official coverage on Across the border in Costa Rica, exiled dissidents fear."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/41992d67eea4.jpg"
-    },
-    {
-      "id": "87d5457c1fd2",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-      "bullets": [
-        "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-        "Verified report tracked directly from official coverage on Al Jazeera staff honour colleague killed in Sudan drone."
+        "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+        "Verified report tracked directly from official coverage on UN Condemns drone strike that killed Al Jazeera cameram."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/87d5457c1fd2.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/06cead458e7b.jpg"
     },
     {
-      "id": "0008852ca6ee",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "id": "7d5daf090f82",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "summary": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
       "bullets": [
-        "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-        "Verified report tracked directly from official coverage on Russia, Ukraine accuse each other of truce breaches, sw."
-      ],
-      "numbers": [
-        "700"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/0008852ca6ee.jpg"
-    },
-    {
-      "id": "ca3bd26de461",
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-      "bullets": [
-        "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-        "Verified report tracked directly from official coverage on 700 prisoners freed in final Russia-Ukraine exchange of."
-      ],
-      "numbers": [
-        "700",
-        "2026"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 3,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/ca3bd26de461.jpg"
-    },
-    {
-      "id": "8ae4a2ded31b",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "summary": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
-      "bullets": [
-        "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
-        "Verified report tracked directly from official coverage on MSF France president calls Israel’s UNICEF board seat ‘."
+        "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
+        "Verified report tracked directly from official coverage on Lula excludes former environment minister from new cabi."
       ],
       "numbers": [
         "039"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "region": "US & Europe",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/8ae4a2ded31b.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/7d5daf090f82.jpg"
     },
     {
-      "id": "6d3d46c58bd6",
-      "title": "Avalanche In Indian Kashmir Kills 28, Nearly 60 Missing",
-      "summary": "The picturesque Himalayan region has been battling its worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday.",
+      "id": "b5b60dc12cc4",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
       "bullets": [
-        "The picturesque Himalayan region has been battling its worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday.",
-        "Verified report tracked directly from official coverage on Avalanche In Indian Kashmir Kills 28, Nearly 60 Missing."
+        "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+        "Verified report tracked directly from official coverage on Pakistan says 23 soldiers, 45 fighters killed in two pr."
+      ],
+      "numbers": [
+        "23",
+        "45"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/b5b60dc12cc4.jpg"
+    },
+    {
+      "id": "4de1bcf02458",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "bullets": [
+        "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+        "Verified report tracked directly from official coverage on Colombian president warns of ‘intensified offensive’ af."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/4de1bcf02458.jpg"
+    },
+    {
+      "id": "486b620ca8b5",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "bullets": [
+        "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+        "Verified report tracked directly from official coverage on Gurez avalanche in Kashmir region reported days after i."
+      ],
+      "numbers": [
+        "27"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/486b620ca8b5.jpg"
+    },
+    {
+      "id": "e03660ad90cb",
+      "title": "Why Rivers State Must Plan For 2050 Now",
+      "summary": "A vision, however well made, is only a compass; the real work begins after the lights, camera, and fanfare end.",
+      "bullets": [
+        "A vision, however well made, is only a compass; the real work begins after the lights, camera, and fanfare end.",
+        "Verified report tracked directly from official coverage on Why Rivers State Must Plan For 2050 Now."
+      ],
+      "numbers": [
+        "2050"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/why-rivers-state-must-plan-for-2050-now/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/e03660ad90cb.jpg"
+    },
+    {
+      "id": "869c7c0600e6",
+      "title": "World Sees In 2027 With Hopes And Reflection",
+      "summary": "Hundreds of thousands of people turned out to watch pink, purple and red fireworks erupt over Sydney Harbour Bridge as midnight struck (1300 GMT Thursday).",
+      "bullets": [
+        "Hundreds of thousands of people turned out to watch pink, purple and red fireworks erupt over Sydney Harbour Bridge as midnight struck (1300 GMT Thursday).",
+        "Verified report tracked directly from official coverage on World Sees In 2027 With Hopes And Reflection."
+      ],
+      "numbers": [
+        "2027",
+        "1300"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/world-sees-in-2027-with-hopes-and-reflection/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/869c7c0600e6.jpg"
+    },
+    {
+      "id": "39e93384d30d",
+      "title": "Beyond Survival: Leadership Choices That Will Define 2027 And Generations After Us",
+      "summary": "Leaders must abandon the comforting illusion that uncertainty can be eliminated through increasingly elaborate forecasts.",
+      "bullets": [
+        "Leaders must abandon the comforting illusion that uncertainty can be eliminated through increasingly elaborate forecasts.",
+        "Verified report tracked directly from official coverage on Beyond Survival: Leadership Choices That Will Define 20."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/beyond-survival-leadership-choices-that-will-define-2027-and-generations-after-us/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/39e93384d30d.jpg"
+    },
+    {
+      "id": "f6a30ade4b2e",
+      "title": "Tinubu Has Implemented Policies That Took 28 US Presidents Over 146 Years To Accomplish — Alausa",
+      "summary": "The minister cited petrol subsidy removal, foreign exchange liberalisation, electricity reforms, tax changes, state police and consumer credit among the interventions introduced by the administration.",
+      "bullets": [
+        "The minister cited petrol subsidy removal, foreign exchange liberalisation, electricity reforms, tax changes, state police and consumer credit among the interventions introduced by the administration.",
+        "Verified report tracked directly from official coverage on Tinubu Has Implemented Policies That Took 28 US Preside."
       ],
       "numbers": [
         "28",
-        "60"
+        "146"
       ],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/31/avalanche-in-indian-kashmir-kills-28-nearly-60-missing/",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
+      "source_url": "https://www.channelstv.com/2026/12/31/tinubu-has-implemented-policies-that-took-28-us-presidents-over-146-years-to-accomplish-alausa/",
+      "region": "Nigeria",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/6d3d46c58bd6.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/f6a30ade4b2e.jpg"
     },
     {
-      "id": "b912bf3a79ab",
-      "title": "Police Grant Seyi Vibez, Concert Organiser Administrative Bail Over Fatal Lagos Concert",
-      "summary": "Seyi Vibez had earlier turned himself in following a police announcement that a manhunt had been launched for him",
+      "id": "db1f74ed2691",
+      "title": "Tinubu Orders Recall Of Jimoh Ibrahim From UN Over US-Cuba Remarks",
+      "summary": "The Federal Government said that Ibrahim's comments did not represent the position of Nigeria and should be disregarded.",
       "bullets": [
-        "Seyi Vibez had earlier turned himself in following a police announcement that a manhunt had been launched for him",
-        "Verified report tracked directly from official coverage on Police Grant Seyi Vibez, Concert Organiser Administrati."
+        "The Federal Government said that Ibrahim's comments did not represent the position of Nigeria and should be disregarded.",
+        "Verified report tracked directly from official coverage on Tinubu Orders Recall Of Jimoh Ibrahim From UN Over US-C."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/31/police-grant-seyi-vibez-concert-organiser-administrative-bail-over-fatal-lagos-concert/",
+      "source_url": "https://www.channelstv.com/2026/12/31/breaking-tinubu-orders-recall-of-jimoh-ibrahim-from-un-over-us-cuba-remarks/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/b912bf3a79ab.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/db1f74ed2691.jpg"
     },
     {
-      "id": "1e73ade697fd",
-      "title": "Gov Sanwo-Olu Signs Lagos University Of Medicine Bill Into Law",
-      "summary": "The governor said the university was a strategic response to Lagos' growing healthcare workforce needs, with an estimated population of over 20 million people, and approximately 7,000 doctors against a requirement of 30,000.",
+      "id": "af6ec233261e",
+      "title": "Niger extends deadline for expelled Arabs to leave",
+      "summary": "Niger extends by a week the deadline for Mahamid Arab nomads to leave, at Algeria's president's request, after about 37,000 fled to Nigeria and Chad. Read More: https://punchng.com/niger-extends-deadline-for-expelled-arabs-to-leave/",
       "bullets": [
-        "The governor said the university was a strategic response to Lagos' growing healthcare workforce needs, with an estimated population of over 20 million people, and approximately 7,000 doctors against a requirement of 30,000.",
-        "Verified report tracked directly from official coverage on Gov Sanwo-Olu Signs Lagos University Of Medicine Bill I."
+        "Niger extends by a week the deadline for Mahamid Arab nomads to leave, at Algeria's president's request, after about 37,000 fled to Nigeria and Chad.",
+        "Read More: https://punchng.com/niger-extends-deadline-for-expelled-arabs-to-leave/"
       ],
       "numbers": [
-        "20 million",
-        "7,000",
-        "30,000"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/31/gov-sanwo-olu-signs-lagos-university-of-medicine-bill-into-into-law/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/1e73ade697fd.jpg"
-    },
-    {
-      "id": "bb8d5aca9ae0",
-      "title": "‘New Year’s Capital’ Sydney Ushers In 2027 With Fireworks",
-      "summary": "Many will be happy to say goodbye to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked disasters from landslides to soaring heat affected millions.",
-      "bullets": [
-        "Many will be happy to say goodbye to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked disasters from landslides to soaring heat affected millions.",
-        "Verified report tracked directly from official coverage on ‘New Year’s Capital’ Sydney Ushers In 2027 With Firewor."
-      ],
-      "numbers": [
-        "2027",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/31/new-years-capital-sydney-ushers-in-2027-with-fireworks/",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/bb8d5aca9ae0.jpg"
-    },
-    {
-      "id": "e29a118e5876",
-      "title": "2027: Atiku Will Lose, His Presidential Ambition Is About Business, Says Shettima",
-      "summary": "Shettima further projected that Atiku could continue seeking the presidency in 2031, 2035 and 2039, when he would be 85, 89 and 93 years old respectively.",
-      "bullets": [
-        "Shettima further projected that Atiku could continue seeking the presidency in 2031, 2035 and 2039, when he would be 85, 89 and 93 years old respectively.",
-        "Verified report tracked directly from official coverage on 2027: Atiku Will Lose, His Presidential Ambition Is Abo."
-      ],
-      "numbers": [
-        "2027",
-        "2031",
-        "2035",
-        "2039"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/31/2027-atiku-will-lose-his-presidential-ambition-is-about-business-says-shettima/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/e29a118e5876.jpg"
-    },
-    {
-      "id": "9cf8b8d08891",
-      "title": "Sanwo-Olu shares favourite songs, films, 2026 highlights",
-      "summary": "Lagos Governor Babajide Sanwo-Olu shares his favourite songs, films, TV programmes and memorable moments in his \"Best of 2026\" Instagram recap. Read More: https://punchng.com/sanwo-olu-shares-favourite-songs-films-2026-highlights/",
-      "bullets": [
-        "Lagos Governor Babajide Sanwo-Olu shares his favourite songs, films, TV programmes and memorable moments in his \"Best of 2026\" Instagram recap.",
-        "Read More: https://punchng.com/sanwo-olu-shares-favourite-songs-films-2026-highlights/"
-      ],
-      "numbers": [
-        "2026"
+        "37,000"
       ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/sanwo-olu-shares-favourite-songs-films-2026-highlights/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/niger-extends-deadline-for-expelled-arabs-to-leave/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T16:51:36.984282+00:00",
-      "image": "images/9cf8b8d08891.jpg"
+      "published_at": "2026-12-31T22:23:43.878684+00:00",
+      "image": "images/af6ec233261e.jpg"
     }
   ]
 }
