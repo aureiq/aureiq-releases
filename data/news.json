@@ -1,8 +1,27 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2026-12-31T01:24:44.798565+00:00",
-  "count": 40,
+  "updated_at": "2026-12-31T08:44:00.784910+00:00",
+  "count": 45,
   "stories": [
+    {
+      "id": "bcbd521e99a1",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+      "bullets": [
+        "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+        "Verified report tracked directly from official coverage on UN chief lays wreath in honour of fallen UN personnel a."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/bcbd521e99a1.jpg"
+    },
     {
       "id": "6503a288b5c9",
       "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
@@ -23,7 +42,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/6503a288b5c9.jpg"
     },
     {
@@ -44,7 +63,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/a9a9fe349922.jpg"
     },
     {
@@ -63,7 +82,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/5210a5dddd27.jpg"
     },
     {
@@ -85,29 +104,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/fa82bed2b55b.jpg"
-    },
-    {
-      "id": "3f63c6d90133",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "bullets": [
-        "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-        "Verified report tracked directly from official coverage on Sudan: WFP reaches fewer people as funding falls short."
-      ],
-      "numbers": [
-        "900,000"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/3f63c6d90133.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -127,7 +125,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -150,7 +148,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -173,7 +171,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -194,7 +192,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -215,20 +213,147 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
-      "id": "ce80a26a9905",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "id": "c389f363bbea",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]",
       "bullets": [
-        "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "Verified report tracked directly from official coverage on Second 48-hour ceasefire between Ukraine and Russia tak."
+        "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
       ],
       "numbers": [
-        "48"
+        "2026",
+        "31",
+        "8230"
       ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/c389f363bbea.jpg"
+    },
+    {
+      "id": "5087e8cea2c9",
+      "title": "Counting Down to 2027: One",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "bullets": [
+        "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+        "Verified report tracked directly from official coverage on Counting Down to 2027: One."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/5087e8cea2c9.jpg"
+    },
+    {
+      "id": "44b226f380db",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In...",
+      "bullets": [
+        "NESC Leadership Award Janelle L.",
+        "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making."
+      ],
+      "numbers": [
+        "2026"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/44b226f380db.jpg"
+    },
+    {
+      "id": "afcf4527a24c",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+      "bullets": [
+        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
+        "Verified report tracked directly from official coverage on NASA’s Artemis III Short Stack Tanking Test Countdown E."
+      ],
+      "numbers": [
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "region": "US & Europe",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/afcf4527a24c.jpg"
+    },
+    {
+      "id": "78c863c48067",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
+      "bullets": [
+        "For more information, contact Kamili J.",
+        "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov."
+      ],
+      "numbers": [
+        "26",
+        "11",
+        "93%",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/78c863c48067.jpg"
+    },
+    {
+      "id": "1a1b12c10f1d",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "bullets": [
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "Verified report tracked directly from official coverage on Trump signs legislation to ban Chinese cars from US mar."
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Economy",
+      "impact": "Everyday Wallet & Economy",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/1a1b12c10f1d.jpg"
+    },
+    {
+      "id": "292fe21911e9",
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "bullets": [
+        "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "Verified report tracked directly from official coverage on New year ceasefire between Russia and Ukraine appears t."
+      ],
+      "numbers": [],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "region": "US & Europe",
@@ -236,27 +361,48 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/ce80a26a9905.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/292fe21911e9.jpg"
     },
     {
-      "id": "2e1f3c558287",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "id": "d7cbc0271b16",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "bullets": [
-        "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-        "Verified report tracked directly from official coverage on Cuba 'will not kneel before the empire', President Díaz."
+        "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "Verified report tracked directly from official coverage on Exhausted Cubans want lives to improve but question whe."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/2e1f3c558287.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/d7cbc0271b16.jpg"
+    },
+    {
+      "id": "e97fcb1fbb90",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "bullets": [
+        "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+        "Verified report tracked directly from official coverage on Woolworths says cyber-attack cost the Australian superm."
+      ],
+      "numbers": [
+        "$647"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/e97fcb1fbb90.jpg"
     },
     {
       "id": "481c2a56df17",
@@ -276,48 +422,67 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/481c2a56df17.jpg"
     },
     {
-      "id": "8de4342fc44d",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "id": "8defb30a56d2",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "bullets": [
-        "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-        "Verified report tracked directly from official coverage on Boss of Gucci owner apologises after saying they 'milk'."
+        "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+        "Verified report tracked directly from official coverage on Al Jazeera cameraman killed in drone strike on hotel in."
       ],
       "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/8de4342fc44d.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/8defb30a56d2.jpg"
     },
     {
-      "id": "4a615db42a70",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "id": "250ec4ada16d",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
       "bullets": [
-        "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-        "Verified report tracked directly from official coverage on Snapchat owner agrees to pay up to $500m in US child sa."
+        "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+        "Verified report tracked directly from official coverage on Former Liberia vice-president ordered back to prison ov."
       ],
       "numbers": [
-        "$500"
+        "2026"
       ],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/4a615db42a70.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/250ec4ada16d.jpg"
+    },
+    {
+      "id": "4740f24062bb",
+      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "bullets": [
+        "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+        "Verified report tracked directly from official coverage on Nigerian singer Seyi Vibez apologises to fans after con."
+      ],
+      "numbers": [],
+      "source": "BBC Africa",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/4740f24062bb.jpg"
     },
     {
       "id": "3f598611cda5",
@@ -337,7 +502,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/3f598611cda5.jpg"
     },
     {
@@ -356,165 +521,193 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/0e39c8d8fbf6.jpg"
     },
     {
-      "id": "e8f44c3de255",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "id": "5ed289ed39c4",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
       "bullets": [
-        "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-        "Verified report tracked directly from official coverage on Nigerian singer Seyi Vibez wanted by police after conce."
+        "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+        "Verified report tracked directly from official coverage on Al Jazeera mourns cameraman Eltayib Hassan killed in Su."
       ],
       "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/5ed289ed39c4.jpg"
+    },
+    {
+      "id": "f6ec29f2bcf0",
+      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+      "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+      "bullets": [
+        "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+        "Verified report tracked directly from official coverage on Upheaval in literary world as online sleuths hunt for A."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/f6ec29f2bcf0.jpg"
+    },
+    {
+      "id": "1f19608e12b4",
+      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+      "summary": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+      "bullets": [
+        "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+        "Verified report tracked directly from official coverage on Dozens feared dead as avalanche hits India-administered."
+      ],
+      "numbers": [
+        "60"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/1f19608e12b4.jpg"
+    },
+    {
+      "id": "26ee8d9d6b1f",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+      "bullets": [
+        "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+        "Verified report tracked directly from official coverage on Who can hold the US accountable for the Havana strike?."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/26ee8d9d6b1f.jpg"
+    },
+    {
+      "id": "8dfe2149fa2e",
+      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+      "bullets": [
+        "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+        "Verified report tracked directly from official coverage on Bus crash in eastern Turkiye kills at least 23 people, ."
+      ],
+      "numbers": [
+        "23",
+        "25"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/8dfe2149fa2e.jpg"
+    },
+    {
+      "id": "99f2c46676ad",
+      "title": "Trump Signs Bill Banning Chinese Car Sales In US For 15 years",
+      "summary": "Beijing expressed \"strong dissatisfaction and firm opposition\" to the bill on Thursday.",
+      "bullets": [
+        "Beijing expressed \"strong dissatisfaction and firm opposition\" to the bill on Thursday.",
+        "Verified report tracked directly from official coverage on Trump Signs Bill Banning Chinese Car Sales In US For 15."
+      ],
+      "numbers": [
+        "15"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/e8f44c3de255.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/99f2c46676ad.jpg"
     },
     {
-      "id": "1be048dedc6f",
-      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "id": "f4263b25b44d",
+      "title": "INEC Reaffirms Readiness For 2027 Elections, Extends PVC Collection Deadline",
+      "summary": "INEC Chairman, Joash Amupitan disclosed that 12 of the 14 major activities outlined in the revised electoral timetable had been substantially implemented.",
       "bullets": [
-        "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-        "Verified report tracked directly from official coverage on 'Rig and die': Nigeria's controversial social media slo."
+        "INEC Chairman, Joash Amupitan disclosed that 12 of the 14 major activities outlined in the revised electoral timetable had been substantially implemented.",
+        "Verified report tracked directly from official coverage on INEC Reaffirms Readiness For 2027 Elections, Extends PV."
       ],
-      "numbers": [],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "numbers": [
+        "2027",
+        "12",
+        "14"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/inec-reaffirms-readiness-for-2027-elections-extends-pvc-collection-deadline/",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/1be048dedc6f.jpg"
-    },
-    {
-      "id": "cd2e9cc94705",
-      "title": "How a South African teenager ended up playing with England's 1966 winners",
-      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-      "bullets": [
-        "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-        "Verified report tracked directly from official coverage on How a South African teenager ended up playing with Engl."
-      ],
-      "numbers": [
-        "1966",
-        "1970"
-      ],
-      "source": "BBC Africa",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-      "region": "Africa",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/cd2e9cc94705.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/f4263b25b44d.jpg"
     },
     {
-      "id": "d0bae4b8aba0",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "id": "705712f4c4c0",
+      "title": "23 Dead As New Year Tour Bus Plunges Off Road In Northeast Turkey",
+      "summary": "The deadly crash took place in the early hours of Thursday on a road about 50 kilometres after the northeastern town of Erzurum",
       "bullets": [
-        "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-        "Verified report tracked directly from official coverage on Israeli drone strikes Syrian passenger bus in north Leb."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/d0bae4b8aba0.jpg"
-    },
-    {
-      "id": "8defb30a56d2",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "summary": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan. Verified coverage compiled directly from Al Jazeera official dispatches.",
-      "bullets": [
-        "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan.",
-        "Verified coverage compiled directly from Al Jazeera official dispatches."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/8defb30a56d2.jpg"
-    },
-    {
-      "id": "898c79fa9d7c",
-      "title": "California hit with record breaking storm, impacting millions",
-      "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-      "bullets": [
-        "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-        "Verified report tracked directly from official coverage on California hit with record breaking storm, impacting mi."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/898c79fa9d7c.jpg"
-    },
-    {
-      "id": "928bf2ddf885",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "bullets": [
-        "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-        "Verified report tracked directly from official coverage on Why does Gadarif matter in Sudan’s war?."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/928bf2ddf885.jpg"
-    },
-    {
-      "id": "782a2dc871c1",
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-      "bullets": [
-        "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-        "Verified report tracked directly from official coverage on Hong Kong lights up skies with its largest-ever drone s."
+        "The deadly crash took place in the early hours of Thursday on a road about 50 kilometres after the northeastern town of Erzurum",
+        "Verified report tracked directly from official coverage on 23 Dead As New Year Tour Bus Plunges Off Road In Northe."
       ],
       "numbers": [
-        "5,000"
+        "23",
+        "50"
       ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "region": "Global",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkey/",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/782a2dc871c1.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/705712f4c4c0.jpg"
+    },
+    {
+      "id": "545625d6f209",
+      "title": "US Calls On Americans To Consider Leaving Cuba",
+      "summary": "The US embassy urged Americans to consider their flight options, as commercial service slowly resumes in and out of the international airport in Havana.",
+      "bullets": [
+        "The US embassy urged Americans to consider their flight options, as commercial service slowly resumes in and out of the international airport in Havana.",
+        "Verified report tracked directly from official coverage on US Calls On Americans To Consider Leaving Cuba."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2026/12/31/us-calls-on-americans-to-consider-leaving-cuba/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/545625d6f209.jpg"
     },
     {
       "id": "22ffca4fda40",
@@ -532,215 +725,31 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
       "image": "images/22ffca4fda40.jpg"
     },
     {
-      "id": "2388c2ece121",
-      "title": "Arsenal Beat Fulham Despited Calvin Bassey’s Early Goal, Move Six Points Clear",
-      "summary": "Arsenal sit six points clear of second-placed Manchester City, who were held to a 0-0 draw at Everton on Tuesday.",
+      "id": "d9b469fb451e",
+      "title": "NPFL 2026/27: Five major talking points from dramatic first half of the season",
+      "summary": "After 19 matchdays, Kano Pillars have taken control of the summit, while Rivers United and defending champions Enugu Rangers remain within touching distance. At the other end, nine-time champions Enyimba are in deep trouble, with Inter Lagos occupying the bottom position",
       "bullets": [
-        "Arsenal sit six points clear of second-placed Manchester City, who were held to a 0-0 draw at Everton on Tuesday.",
-        "Verified report tracked directly from official coverage on Arsenal Beat Fulham Despited Calvin Bassey’s Early Goal."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/arsenal-beat-fulham-despited-calvin-basseys-early-goal-move-six-points-clear/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/2388c2ece121.jpg"
-    },
-    {
-      "id": "aaed5c7701ec",
-      "title": "Seyi Vibez Turns Himself In To Police After Lagos Concert Tragedy",
-      "summary": "The incident occurred in the early hours of Wednesday after concertgoers waited for the headline act without seeing him perform.",
-      "bullets": [
-        "The incident occurred in the early hours of Wednesday after concertgoers waited for the headline act without seeing him perform.",
-        "Verified report tracked directly from official coverage on Seyi Vibez Turns Himself In To Police After Lagos Conce."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/seyi-vibez-turns-himself-in-to-police-after-lagos-concert-tragedy/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/aaed5c7701ec.jpg"
-    },
-    {
-      "id": "01457c17467f",
-      "title": "IG Redeploys Three DIGs, Appoints New Force Secretary",
-      "summary": "Under the new arrangement, DIG Mohammed Abdul Sulaiman moves from Finance and Administration to head the Department of Operations.",
-      "bullets": [
-        "Under the new arrangement, DIG Mohammed Abdul Sulaiman moves from Finance and Administration to head the Department of Operations.",
-        "Verified report tracked directly from official coverage on IG Redeploys Three DIGs, Appoints New Force Secretary."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/ig-redeploys-three-digs-appoints-new-force-secretary/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/01457c17467f.jpg"
-    },
-    {
-      "id": "2ce2bd92b90c",
-      "title": "Economy: More Businesses Have Been Created From First Set Of Reforms — Coleman CEO",
-      "summary": "George Onafowokan explained that the benefits of economic reforms do not reach all segments of society simultaneously.",
-      "bullets": [
-        "George Onafowokan explained that the benefits of economic reforms do not reach all segments of society simultaneously.",
-        "Verified report tracked directly from official coverage on Economy: More Businesses Have Been Created From First S."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2026/12/30/economy-more-businesses-have-been-created-from-first-set-of-reforms-coleman-ceo/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/2ce2bd92b90c.jpg"
-    },
-    {
-      "id": "fcffae1b7d96",
-      "title": "Otedola acquires N12.63 billion-worth of FirstHoldCo shares",
-      "summary": "The additional share purchase represents 0.25 per cent of the company’s outstanding shares and was made through Calvados Global Services Limited.",
-      "bullets": [
-        "The additional share purchase represents 0.25 per cent of the company’s outstanding shares and was made through Calvados Global Services Limited.",
-        "Verified report tracked directly from official coverage on Otedola acquires N12.63 billion-worth of FirstHoldCo sh."
+        "After 19 matchdays, Kano Pillars have taken control of the summit, while Rivers United and defending champions Enugu Rangers remain within touching distance.",
+        "At the other end, nine-time champions Enyimba are in deep trouble, with Inter Lagos occupying the bottom position"
       ],
       "numbers": [
-        "12.63 billion",
-        "0.25"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/business/business-news/935903-otedola-acquires-n12-63-billion-worth-of-firstholdco-shares.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/fcffae1b7d96.jpg"
-    },
-    {
-      "id": "460fb8d32fa0",
-      "title": "Seyi Vibez breaks silence on fatal TBS concert incident",
-      "summary": "PREMIUM TIMES earlier reported that the Lagos State Police Command arrested the concert organiser, Tobi Muhammed, and began searching for the singer.",
-      "bullets": [
-        "PREMIUM TIMES earlier reported that the Lagos State Police Command arrested the concert organiser, Tobi Muhammed, and began searching for the singer.",
-        "Verified report tracked directly from official coverage on Seyi Vibez breaks silence on fatal TBS concert incident."
-      ],
-      "numbers": [],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/entertainment/naija-fashion/935899-seyi-vibez-breaks-silence-on-fatal-tbs-concert-incident.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/460fb8d32fa0.jpg"
-    },
-    {
-      "id": "11d10e4bbe01",
-      "title": "Katsina announces N107.25bn in new investment commitments",
-      "summary": "Four of the eight investments announced in 2025 are operational; three are at various stages of implementation, while a proposed $150 million partnership with COVEC failed to materialise.",
-      "bullets": [
-        "Four of the eight investments announced in 2025 are operational; three are at various stages of implementation, while a proposed $150 million partnership with COVEC failed to materialise.",
-        "Verified report tracked directly from official coverage on Katsina announces N107.25bn in new investment commitmen."
-      ],
-      "numbers": [
-        "107.25",
-        "2025",
-        "$150 million"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/regional/north-central/935897-katsina-announces-n107-25bn-in-new-investment-commitments.html",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/11d10e4bbe01.jpg"
-    },
-    {
-      "id": "9fc0c4d41921",
-      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
-      "summary": "Mr Adebutu said the legal battle would proceed to the Supreme Court.",
-      "bullets": [
-        "Mr Adebutu said the legal battle would proceed to the Supreme Court.",
-        "Verified report tracked directly from official coverage on Ogun 2027: Adebutu vows to challenge appeal court judge."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/9fc0c4d41921.jpg"
-    },
-    {
-      "id": "766d932081f2",
-      "title": "The professor who gave me his office, By Babajide Fowowe",
-      "summary": "A Tribute to Professor Ademola Ariyo (1948–2026) Among those who have mourned him in public, more than one has spoken of him as a father. It is an old instinct. When Elijah was taken from him, the Second Book of Kings tells us (2 Kgs 2:12), Elisha did not cry out for his teacher. He [&#8230;]",
-      "bullets": [
-        "A Tribute to Professor Ademola Ariyo (1948–2026) Among those who have mourned him in public, more than one has spoken of him as a father.",
-        "It is an old instinct."
-      ],
-      "numbers": [
-        "1948",
         "2026",
-        "12",
-        "8230"
+        "27",
+        "19"
       ],
       "source": "Premium Times",
-      "source_url": "https://www.premiumtimesng.com/opinion/935742-the-professor-who-gave-me-his-office-by-babajide-fowowe.html",
+      "source_url": "https://www.premiumtimesng.com/sports/football/935922-npfl-2026-27-five-major-talking-points-from-dramatic-first-half-of-the-season.html",
       "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
+      "category": "Sports",
+      "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/766d932081f2.jpg"
-    },
-    {
-      "id": "441e997a08d0",
-      "title": "DisCos’ NERC penalty concerns threaten $439m W’Bank project",
-      "summary": "World Bank says DisCos' reluctance to allow outages over NERC penalties delayed commissioning in the $439m Nigeria Electricity Transmission Project. Read More: https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/",
-      "bullets": [
-        "World Bank says DisCos' reluctance to allow outages over NERC penalties delayed commissioning in the $439m Nigeria Electricity Transmission Project.",
-        "Read More: https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/"
-      ],
-      "numbers": [
-        "$439",
-        "439"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/discos-nerc-penalty-concerns-threaten-439m-wbank-project/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2026-12-31T01:24:44.798565+00:00",
-      "image": "images/441e997a08d0.jpg"
+      "published_at": "2026-12-31T08:44:00.784910+00:00",
+      "image": "images/d9b469fb451e.jpg"
     }
   ]
 }
