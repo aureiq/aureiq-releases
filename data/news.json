@@ -1,6 +1,6 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2027-01-01T03:23:44.689402+00:00",
+  "updated_at": "2027-01-01T11:57:02.196740+00:00",
   "count": 40,
   "stories": [
     {
@@ -19,7 +19,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/c1e95c1e9cad.jpg"
     },
     {
@@ -38,7 +38,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/3105d0102baf.jpg"
     },
     {
@@ -57,7 +57,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/1362d3b4c74f.jpg"
     },
     {
@@ -79,7 +79,7 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/6e7969e4b9be.jpg"
     },
     {
@@ -101,7 +101,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/6fd933737191.jpg"
     },
     {
@@ -122,7 +122,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -145,7 +145,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -168,7 +168,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -189,7 +189,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -210,8 +210,75 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/860d21cf8ac1.jpg"
+    },
+    {
+      "id": "acee22fb727b",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An [&#8230;]",
+      "bullets": [
+        "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      ],
+      "numbers": [
+        "2027",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/acee22fb727b.jpg"
+    },
+    {
+      "id": "315e98ab68f2",
+      "title": "2027 and Still Counting",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "bullets": [
+        "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+        "Verified report tracked directly from official coverage on 2027 and Still Counting."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/315e98ab68f2.jpg"
+    },
+    {
+      "id": "9640d93e11db",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts [&#8230;]",
+      "bullets": [
+        "30 President Donald J.",
+        "Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027."
+      ],
+      "numbers": [
+        "2026",
+        "30",
+        "2027",
+        "8230"
+      ],
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa/",
+      "region": "Global",
+      "category": "Science",
+      "impact": "Tech & Science",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/9640d93e11db.jpg"
     },
     {
       "id": "02d2b6f86460",
@@ -231,7 +298,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/02d2b6f86460.jpg"
     },
     {
@@ -255,94 +322,88 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/62351f2cfe75.jpg"
     },
     {
-      "id": "c389f363bbea",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]",
+      "id": "0a4ef10ba774",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
       "bullets": [
-        "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+        "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+        "Verified report tracked directly from official coverage on More than 40 dead and dozens missing in Kashmir avalanc."
       ],
       "numbers": [
-        "2026",
-        "31",
-        "8230"
+        "40"
       ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "region": "Global",
-      "category": "Science",
-      "impact": "Tech & Science",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/c389f363bbea.jpg"
-    },
-    {
-      "id": "5087e8cea2c9",
-      "title": "Counting Down to 2027: One",
-      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-      "bullets": [
-        "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-        "Verified report tracked directly from official coverage on Counting Down to 2027: One."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-      "region": "Global",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/5087e8cea2c9.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/0a4ef10ba774.jpg"
     },
     {
-      "id": "44b226f380db",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In...",
+      "id": "ce35acc5f5c7",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
       "bullets": [
-        "NESC Leadership Award Janelle L.",
-        "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making."
+        "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+        "Verified report tracked directly from official coverage on 'Nothing imminent' planned against Iran, Trump says aft."
       ],
-      "numbers": [
-        "2026"
-      ],
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "region": "Global",
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/44b226f380db.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/ce35acc5f5c7.jpg"
     },
     {
-      "id": "a0651a0f5dd0",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "id": "ccaf98fae04f",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "bullets": [
-        "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-        "Verified report tracked directly from official coverage on At least 60 dead after avalanche buries Kashmir village."
+        "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+        "Verified report tracked directly from official coverage on Raúl Castro says Cuba will 'overcome obstacles' as Trum."
       ],
-      "numbers": [
-        "60"
-      ],
+      "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/ccaf98fae04f.jpg"
+    },
+    {
+      "id": "70a8bba0fcf9",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "bullets": [
+        "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "Verified report tracked directly from official coverage on Israeli strikes kill 13 Palestinians in Gaza, rescuers ."
+      ],
+      "numbers": [
+        "13"
+      ],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/a0651a0f5dd0.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/70a8bba0fcf9.jpg"
     },
     {
       "id": "c8a93986d115",
@@ -360,65 +421,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/c8a93986d115.jpg"
-    },
-    {
-      "id": "0cbac2bba651",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "bullets": [
-        "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-        "Verified report tracked directly from official coverage on 'The toughest year for Cubans' - BBC reports from Havan."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/0cbac2bba651.jpg"
-    },
-    {
-      "id": "c35470a6ee1d",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "bullets": [
-        "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-        "Verified report tracked directly from official coverage on Trump says US working to get stranded Americans out of ."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/c35470a6ee1d.jpg"
-    },
-    {
-      "id": "6d6ad8552663",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "bullets": [
-        "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-        "Verified report tracked directly from official coverage on Tornado hits LA as powerful storm upends California New."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/6d6ad8552663.jpg"
     },
     {
       "id": "ff9cc7331ed5",
@@ -436,7 +440,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/ff9cc7331ed5.jpg"
     },
     {
@@ -455,7 +459,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/8defb30a56d2.jpg"
     },
     {
@@ -476,7 +480,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/250ec4ada16d.jpg"
     },
     {
@@ -495,7 +499,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/e3446db2989b.jpg"
     },
     {
@@ -516,237 +520,230 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
       "image": "images/3f598611cda5.jpg"
     },
     {
-      "id": "206cd74b7717",
-      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-      "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "id": "420f9a395f09",
+      "title": "Who did New Year best? The world welcomes 2027",
+      "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
       "bullets": [
-        "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-        "Verified report tracked directly from official coverage on Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ f."
+        "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+        "Verified report tracked directly from official coverage on Who did New Year best? The world welcomes 2027."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/420f9a395f09.jpg"
+    },
+    {
+      "id": "889fbd8a0068",
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "bullets": [
+        "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+        "Verified report tracked directly from official coverage on Stolen cars, lost livelihoods: Sudanese pledge to recov."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
       "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/206cd74b7717.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/889fbd8a0068.jpg"
     },
     {
-      "id": "4b5e881e4806",
-      "title": "Gaza families live in dire conditions as world ushers in New Year",
-      "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "id": "2e65078701c7",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
       "bullets": [
-        "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-        "Verified report tracked directly from official coverage on Gaza families live in dire conditions as world ushers i."
+        "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+        "Verified report tracked directly from official coverage on Ukraine reports six civilians killed during new year tr."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/2e65078701c7.jpg"
+    },
+    {
+      "id": "fab6f7c2042b",
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "summary": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
+      "bullets": [
+        "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
+        "Verified report tracked directly from official coverage on Cuba ready for ‘serious’ US talks after attack: What do."
+      ],
+      "numbers": [
+        "039"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/fab6f7c2042b.jpg"
+    },
+    {
+      "id": "0595e5fde186",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+      "bullets": [
+        "The Communist Control Act has rarely been used.",
+        "Critics fear Trump might use it to target opponents on the left."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/0595e5fde186.jpg"
+    },
+    {
+      "id": "ad1b6f087746",
+      "title": "Castro Says Cuba Can ‘Overcome All Obstacles’ In First Message Since US Strike",
+      "summary": "While he did not mention the US attack, he said he was \"confident that, united by duty and principles, we will move forward and overcome all obstacles.\"",
+      "bullets": [
+        "While he did not mention the US attack, he said he was \"confident that, united by duty and principles, we will move forward and overcome all obstacles.\"",
+        "Verified report tracked directly from official coverage on Castro Says Cuba Can ‘Overcome All Obstacles’ In First ."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike/",
+      "region": "Nigeria",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 2,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/ad1b6f087746.jpg"
+    },
+    {
+      "id": "f0d98b94634b",
+      "title": "2027: Makinde Calls For National Reset, Rules Out Withdrawal From Presidential Race",
+      "summary": "He urged Nigerians to remain hopeful about the possibilities of national renewal, expressing confidence that the country's challenges could be overcome through collective determination and responsible leadership.",
+      "bullets": [
+        "He urged Nigerians to remain hopeful about the possibilities of national renewal, expressing confidence that the country's challenges could be overcome through collective determination and responsible leadership.",
+        "Verified report tracked directly from official coverage on 2027: Makinde Calls For National Reset, Rules Out Withd."
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/2027-makinde-calls-for-national-reset-rules-out-withdrawal-from-presidential-race/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/f0d98b94634b.jpg"
+    },
+    {
+      "id": "54b8e7755e8a",
+      "title": "First Wife Of South Africa’s Zulu King Dies",
+      "summary": "Queen Ntokozo KaMayisela died on Thursday night, the chairman of the Zulu Kingdom Council, Prince Zuzifa Buthelezi, said in a video posted on X. The cause of death was not disclosed.",
+      "bullets": [
+        "Queen Ntokozo KaMayisela died on Thursday night, the chairman of the Zulu Kingdom Council, Prince Zuzifa Buthelezi, said in a video posted on X.",
+        "The cause of death was not disclosed."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/first-wife-of-south-africas-zulu-king-dies/",
+      "region": "Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/54b8e7755e8a.jpg"
+    },
+    {
+      "id": "579e1356c412",
+      "title": "‘Let Us Campaign With Ideas, Not Insults’, Tinubu Urges Politicians Ahead Of 2027 Elections",
+      "summary": "\"Do not sit at home and complain about the country you want. Come out and help decide what kind of country you want,\" Tinubu called on voters",
+      "bullets": [
+        "\"Do not sit at home and complain about the country you want.",
+        "Come out and help decide what kind of country you want,\" Tinubu called on voters"
+      ],
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/let-us-campaign-with-ideas-not-insults-tinubu-urges-politicians-ahead-of-2027-elections/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/579e1356c412.jpg"
+    },
+    {
+      "id": "cadc15abcc81",
+      "title": "Israeli Strikes In Gaza Kill 13, Including Two Children",
+      "summary": "Gaza's civil defence agency, which operates under the authority of Hamas, said two people were killed and four wounded in a drone strike west of Deir al-Balah in the central Gaza Strip.",
+      "bullets": [
+        "Gaza's civil defence agency, which operates under the authority of Hamas, said two people were killed and four wounded in a drone strike west of Deir al-Balah in the central Gaza Strip.",
+        "Verified report tracked directly from official coverage on Israeli Strikes In Gaza Kill 13, Including Two Children."
+      ],
+      "numbers": [
+        "13"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children/",
       "region": "Middle East & Asia",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/4b5e881e4806.jpg"
-    },
-    {
-      "id": "de5fd31dc1b8",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-      "bullets": [
-        "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-        "Verified report tracked directly from official coverage on Trump triggers Cold War-era anti-communist law to targe."
-      ],
-      "numbers": [
-        "1954"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "region": "Global",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/de5fd31dc1b8.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/cadc15abcc81.jpg"
     },
     {
-      "id": "5d6570640783",
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "id": "3a0c5cde98cf",
+      "title": "FULL LIST: Women’s World Cup, seven other FIFA tournaments scheduled for 2027",
+      "summary": "Full list of FIFA 2027 tournaments, led by the Women's World Cup in Brazil from June 24, plus youth, beach soccer and Women's Champions Cup events. Read More: https://punchng.com/full-list-womens-world-cup-seven-other-fifa-tournaments-scheduled-for-2027/",
       "bullets": [
-        "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-        "Verified report tracked directly from official coverage on Trump announces 15 percent tariff on copper imports to ."
-      ],
-      "numbers": [
-        "15 percent",
-        "30 percent",
-        "2028"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/5d6570640783.jpg"
-    },
-    {
-      "id": "a58e1ea80188",
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "bullets": [
-        "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-        "Verified report tracked directly from official coverage on Nigeria recalls UN ambassador over Cuba remarks."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/a58e1ea80188.jpg"
-    },
-    {
-      "id": "a94e3c1440bd",
-      "title": "[PHOTOS] The World Welcomes 2027",
-      "summary": "&#160; &#160; People across the world have welcomed 2027 with fireworks, music and street celebrations, bidding farewell to 2026 and ushering in a new year. [&#8230;]",
-      "bullets": [
-        "&#160; &#160; People across the world have welcomed 2027 with fireworks, music and street celebrations, bidding farewell to 2026 and ushering in a new year.",
-        "Verified report tracked directly from official coverage on [PHOTOS] The World Welcomes 2027."
+        "Full list of FIFA 2027 tournaments, led by the Women's World Cup in Brazil from June 24, plus youth, beach soccer and Women's Champions Cup events.",
+        "Read More: https://punchng.com/full-list-womens-world-cup-seven-other-fifa-tournaments-scheduled-for-2027/"
       ],
       "numbers": [
         "2027",
-        "160",
-        "2026",
-        "8230"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/photos-the-world-welcomes-2027/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/a94e3c1440bd.jpg"
-    },
-    {
-      "id": "486c000c848e",
-      "title": "2027 Offers Fresh Opportunity To Build Prosperous Nigeria – Bamidele",
-      "summary": "The senate leader said Nigeria recorded significant progress in its economy, politics, security and national life in 2026, following what he described as difficult but necessary decisions by the executive and legislature.",
-      "bullets": [
-        "The senate leader said Nigeria recorded significant progress in its economy, politics, security and national life in 2026, following what he described as difficult but necessary decisions by the executive and legislature.",
-        "Verified report tracked directly from official coverage on 2027 Offers Fresh Opportunity To Build Prosperous Niger."
-      ],
-      "numbers": [
-        "2027",
-        "2026"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/2027-offers-fresh-opportunity-to-build-prosperous-nigeria-bamidele/",
-      "region": "Nigeria",
-      "category": "Economy",
-      "impact": "Everyday Wallet & Economy",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/486c000c848e.jpg"
-    },
-    {
-      "id": "73f2c77713a4",
-      "title": "2027: Our Allegiance Must Remain Exclusively To The Constitution, CJN Tells Judges",
-      "summary": "Justice Kekere-Ekun issued the warning in her New Year message, urging judicial officers and lawyers to uphold integrity and public confidence in the Judiciary ahead of the elections.",
-      "bullets": [
-        "Justice Kekere-Ekun issued the warning in her New Year message, urging judicial officers and lawyers to uphold integrity and public confidence in the Judiciary ahead of the elections.",
-        "Verified report tracked directly from official coverage on 2027: Our Allegiance Must Remain Exclusively To The Con."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/2027-cjn-urges-judges-to-resist-political-pressure-uphold-judicial-independence-in-new-year-message/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/73f2c77713a4.jpg"
-    },
-    {
-      "id": "699d32885694",
-      "title": "New Year: Let’s Replace Division With Dialogue, Akpabio Urges Nigerians",
-      "summary": "The senate president expressed hope that the sacrifices of Nigerians would translate into shared prosperity, improved living standards and greater opportunities for citizens.",
-      "bullets": [
-        "The senate president expressed hope that the sacrifices of Nigerians would translate into shared prosperity, improved living standards and greater opportunities for citizens.",
-        "Verified report tracked directly from official coverage on New Year: Let’s Replace Division With Dialogue, Akpabio."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/new-year-lets-replace-division-with-dialogue-akpabio-urges-nigerians/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/699d32885694.jpg"
-    },
-    {
-      "id": "ff13ce66b4f7",
-      "title": "Fireworks, Jubilation As Nigeria Welcomes 2027 With The Rest Of The World",
-      "summary": "Across the world, countries in different time zones welcomed 2027 in succession, with spectacular fireworks displays.",
-      "bullets": [
-        "Across the world, countries in different time zones welcomed 2027 in succession, with spectacular fireworks displays.",
-        "Verified report tracked directly from official coverage on Fireworks, Jubilation As Nigeria Welcomes 2027 With The."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/fireworks-jubilation-as-nigeria-welcomes-2027-with-the-rest-of-the-world/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/ff13ce66b4f7.jpg"
-    },
-    {
-      "id": "a23adc82dee2",
-      "title": "VIDEO: Fireworks light up Abuja City Gate as residents usher in 2027",
-      "summary": "Residents thronged the Abuja City Gate in the early hours of Friday to watch the first official New Year fireworks display organised by the FCTA for 2027. Read More: https://punchng.com/video-fireworks-light-up-abuja-city-gate-as-residents-usher-in-2027/",
-      "bullets": [
-        "Residents thronged the Abuja City Gate in the early hours of Friday to watch the first official New Year fireworks display organised by the FCTA for 2027.",
-        "Read More: https://punchng.com/video-fireworks-light-up-abuja-city-gate-as-residents-usher-in-2027/"
-      ],
-      "numbers": [
-        "2027"
+        "24"
       ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/video-fireworks-light-up-abuja-city-gate-as-residents-usher-in-2027/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/full-list-womens-world-cup-seven-other-fifa-tournaments-scheduled-for-2027/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
+      "category": "Sports",
+      "impact": "Sports & Culture",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T03:23:44.689402+00:00",
-      "image": "images/a23adc82dee2.jpg"
+      "published_at": "2027-01-01T11:57:02.196740+00:00",
+      "image": "images/3a0c5cde98cf.jpg"
     }
   ]
 }
