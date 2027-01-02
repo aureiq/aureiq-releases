@@ -1,8 +1,29 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2027-01-01T19:17:53.309069+00:00",
+  "updated_at": "2027-01-02T00:58:03.959580+00:00",
   "count": 40,
   "stories": [
+    {
+      "id": "23f63020feb3",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+      "bullets": [
+        "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+        "Verified report tracked directly from official coverage on The tour guides who open the UN’s doors to the world."
+      ],
+      "numbers": [
+        "1962"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/23f63020feb3.jpg"
+    },
     {
       "id": "c1e95c1e9cad",
       "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
@@ -19,7 +40,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/c1e95c1e9cad.jpg"
     },
     {
@@ -38,7 +59,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/3105d0102baf.jpg"
     },
     {
@@ -57,7 +78,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/1362d3b4c74f.jpg"
     },
     {
@@ -79,30 +100,8 @@
       "impact": "Everyday Wallet & Economy",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/6e7969e4b9be.jpg"
-    },
-    {
-      "id": "6fd933737191",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
-      "bullets": [
-        "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
-        "Verified report tracked directly from official coverage on Refugee and migrant deaths at sea rise despite fewer cr."
-      ],
-      "numbers": [
-        "4,400",
-        "90"
-      ],
-      "source": "UN News",
-      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/6fd933737191.jpg"
     },
     {
       "id": "035f3afae74f",
@@ -122,7 +121,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -145,7 +144,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -168,7 +167,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -189,7 +188,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -210,7 +209,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -232,7 +231,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/acee22fb727b.jpg"
     },
     {
@@ -253,7 +252,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/315e98ab68f2.jpg"
     },
     {
@@ -277,7 +276,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/9640d93e11db.jpg"
     },
     {
@@ -298,7 +297,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/02d2b6f86460.jpg"
     },
     {
@@ -322,7 +321,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/62351f2cfe75.jpg"
     },
     {
@@ -341,7 +340,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/5b4d90e35eab.jpg"
     },
     {
@@ -360,7 +359,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/131691f9f708.jpg"
     },
     {
@@ -382,19 +381,19 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/2ed6291c733d.jpg"
     },
     {
-      "id": "ba1c3b130c2f",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "id": "f56817b96f92",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "bullets": [
         "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "Verified report tracked directly from official coverage on Israeli attacks kill 18 Palestinians in Gaza, medics an."
+        "Verified report tracked directly from official coverage on Israeli attacks kill 20 Palestinians in Gaza, medics an."
       ],
       "numbers": [
-        "18"
+        "20"
       ],
       "source": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -403,8 +402,8 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/ba1c3b130c2f.jpg"
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/f56817b96f92.jpg"
     },
     {
       "id": "5aa29f96ca56",
@@ -424,7 +423,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/5aa29f96ca56.jpg"
     },
     {
@@ -443,7 +442,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/ff9cc7331ed5.jpg"
     },
     {
@@ -464,7 +463,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/71eb8ff63f94.jpg"
     },
     {
@@ -483,7 +482,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/8defb30a56d2.jpg"
     },
     {
@@ -504,7 +503,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/250ec4ada16d.jpg"
     },
     {
@@ -523,107 +522,185 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/e3446db2989b.jpg"
     },
     {
-      "id": "ea92317afd99",
-      "title": "What might happen if the global cost of living crisis continues?",
-      "summary": "Governments grapple with domestic impact of international crises.",
+      "id": "bb115b235725",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
       "bullets": [
-        "Governments grapple with domestic impact of international crises.",
-        "Verified report tracked directly from official coverage on What might happen if the global cost of living crisis c."
+        "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+        "Verified report tracked directly from official coverage on Explosions reported in Tel Aviv and Jerusalem."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/ea92317afd99.jpg"
-    },
-    {
-      "id": "ebde1a2dfeaa",
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-      "bullets": [
-        "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-        "Verified report tracked directly from official coverage on Government accuses Houthis of shelling mosque in Yemen’."
-      ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/ebde1a2dfeaa.jpg"
-    },
-    {
-      "id": "1af8e48e91f6",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "summary": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-      "bullets": [
-        "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-        "Verified report tracked directly from official coverage on Cuba relying on China to develop drones, US intel asses."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/1af8e48e91f6.jpg"
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/bb115b235725.jpg"
     },
     {
-      "id": "b060327cf140",
-      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+      "id": "9b24842de9e5",
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
       "bullets": [
-        "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-        "Verified report tracked directly from official coverage on Rescues continue as 72 die in two avalanches in Indian-."
+        "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+        "Verified report tracked directly from official coverage on Iran war live: US, Israel launch fresh air strikes as b."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/9b24842de9e5.jpg"
+    },
+    {
+      "id": "4a87f70944fa",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "bullets": [
+        "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+        "Verified report tracked directly from official coverage on Trump says US and Israel have resumed strikes on Iran."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/4a87f70944fa.jpg"
+    },
+    {
+      "id": "0bdb7c41bb52",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "bullets": [
+        "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+        "Verified report tracked directly from official coverage on Missile alerts issued across Ukraine after New Year cea."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/0bdb7c41bb52.jpg"
+    },
+    {
+      "id": "1392a1ba715e",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "bullets": [
+        "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+        "Verified report tracked directly from official coverage on Celebration and fear collide on Cuba’s revolutionary an."
       ],
       "numbers": [
-        "72"
+        "1959"
       ],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "region": "Middle East & Asia",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/1392a1ba715e.jpg"
+    },
+    {
+      "id": "61ba94a432ec",
+      "title": "Fubara Urges Supporters To Celebrate Gains, Not Dwell On Political Losses",
+      "summary": "The governor thanked those who had stood by his administration through difficult times, assuring them that their sacrifices would not be in vain.",
+      "bullets": [
+        "The governor thanked those who had stood by his administration through difficult times, assuring them that their sacrifices would not be in vain.",
+        "Verified report tracked directly from official coverage on Fubara Urges Supporters To Celebrate Gains, Not Dwell O."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/fubara-urges-supporters-to-celebrate-gains-not-dwell-on-political-losses/",
+      "region": "Nigeria",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/61ba94a432ec.jpg"
+    },
+    {
+      "id": "50523d3dab6a",
+      "title": "Colombia Military Kills 29 In Strike On Drug Trafficking Group – President",
+      "summary": "Since taking office on August 7, De la Espriella has declared war on the country's illegal armed groups, with the military backing of the United States.",
+      "bullets": [
+        "Since taking office on August 7, De la Espriella has declared war on the country's illegal armed groups, with the military backing of the United States.",
+        "Verified report tracked directly from official coverage on Colombia Military Kills 29 In Strike On Drug Traffickin."
+      ],
+      "numbers": [
+        "29"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/colombia-military-kills-29-in-strike-on-drug-trafficking-group-president/",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/50523d3dab6a.jpg"
+    },
+    {
+      "id": "12f66aadfca8",
+      "title": "Jimoh Ibrahim’s Recall Does Not Mean Automatic Sacking, Says Ex-Envoy",
+      "summary": "The former envoy explained that a recall could be temporary or permanent, depending on the circumstances and the government's eventual decision.",
+      "bullets": [
+        "The former envoy explained that a recall could be temporary or permanent, depending on the circumstances and the government's eventual decision.",
+        "Verified report tracked directly from official coverage on Jimoh Ibrahim’s Recall Does Not Mean Automatic Sacking,."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/jimoh-ibrahims-recall-does-not-mean-automatic-sacking-says-ex-envoy/",
+      "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/b060327cf140.jpg"
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/12f66aadfca8.jpg"
     },
     {
-      "id": "817051337a8b",
-      "title": "New Year floods and landslides hit Indonesia",
-      "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "id": "fab0d8d0460c",
+      "title": "2027: PANDEF Decries Political Violence In South-South, Calls For Peaceful Polls",
+      "summary": "The forum urged politicians and their supporters to remember that political disagreements should not destroy relationships and communities.",
       "bullets": [
-        "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-        "Verified report tracked directly from official coverage on New Year floods and landslides hit Indonesia."
+        "The forum urged politicians and their supporters to remember that political disagreements should not destroy relationships and communities.",
+        "Verified report tracked directly from official coverage on 2027: PANDEF Decries Political Violence In South-South,."
       ],
-      "numbers": [],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "region": "Global",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "numbers": [
+        "2027"
+      ],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/01/2027-pandef-decries-political-violence-in-south-south-calls-for-peaceful-polls/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/817051337a8b.jpg"
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/fab0d8d0460c.jpg"
     },
     {
       "id": "5bb12e142441",
@@ -641,107 +718,27 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
       "image": "images/5bb12e142441.jpg"
     },
     {
-      "id": "f0133b1901b1",
-      "title": "Tinubu Hails Amina Mohammed As She Exits UN Deputy Secretary-General Role",
-      "summary": "The President praised Mohammed’s “exceptional leadership, dedication to global development and service to humanity”.",
+      "id": "68ca6a1bcba6",
+      "title": "US, Israeli strikes target Iranian military commanders – IDF",
+      "summary": "Operation True Alliance: the IDF says joint US-Israeli strikes hit Iranian military commanders, missile launch sites and air defence systems. Read More: https://punchng.com/us-israeli-strikes-target-iranian-military-commanders-idf/",
       "bullets": [
-        "The President praised Mohammed’s “exceptional leadership, dedication to global development and service to humanity”.",
-        "Verified report tracked directly from official coverage on Tinubu Hails Amina Mohammed As She Exits UN Deputy Secr."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/tinubu-hails-amina-mohammed-as-she-exits-un-deputy-secretary-general-role/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/f0133b1901b1.jpg"
-    },
-    {
-      "id": "6c555c6ab64a",
-      "title": "Uba Sani Grants Clemency To Five Inmates, Pays Fines For Over 50 Convicts In Kaduna",
-      "summary": "The measures form part of activities marking the New Year.",
-      "bullets": [
-        "The measures form part of activities marking the New Year.",
-        "Verified report tracked directly from official coverage on Uba Sani Grants Clemency To Five Inmates, Pays Fines Fo."
-      ],
-      "numbers": [
-        "50"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/uba-sani-grants-clemency-to-five-inmates-pays-fines-for-over-50-convicts-in-kaduna/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/6c555c6ab64a.jpg"
-    },
-    {
-      "id": "8a9ff3a78820",
-      "title": "Osun LG Funds: ‘I’ve Had Sleepless Nights’, Adeleke Says, Announces Breakthrough",
-      "summary": "Adeleke said the funds would be released in a few days following an understanding to implement President Bola Tinubu's directive on resolving the dispute.",
-      "bullets": [
-        "Adeleke said the funds would be released in a few days following an understanding to implement President Bola Tinubu's directive on resolving the dispute.",
-        "Verified report tracked directly from official coverage on Osun LG Funds: ‘I’ve Had Sleepless Nights’, Adeleke Say."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/osun-lg-funds-ive-had-sleepless-nights-adeleke-says-announces-breakthrough/",
-      "region": "Nigeria",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/8a9ff3a78820.jpg"
-    },
-    {
-      "id": "b6dfa8bdade2",
-      "title": "2027: Jonathan Warns Politicians Against Violence, Intimidation Ahead Of Elections",
-      "summary": "Jonathan warned that the pursuit of political office should not endanger lives or turn elections into a source of fear for Nigerians.",
-      "bullets": [
-        "Jonathan warned that the pursuit of political office should not endanger lives or turn elections into a source of fear for Nigerians.",
-        "Verified report tracked directly from official coverage on 2027: Jonathan Warns Politicians Against Violence, Inti."
-      ],
-      "numbers": [
-        "2027"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/2027-jonathan-warns-politicians-against-violence-intimidation-ahead-of-elections/",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/b6dfa8bdade2.jpg"
-    },
-    {
-      "id": "beaa91ff4bbc",
-      "title": "Cuba accuses US of using false intelligence to justify military strike",
-      "summary": "Cuba says the US used false claims about its drones to justify a strike on the Granma military-industrial complex in Havana, as Trump defends the attack. Read More: https://punchng.com/cuba-accuses-us-of-using-false-intelligence-to-justify-military-strike/",
-      "bullets": [
-        "Cuba says the US used false claims about its drones to justify a strike on the Granma military-industrial complex in Havana, as Trump defends the attack.",
-        "Read More: https://punchng.com/cuba-accuses-us-of-using-false-intelligence-to-justify-military-strike/"
+        "Operation True Alliance: the IDF says joint US-Israeli strikes hit Iranian military commanders, missile launch sites and air defence systems.",
+        "Read More: https://punchng.com/us-israeli-strikes-target-iranian-military-commanders-idf/"
       ],
       "numbers": [],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/cuba-accuses-us-of-using-false-intelligence-to-justify-military-strike/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
+      "source_url": "https://punchng.com/us-israeli-strikes-target-iranian-military-commanders-idf/?utm_source=rss.punchng.com&utm_medium=web",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-01T19:17:53.309069+00:00",
-      "image": "images/beaa91ff4bbc.jpg"
+      "published_at": "2027-01-02T00:58:03.959580+00:00",
+      "image": "images/68ca6a1bcba6.jpg"
     }
   ]
 }
