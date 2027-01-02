@@ -1,8 +1,105 @@
 {
   "app": "Vexora Pulse",
-  "updated_at": "2027-01-02T07:28:00.239928+00:00",
-  "count": 35,
+  "updated_at": "2027-01-02T14:55:16.872137+00:00",
+  "count": 40,
   "stories": [
+    {
+      "id": "978edc6703eb",
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "summary": "In Ghana, textiles that are not selling are being turned into acoustic panels and speakers, showing how this West African country’s mounting clothing waste can become a resource.",
+      "bullets": [
+        "In Ghana, textiles that are not selling are being turned into acoustic panels and speakers, showing how this West African country’s mounting clothing waste can become a resource.",
+        "Verified report tracked directly from official coverage on Ghana’s unwanted textiles find new life as acoustic pan."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "region": "West Africa",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/978edc6703eb.jpg"
+    },
+    {
+      "id": "f87cfaa985c1",
+      "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+      "summary": "The UN’s new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month “humanitarian pause” in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect the truce on every active front.",
+      "bullets": [
+        "The UN’s new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month “humanitarian pause” in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect the truce on every active front.",
+        "Verified report tracked directly from official coverage on DR Congo: UN chief urges all sides to honour one-month ."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169099",
+      "region": "Global",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/f87cfaa985c1.jpg"
+    },
+    {
+      "id": "23f63020feb3",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+      "bullets": [
+        "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+        "Verified report tracked directly from official coverage on The tour guides who open the UN’s doors to the world."
+      ],
+      "numbers": [
+        "1962"
+      ],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "region": "Global",
+      "category": "Health",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/23f63020feb3.jpg"
+    },
+    {
+      "id": "c1e95c1e9cad",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "bullets": [
+        "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+        "Verified report tracked directly from official coverage on World News in Brief: Escalating violence in Sudan’s Ged."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "region": "Global",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/c1e95c1e9cad.jpg"
+    },
+    {
+      "id": "3105d0102baf",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "bullets": [
+        "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+        "Verified report tracked directly from official coverage on Gaza and West Bank: Palestinians still facing death and."
+      ],
+      "numbers": [],
+      "source": "UN News",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/3105d0102baf.jpg"
+    },
     {
       "id": "035f3afae74f",
       "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -21,7 +118,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/035f3afae74f.jpg"
     },
     {
@@ -44,7 +141,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 2,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/832f7b55c7c0.jpg"
     },
     {
@@ -67,7 +164,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/7b5c74634c14.jpg"
     },
     {
@@ -88,7 +185,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/eb172d94a3ec.jpg"
     },
     {
@@ -109,7 +206,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/860d21cf8ac1.jpg"
     },
     {
@@ -131,7 +228,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/5bfafdd3040e.jpg"
     },
     {
@@ -153,7 +250,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/acee22fb727b.jpg"
     },
     {
@@ -174,7 +271,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/315e98ab68f2.jpg"
     },
     {
@@ -198,7 +295,7 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/9640d93e11db.jpg"
     },
     {
@@ -219,8 +316,27 @@
       "impact": "Tech & Science",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/02d2b6f86460.jpg"
+    },
+    {
+      "id": "0fd540d9c01d",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "bullets": [
+        "The United States and Israel have reignited their war against Iran.",
+        "But what is the objective of this conflict?"
+      ],
+      "numbers": [],
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "region": "US & Europe",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/0fd540d9c01d.jpg"
     },
     {
       "id": "0e4533750482",
@@ -238,54 +354,35 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/0e4533750482.jpg"
     },
     {
-      "id": "e8f0e5d25418",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "id": "11b3fc226395",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "bullets": [
-        "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "Verified report tracked directly from official coverage on Analysis: Trump reignites Iran war and readies for figh."
+        "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+        "Verified report tracked directly from official coverage on What is the 'Mother of All Bombs' and how powerful is t."
       ],
       "numbers": [],
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
       "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/e8f0e5d25418.jpg"
-    },
-    {
-      "id": "c3de831f1fc9",
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
-      "bullets": [
-        "The US and Israel launched missile and drone strikes on Friday night against Iran.",
-        "Verified report tracked directly from official coverage on Watch: Moment strikes hit Iran, sending clouds of smoke."
-      ],
-      "numbers": [],
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/c3de831f1fc9.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/11b3fc226395.jpg"
     },
     {
       "id": "2ed6291c733d",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "bullets": [
         "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-        "Verified report tracked directly from official coverage on Cuba says drones targeted in US strikes were for 'defen."
+        "Verified report tracked directly from official coverage on Cuba says drones targeted in US strikes were for defens."
       ],
       "numbers": [
         "30",
@@ -298,7 +395,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/2ed6291c733d.jpg"
     },
     {
@@ -319,15 +416,15 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/f56817b96f92.jpg"
     },
     {
       "id": "ff9cc7331ed5",
       "title": "South Africans turn to drones to help tackle sky-high crime rate",
-      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "summary": "South Africa has one of the world's highest crime rates - now security firms are taking to the skies to try and curb it.",
       "bullets": [
-        "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+        "South Africa has one of the world's highest crime rates - now security firms are taking to the skies to try and curb it.",
         "Verified report tracked directly from official coverage on South Africans turn to drones to help tackle sky-high c."
       ],
       "numbers": [],
@@ -338,7 +435,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/ff9cc7331ed5.jpg"
     },
     {
@@ -357,9 +454,9 @@
       "region": "Africa",
       "category": "Alert",
       "impact": "Public Health & Safety",
-      "verified_sources": 2,
+      "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/71eb8ff63f94.jpg"
     },
     {
@@ -378,7 +475,7 @@
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/8defb30a56d2.jpg"
     },
     {
@@ -399,7 +496,7 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/250ec4ada16d.jpg"
     },
     {
@@ -418,317 +515,231 @@
       "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
       "image": "images/e3446db2989b.jpg"
     },
     {
-      "id": "51b819316f74",
-      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "summary": "China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+      "id": "087422856fcc",
+      "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+      "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
       "bullets": [
-        "China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.",
-        "Verified report tracked directly from official coverage on Condemn loudly, act never: Why the US gets away with st."
-      ],
-      "numbers": [
-        "039"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-      "region": "US & Europe",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/51b819316f74.jpg"
-    },
-    {
-      "id": "4b9e4ef26e2f",
-      "title": "Trump wants all of Latin America to do as he says",
-      "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-      "bullets": [
-        "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-        "Verified report tracked directly from official coverage on Trump wants all of Latin America to do as he says."
-      ],
-      "numbers": [
-        "200"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/4b9e4ef26e2f.jpg"
-    },
-    {
-      "id": "aaf20c69dbbc",
-      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-      "bullets": [
-        "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-        "Verified report tracked directly from official coverage on Democrats pledge congressional push against new US-Isra."
+        "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+        "Verified report tracked directly from official coverage on Trump touts scale of Iran strikes during Mar-a-Lago pre."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/aaf20c69dbbc.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/087422856fcc.jpg"
     },
     {
-      "id": "97bb42299869",
-      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-      "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "id": "c11e600a5fef",
+      "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+      "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
       "bullets": [
-        "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-        "Verified report tracked directly from official coverage on Mamelodi Sundowns’ Arthur Sales dies aged 24 after trai."
-      ],
-      "numbers": [
-        "24"
-      ],
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-      "region": "Global",
-      "category": "Diplomacy",
-      "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/97bb42299869.jpg"
-    },
-    {
-      "id": "beb2c342e72b",
-      "title": "Why did Trump attack Iran now?",
-      "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-      "bullets": [
-        "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-        "Verified report tracked directly from official coverage on Why did Trump attack Iran now?."
+        "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
+        "Verified report tracked directly from official coverage on Iraq’s US embassy targeted in Iranian drone attacks."
       ],
       "numbers": [],
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/beb2c342e72b.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/c11e600a5fef.jpg"
     },
     {
-      "id": "ca97abeefa80",
-      "title": "Iran Calls For Emergency UN Security Council Meeting After US-Israeli Strikes",
-      "summary": "The country on Saturday called for an \"emergency meeting\" at the UN Security Council after fresh US-Israeli strikes against the Islamic republic nearly a year into the war.",
+      "id": "86f782cfd478",
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
       "bullets": [
-        "The country on Saturday called for an \"emergency meeting\" at the UN Security Council after fresh US-Israeli strikes against the Islamic republic nearly a year into the war.",
-        "Verified report tracked directly from official coverage on Iran Calls For Emergency UN Security Council Meeting Af."
-      ],
-      "numbers": [],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/02/us-israel-want-to-subjugate-country-iran-calls-for-emergency-un-security-council-meeting-after-strikes/",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/ca97abeefa80.jpg"
-    },
-    {
-      "id": "494a683695da",
-      "title": "New Year: Gov Buni Pardons 123 Inmates Across Three Custodial Centres In Yobe",
-      "summary": "Governor Buni, who was represented by the Attorney General and the Commissioner for &#124;Justice, Professor Abubakar Kagu, at the event in Potiskum, also handed over 400 mattresses, sewing machines, among other items to the centres.",
-      "bullets": [
-        "Governor Buni, who was represented by the Attorney General and the Commissioner for &#124;Justice, Professor Abubakar Kagu, at the event in Potiskum, also handed over 400 mattresses, sewing machines, among other items to the centres.",
-        "Verified report tracked directly from official coverage on New Year: Gov Buni Pardons 123 Inmates Across Three Cus."
+        "Israelis partied in a car park as sirens sounded.",
+        "Earlier in the day, Israel killed at least 20 people in Gaza."
       ],
       "numbers": [
-        "123",
-        "124",
-        "400"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/02/new-year-gov-buni-pardons-123-inmates-across-three-custodial-centres-in-yobe/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/494a683695da.jpg"
-    },
-    {
-      "id": "4b51fd18d679",
-      "title": "13 Killed, 20 Injured As US, Israel Rekindle War Against Iran",
-      "summary": "The United States and Israel launched major strikes across Iran on Saturday that targeted top officials, drew retaliatory barrages from Tehran, and reignited a nearly year-old Middle East war that had hit a stalemate.",
-      "bullets": [
-        "The United States and Israel launched major strikes across Iran on Saturday that targeted top officials, drew retaliatory barrages from Tehran, and reignited a nearly year-old Middle East war that had hit a stalemate.",
-        "Verified report tracked directly from official coverage on 13 Killed, 20 Injured As US, Israel Rekindle War Agains."
-      ],
-      "numbers": [
-        "13",
         "20"
       ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/02/13-killed-20-injured-as-us-israel-rekindle-war-against-iran/",
-      "region": "US & Europe",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/4b51fd18d679.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/86f782cfd478.jpg"
     },
     {
-      "id": "61ba94a432ec",
-      "title": "Fubara Urges Supporters To Celebrate Gains, Not Dwell On Political Losses",
-      "summary": "The governor thanked those who had stood by his administration through difficult times, assuring them that their sacrifices would not be in vain.",
+      "id": "8200e7815e73",
+      "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+      "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
       "bullets": [
-        "The governor thanked those who had stood by his administration through difficult times, assuring them that their sacrifices would not be in vain.",
-        "Verified report tracked directly from official coverage on Fubara Urges Supporters To Celebrate Gains, Not Dwell O."
+        "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
+        "Verified report tracked directly from official coverage on US-Israeli strikes hit Karbala religious site, killing ."
+      ],
+      "numbers": [
+        "11"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/8200e7815e73.jpg"
+    },
+    {
+      "id": "733c1013dea8",
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+      "bullets": [
+        "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+        "Verified report tracked directly from official coverage on Turkiye tells Iran ready to help restart diplomacy afte."
+      ],
+      "numbers": [],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "region": "Middle East & Asia",
+      "category": "Alert",
+      "impact": "Public Health & Safety",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/733c1013dea8.jpg"
+    },
+    {
+      "id": "2447078bd8b5",
+      "title": "Russia Resumes Air Strikes On Ukraine After Fragile Truce Ends",
+      "summary": "Kyiv and Moscow said they observed the US-brokered truce but blamed each other for thousands of alleged breaches.",
+      "bullets": [
+        "Kyiv and Moscow said they observed the US-brokered truce but blamed each other for thousands of alleged breaches.",
+        "Verified report tracked directly from official coverage on Russia Resumes Air Strikes On Ukraine After Fragile Tru."
       ],
       "numbers": [],
       "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/fubara-urges-supporters-to-celebrate-gains-not-dwell-on-political-losses/",
-      "region": "Nigeria",
-      "category": "Health",
-      "impact": "Public Health & Safety",
-      "verified_sources": 1,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/61ba94a432ec.jpg"
-    },
-    {
-      "id": "50523d3dab6a",
-      "title": "Colombia Military Kills 29 In Strike On Drug Trafficking Group – President",
-      "summary": "Since taking office on August 7, De la Espriella has declared war on the country's illegal armed groups, with the military backing of the United States.",
-      "bullets": [
-        "Since taking office on August 7, De la Espriella has declared war on the country's illegal armed groups, with the military backing of the United States.",
-        "Verified report tracked directly from official coverage on Colombia Military Kills 29 In Strike On Drug Traffickin."
-      ],
-      "numbers": [
-        "29"
-      ],
-      "source": "Channels TV",
-      "source_url": "https://www.channelstv.com/2027/01/01/colombia-military-kills-29-in-strike-on-drug-trafficking-group-president/",
+      "source_url": "https://www.channelstv.com/2027/01/02/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends/",
       "region": "US & Europe",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/50523d3dab6a.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/2447078bd8b5.jpg"
     },
     {
-      "id": "8a371628a9a4",
-      "title": "(ICYMI) EXPLAINER: How to check eligibility, claim FG’s N50,000 relief grant",
-      "summary": "How to check eligibility and claim the FG's N50,000 relief grant under NERSI, using USSD codes linked to your NIN, plus scam warnings for beneficiaries. Read More: https://punchng.com/explainer-how-to-check-eligibility-claim-fgs-n50000-relief-grant/",
+      "id": "ddac300e16c3",
+      "title": "2027 Polls: SDP Pledges To End Foreign Dependence, Prioritise Security, Education",
+      "summary": "The party's Vice Presidential Candidate, Dr. Usman Bugaje, pledged on Saturday during the SDP presidential campaign rally and the launch of the book \"Farewell to Poverty and Insecurity: A New Nigeria is Arising\" written by the party's presidential candidate, Adewole Adebayo, in Katsina.",
       "bullets": [
-        "How to check eligibility and claim the FG's N50,000 relief grant under NERSI, using USSD codes linked to your NIN, plus scam warnings for beneficiaries.",
-        "Read More: https://punchng.com/explainer-how-to-check-eligibility-claim-fgs-n50000-relief-grant/"
+        "The party's Vice Presidential Candidate, Dr.",
+        "Usman Bugaje, pledged on Saturday during the SDP presidential campaign rally and the launch of the book \"Farewell to Poverty and Insecurity: A New Nigeria is Arising\" written by the party's presidential candidate, Adewole Adebayo, in Katsina."
       ],
       "numbers": [
-        "50,000",
-        "50000"
+        "2027"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/explainer-how-to-check-eligibility-claim-fgs-n50000-relief-grant/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/8a371628a9a4.jpg"
-    },
-    {
-      "id": "1abf6327303d",
-      "title": "ICYMI: How MTN users can check eligibility, withdraw FG’s N50,000 relief grant",
-      "summary": "MTN subscribers can check eligibility, accept and withdraw the FG's N50,000 relief grant via MoMo PSB by dialling 6710#. Here is how the process works. Read More: https://punchng.com/how-mtn-users-can-check-eligibility-withdraw-fgs-n50000-relief-grant/",
-      "bullets": [
-        "MTN subscribers can check eligibility, accept and withdraw the FG's N50,000 relief grant via MoMo PSB by dialling 6710#.",
-        "Here is how the process works."
-      ],
-      "numbers": [
-        "50,000",
-        "6710",
-        "50000"
-      ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/how-mtn-users-can-check-eligibility-withdraw-fgs-n50000-relief-grant/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/02/2027-polls-sdp-pledges-to-end-foreign-dependence-prioritise-security-education/",
       "region": "Nigeria",
       "category": "Diplomacy",
       "impact": "Policy & Global Affairs",
-      "verified_sources": 2,
-      "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/1abf6327303d.jpg"
-    },
-    {
-      "id": "c87f3aaa7060",
-      "title": "Iranian missile strikes force Israelis into underground shelters",
-      "summary": "Iranian missile strikes sent Tel Aviv residents into bomb shelters and car parks as the US and Israel resumed war on Iran, AFP journalists reported. Read More: https://punchng.com/iranian-missile-strikes-force-israelis-into-underground-shelters/",
-      "bullets": [
-        "Iranian missile strikes sent Tel Aviv residents into bomb shelters and car parks as the US and Israel resumed war on Iran, AFP journalists reported.",
-        "Read More: https://punchng.com/iranian-missile-strikes-force-israelis-into-underground-shelters/"
-      ],
-      "numbers": [],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/iranian-missile-strikes-force-israelis-into-underground-shelters/?utm_source=rss.punchng.com&utm_medium=web",
-      "region": "Middle East & Asia",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/c87f3aaa7060.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/ddac300e16c3.jpg"
     },
     {
-      "id": "9e544a744ebc",
-      "title": "Iran confirms ex-nuclear negotiator Saeed Jalili killed in US-Israeli strikes",
-      "summary": "Iran's state television says Saeed Jalili, ex-nuclear negotiator and three-time presidential candidate, was killed in US-Israeli airstrikes aged 61. Read More: https://punchng.com/iran-confirms-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-strikes/",
+      "id": "8bf6e9c64962",
+      "title": "Fifteen Days To The Ballot",
+      "summary": "With just over two weeks to vote, Nigerians still need clarity on Atiku Abubakar’s candidacy and on how the election will run in their communities.",
       "bullets": [
-        "Iran's state television says Saeed Jalili, ex-nuclear negotiator and three-time presidential candidate, was killed in US-Israeli airstrikes aged 61.",
-        "Read More: https://punchng.com/iran-confirms-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-strikes/"
+        "With just over two weeks to vote, Nigerians still need clarity on Atiku Abubakar’s candidacy and on how the election will run in their communities.",
+        "Verified report tracked directly from official coverage on Fifteen Days To The Ballot."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/02/fifteen-days-to-the-ballot/",
+      "region": "Nigeria",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/8bf6e9c64962.jpg"
+    },
+    {
+      "id": "6d1c69b18b6a",
+      "title": "Israel’s Army Confirms Targeting Iran’s Supreme Leader, Checking Whether He’s Dead",
+      "summary": "US and Israeli media reported that Khamenei had been in Iran's second city of Mashhad, in the northeast, when he was targeted.",
+      "bullets": [
+        "US and Israeli media reported that Khamenei had been in Iran's second city of Mashhad, in the northeast, when he was targeted.",
+        "Verified report tracked directly from official coverage on Israel’s Army Confirms Targeting Iran’s Supreme Leader,."
+      ],
+      "numbers": [],
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/02/israels-army-confirms-targeting-irans-supreme-leader-checking-whether-hes-dead/",
+      "region": "Middle East & Asia",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
+      "verified_sources": 1,
+      "read_time": "1 min read",
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/6d1c69b18b6a.jpg"
+    },
+    {
+      "id": "792ad54fea4f",
+      "title": "Iran Confirms Senior Official Ali Bagheri Killed In US-Israel Strikes",
+      "summary": "The 59-year-old, who was deputy secretary of the Supreme National Security Council since August 2025, \"was killed following criminal attacks by the American-Zionist enemy\", according to an Iranian government website.",
+      "bullets": [
+        "The 59-year-old, who was deputy secretary of the Supreme National Security Council since August 2025, \"was killed following criminal attacks by the American-Zionist enemy\", according to an Iranian government website.",
+        "Verified report tracked directly from official coverage on Iran Confirms Senior Official Ali Bagheri Killed In US-."
       ],
       "numbers": [
-        "61"
+        "59",
+        "2025"
       ],
-      "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/iran-confirms-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-strikes/?utm_source=rss.punchng.com&utm_medium=web",
+      "source": "Channels TV",
+      "source_url": "https://www.channelstv.com/2027/01/02/iran-confirms-senior-official-ali-bagheri-killed-in-us-israel-strikes/",
       "region": "Middle East & Asia",
       "category": "Alert",
       "impact": "Public Health & Safety",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/9e544a744ebc.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/792ad54fea4f.jpg"
     },
     {
-      "id": "14a1401bcb0b",
-      "title": "United Nigeria Airlines grounds three aircraft, warns of flight disruptions",
-      "summary": "United Nigeria Airlines has disclosed that three separate incidents involving its aircraft within three days have temporarily grounded three planes in its fleet, warning passengers of possible flight disruptions on some routes. Read More: https://punchng.com/united-nigeria-airlines-grounds-three-aircraft-warns-of-flight-disruptions/",
+      "id": "844434323383",
+      "title": "National grid suffers first collapse of 2027 as generation drops to 1,461MW",
+      "summary": "The national grid collapse on New Year's Day saw generation fall to 1,461.9MW, against a 4,640.3MW peak, according to the National Grid Nigeria website. Read More: https://punchng.com/national-grid-suffers-first-collapse-of-2027-as-generation-drops-to-1461mw/",
       "bullets": [
-        "United Nigeria Airlines has disclosed that three separate incidents involving its aircraft within three days have temporarily grounded three planes in its fleet, warning passengers of possible flight disruptions on some routes.",
-        "Read More: https://punchng.com/united-nigeria-airlines-grounds-three-aircraft-warns-of-flight-disruptions/"
+        "The national grid collapse on New Year's Day saw generation fall to 1,461.9MW, against a 4,640.3MW peak, according to the National Grid Nigeria website.",
+        "Read More: https://punchng.com/national-grid-suffers-first-collapse-of-2027-as-generation-drops-to-1461mw/"
       ],
-      "numbers": [],
+      "numbers": [
+        "2027",
+        "1,461",
+        "1,461.9",
+        "4,640.3"
+      ],
       "source": "Punch Nigeria",
-      "source_url": "https://punchng.com/united-nigeria-airlines-grounds-three-aircraft-warns-of-flight-disruptions/?utm_source=rss.punchng.com&utm_medium=web",
+      "source_url": "https://punchng.com/national-grid-suffers-first-collapse-of-2027-as-generation-drops-to-1461mw/?utm_source=rss.punchng.com&utm_medium=web",
       "region": "Nigeria",
-      "category": "Alert",
-      "impact": "Public Health & Safety",
+      "category": "Diplomacy",
+      "impact": "Policy & Global Affairs",
       "verified_sources": 1,
       "read_time": "1 min read",
-      "published_at": "2027-01-02T07:28:00.239928+00:00",
-      "image": "images/14a1401bcb0b.jpg"
+      "published_at": "2027-01-02T14:55:16.872137+00:00",
+      "image": "images/844434323383.jpg"
     }
   ]
 }
